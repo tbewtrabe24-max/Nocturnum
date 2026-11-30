@@ -1,0 +1,10 @@
+path: C:/AI Projects/Nocturnum/data/derived/detection
+train: valorant_train.txt
+val: valorant_val.txt
+test: valorant_test.txt
+nc: 4
+names:
+  0: crosshair
+  1: enemy
+  2: enemyhead
+  3: teammate

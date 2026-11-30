@@ -1,0 +1,100 @@
+# configs/detection.yaml
+# Week 3 Object Detection Configuration for CS:GO and Valorant
+# Cleaned, separate game configurations pointing to wrapper YAMLs and dedicated output directories
+
+datasets:
+  csgo:
+    name: csgo
+    root: C:\AI Projects\Nocturnum\CS-Go.v1i.yolov8
+    data_yaml: configs/datasets/csgo.yaml
+    classes:
+      0: Head
+      1: Target
+    gameplay_video_subset: csgo_competitive
+
+  valorant:
+    name: valorant
+    root: C:\AI Projects\Nocturnum\Valorant object detection image dataset
+    data_yaml: configs/datasets/valorant.yaml
+    classes:
+      0: crosshair
+      1: enemy
+      2: enemyhead
+      3: teammate
+    gameplay_video_subset: valorant
+
+  csgo_comp:
+    name: csgo_comp
+    root: C:\AI Projects\Nocturnum\data\derived\detection
+    data_yaml: configs/datasets/csgo_comp.yaml
+    classes:
+      0: Head
+      1: Target
+      2: Teammate
+    gameplay_video_subset: csgo_competitive
+
+training:
+  # Global defaults for RTX 3050 6GB Laptop GPU
+  model: data/derived/models/week3/yolov8n.pt
+  epochs: 50
+  patience: 10
+  seed: 42
+  workers: 2          # Conservative for Windows to prevent dataloader deadlocks
+  device: 0           # NVIDIA RTX 3050 6GB Laptop GPU (cuda:0)
+  amp: true           # Automatic Mixed Precision enabled
+  save_period: 10     # Checkpoint save period
+
+  # Game-specific training runs & output directories
+  csgo:
+    data: configs/datasets/csgo.yaml
+    model: data/derived/models/week3/yolov8n.pt
+    image_size: 640
+    batch: 8          # Native 640x640 resolution
+    epochs: 50
+    patience: 10
+    seed: 42
+    workers: 2
+    device: 0
+    amp: true
+    project: data/derived/models/week3
+    name: csgo
+
+  valorant:
+    data: configs/datasets/valorant.yaml
+    model: data/derived/models/week3/yolov8n.pt
+    image_size: 960   # Raised to 960 to prevent enemyhead <8px collapse (77.9% were <8px at 640)
+    batch: 4          # Scaled down to batch 4 for 6 GB RTX 3050 GPU headroom at 960px
+    epochs: 50
+    patience: 10
+    seed: 42
+    workers: 2
+    device: 0
+    amp: true
+    project: data/derived/models/week3
+    name: valorant
+
+  csgo_comp:
+    data: configs/datasets/csgo_comp.yaml
+    model: data/derived/models/week3/csgo/weights/best.pt
+    image_size: 640
+    batch: 8
+    epochs: 50
+    patience: 10
+    seed: 42
+    workers: 2
+    device: 0
+    amp: true
+    project: data/derived/models/week3
+    name: csgo_comp
+
+inference:
+  confidence_threshold: 0.25
+  iou_threshold: 0.45
+  max_detections: 100
+  half: false
+
+evaluation:
+  save_confusion_matrix: true
+  save_pr_curve: true
+  save_per_class_metrics: true
+  split: test

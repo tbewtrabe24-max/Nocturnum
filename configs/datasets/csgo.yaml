@@ -1,0 +1,8 @@
+path: C:/AI Projects/Nocturnum/data/derived/detection
+train: csgo_train.txt
+val: csgo_val.txt
+test: csgo_test.txt
+nc: 2
+names:
+  0: Head
+  1: Target

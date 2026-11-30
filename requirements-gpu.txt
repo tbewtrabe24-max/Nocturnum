@@ -1,0 +1,7 @@
+# Nocturnum – GPU dependencies (CUDA 12.6 wheels for Windows)
+# Install torch & torchvision with: pip install -r requirements-gpu.txt
+
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.14.1+cu126
+torchvision==0.29.1+cu126
+ultralytics==8.4.199
