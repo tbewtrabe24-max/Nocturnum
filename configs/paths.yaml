@@ -1,0 +1,20 @@
+# configs/paths.yaml
+# Fill in the three raw data roots before running Part 1.
+# Set each key to the ABSOLUTE path of the folder that contains the raw videos/labels.
+# The value TODO_FILL_ME is intentionally invalid; paths.py will refuse to load it.
+
+# CS:GO expert clips (aim-training vs bots)
+# Expected: folder containing expert_*.mp4 and matching label CSVs
+raw_csgo_expert: C:\AI Projects\Nocturnum\csgo_competitive_dataset
+
+# CS:GO competitive clips (de_dust2 competitive matches)
+# Expected: folder containing g151-*.mp4 and matching label CSVs
+raw_csgo_competitive: C:\AI Projects\Nocturnum\csgo_competitive_dataset
+
+# Valorant clips (Sunain gameplay)
+# Expected: folder containing clip_N_*.mp4, _actions.csv, _metadata.txt, etc.
+raw_valorant: C:\AI Projects\Nocturnum\Valorant_data
+
+# TeaPearce HDF5 frames (optional — set to TODO_FILL_ME to skip Part 9)
+# Expected: folder containing hdf5_aim_july2021_expert_*.hdf5
+raw_teapearce_hdf5: C:\AI Projects\Nocturnum\dataset_aim_expert
