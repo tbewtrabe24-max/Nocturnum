@@ -1,0 +1,27 @@
+# Dataset folders
+CS-Go.v1i.yolov8/
+Valorant object detection image dataset/
+csgo_competitive_dataset/
+Valorant_data/
+dataset_aim_expert/
+dataset_metadata/
+
+# Generated outputs
+data/
+frames/
+features/
+models/
+runs/
+
+# Large data/archive artifacts
+*.mp4
+*.hdf5
+*.h5
+*.npy
+*.tar
+*.zip
+
+# Python/local environment
+__pycache__/
+.venv/
+.ipynb_checkpoints/
