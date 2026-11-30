@@ -1,0 +1,2130 @@
+{
+  "timestamp": "2026-11-30T00:18:57.755226",
+  "criteria": {
+    "min_scene_cuts_in_window": 5,
+    "sliding_window_seconds": 10.0,
+    "buffer_seconds": 0.5,
+    "brightness_step_metric": "scene_cut (mean_diff > 25.0)"
+  },
+  "total_clips_audited": 539,
+  "clips_affected_count": 121,
+  "total_spectator_seconds": 1509.67,
+  "total_spectator_frames": 48309,
+  "total_dataset_frames": 834738,
+  "spectator_frame_share_pct": 5.7873,
+  "affected_clips": [
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round10_t_tick_99900_116602_player_76561198355750091",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round10_t_tick_99900_116602_player_76561198355750091_features.parquet",
+      "total_frames": 4173,
+      "total_seconds": 130.38,
+      "scene_cuts_total": 17,
+      "spectator_frames": 296,
+      "spectator_seconds": 9.25,
+      "spectator_share_pct": 7.09,
+      "cluster_intervals_s": [
+        [
+          99.531,
+          108.75
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round10_t_tick_99900_116602_player_76561198398574836",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round10_t_tick_99900_116602_player_76561198398574836_features.parquet",
+      "total_frames": 4173,
+      "total_seconds": 130.38,
+      "scene_cuts_total": 7,
+      "spectator_frames": 354,
+      "spectator_seconds": 11.06,
+      "spectator_share_pct": 8.48,
+      "cluster_intervals_s": [
+        [
+          9.344,
+          20.375
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round11_t_tick_116624_124552_player_76561198398574836",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round11_t_tick_116624_124552_player_76561198398574836_features.parquet",
+      "total_frames": 1980,
+      "total_seconds": 61.84,
+      "scene_cuts_total": 11,
+      "spectator_frames": 464,
+      "spectator_seconds": 14.5,
+      "spectator_share_pct": 23.43,
+      "cluster_intervals_s": [
+        [
+          41.75,
+          56.219
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round12_t_tick_124566_130053_player_76561198370068025",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round12_t_tick_124566_130053_player_76561198370068025_features.parquet",
+      "total_frames": 1370,
+      "total_seconds": 42.78,
+      "scene_cuts_total": 11,
+      "spectator_frames": 330,
+      "spectator_seconds": 10.31,
+      "spectator_share_pct": 24.09,
+      "cluster_intervals_s": [
+        [
+          2.156,
+          12.438
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round13_t_tick_134887_147822_player_76561198370068025",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round13_t_tick_134887_147822_player_76561198370068025_features.parquet",
+      "total_frames": 3232,
+      "total_seconds": 100.97,
+      "scene_cuts_total": 21,
+      "spectator_frames": 352,
+      "spectator_seconds": 11.0,
+      "spectator_share_pct": 10.89,
+      "cluster_intervals_s": [
+        [
+          23.656,
+          34.625
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round13_t_tick_134887_151087_player_76561198146323670",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round13_t_tick_134887_151087_player_76561198146323670_features.parquet",
+      "total_frames": 4049,
+      "total_seconds": 126.5,
+      "scene_cuts_total": 9,
+      "spectator_frames": 397,
+      "spectator_seconds": 12.41,
+      "spectator_share_pct": 9.8,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          12.406
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round14_t_tick_151104_160191_player_76561198355750091",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round14_t_tick_151104_160191_player_76561198355750091_features.parquet",
+      "total_frames": 2270,
+      "total_seconds": 70.91,
+      "scene_cuts_total": 23,
+      "spectator_frames": 915,
+      "spectator_seconds": 28.59,
+      "spectator_share_pct": 40.31,
+      "cluster_intervals_s": [
+        [
+          34.656,
+          63.219
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round15_t_tick_165937_173183_player_76561198355750091",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round15_t_tick_165937_173183_player_76561198355750091_features.parquet",
+      "total_frames": 1810,
+      "total_seconds": 56.53,
+      "scene_cuts_total": 19,
+      "spectator_frames": 608,
+      "spectator_seconds": 19.0,
+      "spectator_share_pct": 33.59,
+      "cluster_intervals_s": [
+        [
+          1.031,
+          20.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round18_ct_tick_195552_206999_player_76561198370068025",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round18_ct_tick_195552_206999_player_76561198370068025_features.parquet",
+      "total_frames": 2860,
+      "total_seconds": 89.34,
+      "scene_cuts_total": 13,
+      "spectator_frames": 377,
+      "spectator_seconds": 11.78,
+      "spectator_share_pct": 13.18,
+      "cluster_intervals_s": [
+        [
+          20.594,
+          24.156
+        ],
+        [
+          75.969,
+          84.125
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round18_ct_tick_195552_209040_player_76561198146323670",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round18_ct_tick_195552_209040_player_76561198146323670_features.parquet",
+      "total_frames": 3369,
+      "total_seconds": 105.25,
+      "scene_cuts_total": 11,
+      "spectator_frames": 315,
+      "spectator_seconds": 9.84,
+      "spectator_share_pct": 9.35,
+      "cluster_intervals_s": [
+        [
+          12.906,
+          22.719
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round1_t_tick_1159_14201_player_76561198370068025",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round1_t_tick_1159_14201_player_76561198370068025_features.parquet",
+      "total_frames": 1517,
+      "total_seconds": 47.38,
+      "scene_cuts_total": 8,
+      "spectator_frames": 143,
+      "spectator_seconds": 4.47,
+      "spectator_share_pct": 9.43,
+      "cluster_intervals_s": [
+        [
+          18.656,
+          23.094
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round1_t_tick_1159_5705_player_76561198398574836",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round1_t_tick_1159_5705_player_76561198398574836_features.parquet",
+      "total_frames": 1135,
+      "total_seconds": 35.44,
+      "scene_cuts_total": 5,
+      "spectator_frames": 328,
+      "spectator_seconds": 10.25,
+      "spectator_share_pct": 28.9,
+      "cluster_intervals_s": [
+        [
+          2.188,
+          12.406
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round21_ct_tick_233350_246239_player_76561198370068025",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round21_ct_tick_233350_246239_player_76561198370068025_features.parquet",
+      "total_frames": 3221,
+      "total_seconds": 100.62,
+      "scene_cuts_total": 19,
+      "spectator_frames": 166,
+      "spectator_seconds": 5.19,
+      "spectator_share_pct": 5.15,
+      "cluster_intervals_s": [
+        [
+          18.594,
+          23.75
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round23_ct_tick_259362_263967_player_76561198355750091",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round23_ct_tick_259362_263967_player_76561198355750091_features.parquet",
+      "total_frames": 1148,
+      "total_seconds": 35.84,
+      "scene_cuts_total": 7,
+      "spectator_frames": 281,
+      "spectator_seconds": 8.78,
+      "spectator_share_pct": 24.48,
+      "cluster_intervals_s": [
+        [
+          27.125,
+          35.875
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round23_ct_tick_259362_267879_player_76561198370068025",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round23_ct_tick_259362_267879_player_76561198370068025_features.parquet",
+      "total_frames": 2127,
+      "total_seconds": 66.44,
+      "scene_cuts_total": 18,
+      "spectator_frames": 319,
+      "spectator_seconds": 9.97,
+      "spectator_share_pct": 15.0,
+      "cluster_intervals_s": [
+        [
+          19.906,
+          23.25
+        ],
+        [
+          43.938,
+          50.5
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round2_ct_tick_14209_22128_player_76561198346885297",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round2_ct_tick_14209_22128_player_76561198346885297_features.parquet",
+      "total_frames": 2603,
+      "total_seconds": 81.31,
+      "scene_cuts_total": 12,
+      "spectator_frames": 398,
+      "spectator_seconds": 12.44,
+      "spectator_share_pct": 15.29,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          12.438
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round2_t_tick_14209_19872_player_76561198355750091",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round2_t_tick_14209_19872_player_76561198355750091_features.parquet",
+      "total_frames": 1414,
+      "total_seconds": 44.16,
+      "scene_cuts_total": 6,
+      "spectator_frames": 143,
+      "spectator_seconds": 4.47,
+      "spectator_share_pct": 10.11,
+      "cluster_intervals_s": [
+        [
+          18.656,
+          23.094
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round2_t_tick_14209_20880_player_76561198398574836",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round2_t_tick_14209_20880_player_76561198398574836_features.parquet",
+      "total_frames": 1666,
+      "total_seconds": 52.03,
+      "scene_cuts_total": 7,
+      "spectator_frames": 96,
+      "spectator_seconds": 3.0,
+      "spectator_share_pct": 5.76,
+      "cluster_intervals_s": [
+        [
+          20.125,
+          23.094
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round3_t_tick_22132_31638_player_76561198355750091",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round3_t_tick_22132_31638_player_76561198355750091_features.parquet",
+      "total_frames": 2374,
+      "total_seconds": 74.16,
+      "scene_cuts_total": 7,
+      "spectator_frames": 344,
+      "spectator_seconds": 10.75,
+      "spectator_share_pct": 14.49,
+      "cluster_intervals_s": [
+        [
+          1.719,
+          12.438
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round4_ct_tick_32569_39638_player_76561198346885297",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round4_ct_tick_32569_39638_player_76561198346885297_features.parquet",
+      "total_frames": 1765,
+      "total_seconds": 55.12,
+      "scene_cuts_total": 7,
+      "spectator_frames": 150,
+      "spectator_seconds": 4.69,
+      "spectator_share_pct": 8.5,
+      "cluster_intervals_s": [
+        [
+          4.25,
+          8.906
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round4_t_tick_32569_38030_player_76561198370068025",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round4_t_tick_32569_38030_player_76561198370068025_features.parquet",
+      "total_frames": 2775,
+      "total_seconds": 86.69,
+      "scene_cuts_total": 24,
+      "spectator_frames": 689,
+      "spectator_seconds": 21.53,
+      "spectator_share_pct": 24.83,
+      "cluster_intervals_s": [
+        [
+          21.75,
+          32.531
+        ],
+        [
+          41.219,
+          51.906
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round5_t_tick_39646_47107_player_76561198398574836",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round5_t_tick_39646_47107_player_76561198398574836_features.parquet",
+      "total_frames": 2340,
+      "total_seconds": 73.09,
+      "scene_cuts_total": 24,
+      "spectator_frames": 751,
+      "spectator_seconds": 23.47,
+      "spectator_share_pct": 32.09,
+      "cluster_intervals_s": [
+        [
+          36.438,
+          59.875
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round7_ct_tick_66519_77915_player_76561198346885297",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round7_ct_tick_66519_77915_player_76561198346885297_features.parquet",
+      "total_frames": 2847,
+      "total_seconds": 88.94,
+      "scene_cuts_total": 8,
+      "spectator_frames": 76,
+      "spectator_seconds": 2.38,
+      "spectator_share_pct": 2.67,
+      "cluster_intervals_s": [
+        [
+          21.062,
+          23.406
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round7_t_tick_66519_74890_player_76561198370068025",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round7_t_tick_66519_74890_player_76561198370068025_features.parquet",
+      "total_frames": 2195,
+      "total_seconds": 68.56,
+      "scene_cuts_total": 15,
+      "spectator_frames": 193,
+      "spectator_seconds": 6.03,
+      "spectator_share_pct": 8.79,
+      "cluster_intervals_s": [
+        [
+          62.5,
+          68.5
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round7_t_tick_66519_77026_player_76561198398574836",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round7_t_tick_66519_77026_player_76561198398574836_features.parquet",
+      "total_frames": 2623,
+      "total_seconds": 81.94,
+      "scene_cuts_total": 6,
+      "spectator_frames": 305,
+      "spectator_seconds": 9.53,
+      "spectator_share_pct": 11.63,
+      "cluster_intervals_s": [
+        [
+          28.219,
+          37.719
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round8_t_tick_77944_84211_player_76561198380609882",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round8_t_tick_77944_84211_player_76561198380609882_features.parquet",
+      "total_frames": 1566,
+      "total_seconds": 48.91,
+      "scene_cuts_total": 9,
+      "spectator_frames": 72,
+      "spectator_seconds": 2.25,
+      "spectator_share_pct": 4.6,
+      "cluster_intervals_s": [
+        [
+          40.531,
+          42.75
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round8_t_tick_77944_87259_player_76561198146323670",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round8_t_tick_77944_87259_player_76561198146323670_features.parquet",
+      "total_frames": 2327,
+      "total_seconds": 72.69,
+      "scene_cuts_total": 6,
+      "spectator_frames": 124,
+      "spectator_seconds": 3.88,
+      "spectator_share_pct": 5.33,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          3.875
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round8_t_tick_77944_87259_player_76561198355750091",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round8_t_tick_77944_87259_player_76561198355750091_features.parquet",
+      "total_frames": 2327,
+      "total_seconds": 72.69,
+      "scene_cuts_total": 12,
+      "spectator_frames": 397,
+      "spectator_seconds": 12.41,
+      "spectator_share_pct": 17.06,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          12.406
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round9_t_tick_89323_95978_player_76561198355750091",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round9_t_tick_89323_95978_player_76561198355750091_features.parquet",
+      "total_frames": 1663,
+      "total_seconds": 51.94,
+      "scene_cuts_total": 9,
+      "spectator_frames": 348,
+      "spectator_seconds": 10.88,
+      "spectator_share_pct": 20.93,
+      "cluster_intervals_s": [
+        [
+          33.906,
+          44.75
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round9_t_tick_89323_96674_player_76561198146323670",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round9_t_tick_89323_96674_player_76561198146323670_features.parquet",
+      "total_frames": 1836,
+      "total_seconds": 57.34,
+      "scene_cuts_total": 15,
+      "spectator_frames": 450,
+      "spectator_seconds": 14.06,
+      "spectator_share_pct": 24.51,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          3.438
+        ],
+        [
+          33.906,
+          44.5
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round9_t_tick_89323_99890_player_76561198398574836",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round9_t_tick_89323_99890_player_76561198398574836_features.parquet",
+      "total_frames": 2640,
+      "total_seconds": 82.47,
+      "scene_cuts_total": 24,
+      "spectator_frames": 980,
+      "spectator_seconds": 30.62,
+      "spectator_share_pct": 37.12,
+      "cluster_intervals_s": [
+        [
+          20.344,
+          50.938
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408093547288403881_de_dust2_round1_t_tick_1150_9384_player_76561198967583268",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408093547288403881_de_dust2_round1_t_tick_1150_9384_player_76561198967583268_features.parquet",
+      "total_frames": 1453,
+      "total_seconds": 45.38,
+      "scene_cuts_total": 11,
+      "spectator_frames": 347,
+      "spectator_seconds": 10.84,
+      "spectator_share_pct": 23.88,
+      "cluster_intervals_s": [
+        [
+          11.375,
+          22.188
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round10_ct_tick_83467_87799_player_76561199037017390",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round10_ct_tick_83467_87799_player_76561199037017390_features.parquet",
+      "total_frames": 4233,
+      "total_seconds": 132.25,
+      "scene_cuts_total": 14,
+      "spectator_frames": 311,
+      "spectator_seconds": 9.72,
+      "spectator_share_pct": 7.35,
+      "cluster_intervals_s": [
+        [
+          19.688,
+          22.344
+        ],
+        [
+          98.312,
+          105.312
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round10_ct_tick_83467_88279_player_76561198143868310",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round10_ct_tick_83467_88279_player_76561198143868310_features.parquet",
+      "total_frames": 1202,
+      "total_seconds": 37.53,
+      "scene_cuts_total": 15,
+      "spectator_frames": 437,
+      "spectator_seconds": 13.66,
+      "spectator_share_pct": 36.36,
+      "cluster_intervals_s": [
+        [
+          23.938,
+          37.562
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round10_t_tick_83467_88015_player_76561198280130752",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round10_t_tick_83467_88015_player_76561198280130752_features.parquet",
+      "total_frames": 1136,
+      "total_seconds": 35.47,
+      "scene_cuts_total": 10,
+      "spectator_frames": 117,
+      "spectator_seconds": 3.66,
+      "spectator_share_pct": 10.3,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          3.656
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round10_t_tick_83467_90055_player_76561198325928293",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round10_t_tick_83467_90055_player_76561198325928293_features.parquet",
+      "total_frames": 1646,
+      "total_seconds": 51.41,
+      "scene_cuts_total": 24,
+      "spectator_frames": 1457,
+      "spectator_seconds": 45.53,
+      "spectator_share_pct": 88.52,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          45.531
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round11_ct_tick_90071_103813_player_76561198800806113",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round11_ct_tick_90071_103813_player_76561198800806113_features.parquet",
+      "total_frames": 3435,
+      "total_seconds": 107.31,
+      "scene_cuts_total": 10,
+      "spectator_frames": 334,
+      "spectator_seconds": 10.44,
+      "spectator_share_pct": 9.72,
+      "cluster_intervals_s": [
+        [
+          11.438,
+          21.844
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round11_ct_tick_90071_96157_player_76561198325066684",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round11_ct_tick_90071_96157_player_76561198325066684_features.parquet",
+      "total_frames": 1520,
+      "total_seconds": 47.47,
+      "scene_cuts_total": 8,
+      "spectator_frames": 367,
+      "spectator_seconds": 11.47,
+      "spectator_share_pct": 24.14,
+      "cluster_intervals_s": [
+        [
+          11.438,
+          22.875
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round11_t_tick_90071_104581_player_76561198113918779",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round11_t_tick_90071_104581_player_76561198113918779_features.parquet",
+      "total_frames": 3626,
+      "total_seconds": 113.28,
+      "scene_cuts_total": 7,
+      "spectator_frames": 127,
+      "spectator_seconds": 3.97,
+      "spectator_share_pct": 3.5,
+      "cluster_intervals_s": [
+        [
+          18.906,
+          22.844
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round11_t_tick_90071_106093_player_76561198325928293",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round11_t_tick_90071_106093_player_76561198325928293_features.parquet",
+      "total_frames": 1005,
+      "total_seconds": 31.38,
+      "scene_cuts_total": 19,
+      "spectator_frames": 365,
+      "spectator_seconds": 11.41,
+      "spectator_share_pct": 36.32,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          11.406
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round11_t_tick_90071_96709_player_76561198280130752",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round11_t_tick_90071_96709_player_76561198280130752_features.parquet",
+      "total_frames": 788,
+      "total_seconds": 24.59,
+      "scene_cuts_total": 10,
+      "spectator_frames": 398,
+      "spectator_seconds": 12.44,
+      "spectator_share_pct": 50.51,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          12.438
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round13_ct_tick_116625_119715_player_76561198143868310",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round13_ct_tick_116625_119715_player_76561198143868310_features.parquet",
+      "total_frames": 770,
+      "total_seconds": 24.03,
+      "scene_cuts_total": 9,
+      "spectator_frames": 405,
+      "spectator_seconds": 12.66,
+      "spectator_share_pct": 52.6,
+      "cluster_intervals_s": [
+        [
+          11.438,
+          24.062
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round13_ct_tick_116625_125427_player_76561198800806113",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round13_ct_tick_116625_125427_player_76561198800806113_features.parquet",
+      "total_frames": 1524,
+      "total_seconds": 47.59,
+      "scene_cuts_total": 9,
+      "spectator_frames": 242,
+      "spectator_seconds": 7.56,
+      "spectator_share_pct": 15.88,
+      "cluster_intervals_s": [
+        [
+          2.906,
+          10.438
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round13_t_tick_116625_124539_player_76561198862743777",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round13_t_tick_116625_124539_player_76561198862743777_features.parquet",
+      "total_frames": 1977,
+      "total_seconds": 61.75,
+      "scene_cuts_total": 24,
+      "spectator_frames": 661,
+      "spectator_seconds": 20.66,
+      "spectator_share_pct": 33.43,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          20.656
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round14_t_tick_125454_137339_player_76561199229368469",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round14_t_tick_125454_137339_player_76561199229368469_features.parquet",
+      "total_frames": 2970,
+      "total_seconds": 92.78,
+      "scene_cuts_total": 7,
+      "spectator_frames": 397,
+      "spectator_seconds": 12.41,
+      "spectator_share_pct": 13.37,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          12.406
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round15_ct_tick_137361_142793_player_76561198271595372",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round15_ct_tick_137361_142793_player_76561198271595372_features.parquet",
+      "total_frames": 1356,
+      "total_seconds": 42.34,
+      "scene_cuts_total": 14,
+      "spectator_frames": 575,
+      "spectator_seconds": 17.97,
+      "spectator_share_pct": 42.4,
+      "cluster_intervals_s": [
+        [
+          23.406,
+          41.344
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round15_ct_tick_137361_146610_player_76561198143868310",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round15_ct_tick_137361_146610_player_76561198143868310_features.parquet",
+      "total_frames": 2309,
+      "total_seconds": 72.12,
+      "scene_cuts_total": 12,
+      "spectator_frames": 157,
+      "spectator_seconds": 4.91,
+      "spectator_share_pct": 6.8,
+      "cluster_intervals_s": [
+        [
+          19.562,
+          24.438
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round15_t_tick_137361_139649_player_76561198325928293",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round15_t_tick_137361_139649_player_76561198325928293_features.parquet",
+      "total_frames": 570,
+      "total_seconds": 17.78,
+      "scene_cuts_total": 11,
+      "spectator_frames": 268,
+      "spectator_seconds": 8.38,
+      "spectator_share_pct": 47.02,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          8.375
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round15_t_tick_137361_145337_player_76561198280130752",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round15_t_tick_137361_145337_player_76561198280130752_features.parquet",
+      "total_frames": 1991,
+      "total_seconds": 62.19,
+      "scene_cuts_total": 13,
+      "spectator_frames": 761,
+      "spectator_seconds": 23.78,
+      "spectator_share_pct": 38.22,
+      "cluster_intervals_s": [
+        [
+          32.375,
+          56.125
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round17_ct_tick_153638_160351_player_76561198325928293",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round17_ct_tick_153638_160351_player_76561198325928293_features.parquet",
+      "total_frames": 1676,
+      "total_seconds": 52.34,
+      "scene_cuts_total": 20,
+      "spectator_frames": 863,
+      "spectator_seconds": 26.97,
+      "spectator_share_pct": 51.49,
+      "cluster_intervals_s": [
+        [
+          14.562,
+          25.812
+        ],
+        [
+          36.531,
+          52.188
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round17_t_tick_153638_160975_player_76561198325066684",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round17_t_tick_153638_160975_player_76561198325066684_features.parquet",
+      "total_frames": 1833,
+      "total_seconds": 57.25,
+      "scene_cuts_total": 5,
+      "spectator_frames": 177,
+      "spectator_seconds": 5.53,
+      "spectator_share_pct": 9.66,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          5.531
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round18_t_tick_161948_165325_player_76561198800806113",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round18_t_tick_161948_165325_player_76561198800806113_features.parquet",
+      "total_frames": 842,
+      "total_seconds": 26.28,
+      "scene_cuts_total": 8,
+      "spectator_frames": 57,
+      "spectator_seconds": 1.78,
+      "spectator_share_pct": 6.77,
+      "cluster_intervals_s": [
+        [
+          20.938,
+          22.688
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round18_t_tick_161948_166333_player_76561198143868310",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round18_t_tick_161948_166333_player_76561198143868310_features.parquet",
+      "total_frames": 726,
+      "total_seconds": 22.66,
+      "scene_cuts_total": 8,
+      "spectator_frames": 257,
+      "spectator_seconds": 8.03,
+      "spectator_share_pct": 35.4,
+      "cluster_intervals_s": [
+        [
+          4.469,
+          12.469
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round19_ct_tick_167238_171931_player_76561198862743777",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round19_ct_tick_167238_171931_player_76561198862743777_features.parquet",
+      "total_frames": 1171,
+      "total_seconds": 36.56,
+      "scene_cuts_total": 6,
+      "spectator_frames": 68,
+      "spectator_seconds": 2.12,
+      "spectator_share_pct": 5.81,
+      "cluster_intervals_s": [
+        [
+          34.5,
+          36.594
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round19_ct_tick_167238_172555_player_76561198325928293",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round19_ct_tick_167238_172555_player_76561198325928293_features.parquet",
+      "total_frames": 1327,
+      "total_seconds": 41.44,
+      "scene_cuts_total": 30,
+      "spectator_frames": 860,
+      "spectator_seconds": 26.88,
+      "spectator_share_pct": 64.81,
+      "cluster_intervals_s": [
+        [
+          14.625,
+          41.469
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round19_t_tick_167238_171187_player_76561198800806113",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round19_t_tick_167238_171187_player_76561198800806113_features.parquet",
+      "total_frames": 985,
+      "total_seconds": 30.75,
+      "scene_cuts_total": 9,
+      "spectator_frames": 425,
+      "spectator_seconds": 13.28,
+      "spectator_share_pct": 43.15,
+      "cluster_intervals_s": [
+        [
+          0.469,
+          13.719
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round19_t_tick_167238_173443_player_76561198271595372",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round19_t_tick_167238_173443_player_76561198271595372_features.parquet",
+      "total_frames": 1549,
+      "total_seconds": 48.38,
+      "scene_cuts_total": 21,
+      "spectator_frames": 804,
+      "spectator_seconds": 25.12,
+      "spectator_share_pct": 51.9,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          12.438
+        ],
+        [
+          34.5,
+          47.156
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round19_t_tick_167238_175483_player_76561199037017390",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round19_t_tick_167238_175483_player_76561199037017390_features.parquet",
+      "total_frames": 2059,
+      "total_seconds": 64.31,
+      "scene_cuts_total": 18,
+      "spectator_frames": 946,
+      "spectator_seconds": 29.56,
+      "spectator_share_pct": 45.94,
+      "cluster_intervals_s": [
+        [
+          34.5,
+          64.031
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round20_ct_tick_178049_182880_player_76561198325928293",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round20_ct_tick_178049_182880_player_76561198325928293_features.parquet",
+      "total_frames": 1205,
+      "total_seconds": 37.62,
+      "scene_cuts_total": 7,
+      "spectator_frames": 407,
+      "spectator_seconds": 12.72,
+      "spectator_share_pct": 33.78,
+      "cluster_intervals_s": [
+        [
+          22.188,
+          34.875
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round20_ct_tick_178049_185328_player_76561199229368469",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round20_ct_tick_178049_185328_player_76561199229368469_features.parquet",
+      "total_frames": 955,
+      "total_seconds": 29.81,
+      "scene_cuts_total": 5,
+      "spectator_frames": 184,
+      "spectator_seconds": 5.75,
+      "spectator_share_pct": 19.27,
+      "cluster_intervals_s": [
+        [
+          22.406,
+          28.125
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round20_ct_tick_178049_189217_player_76561198280130752",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round20_ct_tick_178049_189217_player_76561198280130752_features.parquet",
+      "total_frames": 2789,
+      "total_seconds": 87.12,
+      "scene_cuts_total": 5,
+      "spectator_frames": 200,
+      "spectator_seconds": 6.25,
+      "spectator_share_pct": 7.17,
+      "cluster_intervals_s": [
+        [
+          16.406,
+          22.625
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round20_t_tick_178049_182976_player_76561198800806113",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round20_t_tick_178049_182976_player_76561198800806113_features.parquet",
+      "total_frames": 1229,
+      "total_seconds": 38.38,
+      "scene_cuts_total": 10,
+      "spectator_frames": 191,
+      "spectator_seconds": 5.97,
+      "spectator_share_pct": 15.54,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          5.969
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round21_t_tick_189223_192727_player_76561198271595372",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round21_t_tick_189223_192727_player_76561198271595372_features.parquet",
+      "total_frames": 874,
+      "total_seconds": 27.28,
+      "scene_cuts_total": 13,
+      "spectator_frames": 302,
+      "spectator_seconds": 9.44,
+      "spectator_share_pct": 34.55,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          9.438
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round21_t_tick_189223_197791_player_76561198325066684",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round21_t_tick_189223_197791_player_76561198325066684_features.parquet",
+      "total_frames": 2140,
+      "total_seconds": 66.84,
+      "scene_cuts_total": 8,
+      "spectator_frames": 373,
+      "spectator_seconds": 11.66,
+      "spectator_share_pct": 17.43,
+      "cluster_intervals_s": [
+        [
+          0.812,
+          12.438
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round21_t_tick_189223_204584_player_76561198143868310",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round21_t_tick_189223_204584_player_76561198143868310_features.parquet",
+      "total_frames": 3838,
+      "total_seconds": 119.91,
+      "scene_cuts_total": 14,
+      "spectator_frames": 419,
+      "spectator_seconds": 13.09,
+      "spectator_share_pct": 10.92,
+      "cluster_intervals_s": [
+        [
+          77.188,
+          90.25
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round21_t_tick_189223_204584_player_76561198800806113",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round21_t_tick_189223_204584_player_76561198800806113_features.parquet",
+      "total_frames": 3838,
+      "total_seconds": 119.91,
+      "scene_cuts_total": 5,
+      "spectator_frames": 338,
+      "spectator_seconds": 10.56,
+      "spectator_share_pct": 8.81,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          10.562
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round22_ct_tick_204606_214454_player_76561198280130752",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round22_ct_tick_204606_214454_player_76561198280130752_features.parquet",
+      "total_frames": 2461,
+      "total_seconds": 76.88,
+      "scene_cuts_total": 8,
+      "spectator_frames": 310,
+      "spectator_seconds": 9.69,
+      "spectator_share_pct": 12.6,
+      "cluster_intervals_s": [
+        [
+          1.156,
+          10.812
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round22_t_tick_204606_214718_player_76561198143868310",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round22_t_tick_204606_214718_player_76561198143868310_features.parquet",
+      "total_frames": 2527,
+      "total_seconds": 78.94,
+      "scene_cuts_total": 17,
+      "spectator_frames": 837,
+      "spectator_seconds": 26.16,
+      "spectator_share_pct": 33.12,
+      "cluster_intervals_s": [
+        [
+          21.875,
+          39.625
+        ],
+        [
+          70.625,
+          78.969
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round23_ct_tick_215628_218734_player_76561198280130752",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round23_ct_tick_215628_218734_player_76561198280130752_features.parquet",
+      "total_frames": 775,
+      "total_seconds": 24.19,
+      "scene_cuts_total": 9,
+      "spectator_frames": 477,
+      "spectator_seconds": 14.91,
+      "spectator_share_pct": 61.55,
+      "cluster_intervals_s": [
+        [
+          9.344,
+          24.219
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round23_ct_tick_215628_227182_player_76561198325928293",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round23_ct_tick_215628_227182_player_76561198325928293_features.parquet",
+      "total_frames": 2887,
+      "total_seconds": 90.19,
+      "scene_cuts_total": 5,
+      "spectator_frames": 161,
+      "spectator_seconds": 5.03,
+      "spectator_share_pct": 5.58,
+      "cluster_intervals_s": [
+        [
+          18.406,
+          23.406
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round23_ct_tick_215628_227182_player_76561199229368469",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round23_ct_tick_215628_227182_player_76561199229368469_features.parquet",
+      "total_frames": 2887,
+      "total_seconds": 90.19,
+      "scene_cuts_total": 18,
+      "spectator_frames": 640,
+      "spectator_seconds": 20.0,
+      "spectator_share_pct": 22.17,
+      "cluster_intervals_s": [
+        [
+          8.406,
+          28.375
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round23_t_tick_215628_218782_player_76561198271595372",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round23_t_tick_215628_218782_player_76561198271595372_features.parquet",
+      "total_frames": 787,
+      "total_seconds": 24.56,
+      "scene_cuts_total": 18,
+      "spectator_frames": 741,
+      "spectator_seconds": 23.16,
+      "spectator_share_pct": 94.16,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          23.156
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round23_t_tick_215628_220030_player_76561198800806113",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round23_t_tick_215628_220030_player_76561198800806113_features.parquet",
+      "total_frames": 2638,
+      "total_seconds": 82.41,
+      "scene_cuts_total": 12,
+      "spectator_frames": 389,
+      "spectator_seconds": 12.16,
+      "spectator_share_pct": 14.75,
+      "cluster_intervals_s": [
+        [
+          0.312,
+          12.438
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round23_t_tick_215628_226270_player_76561198325066684",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round23_t_tick_215628_226270_player_76561198325066684_features.parquet",
+      "total_frames": 2659,
+      "total_seconds": 83.06,
+      "scene_cuts_total": 14,
+      "spectator_frames": 298,
+      "spectator_seconds": 9.31,
+      "spectator_share_pct": 11.21,
+      "cluster_intervals_s": [
+        [
+          34.469,
+          43.75
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round24_ct_tick_227188_232876_player_76561199229368469",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round24_ct_tick_227188_232876_player_76561199229368469_features.parquet",
+      "total_frames": 1420,
+      "total_seconds": 44.34,
+      "scene_cuts_total": 9,
+      "spectator_frames": 300,
+      "spectator_seconds": 9.38,
+      "spectator_share_pct": 21.13,
+      "cluster_intervals_s": [
+        [
+          35.031,
+          44.375
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round24_t_tick_227188_231844_player_76561198143868310",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round24_t_tick_227188_231844_player_76561198143868310_features.parquet",
+      "total_frames": 1023,
+      "total_seconds": 31.94,
+      "scene_cuts_total": 8,
+      "spectator_frames": 114,
+      "spectator_seconds": 3.56,
+      "spectator_share_pct": 11.14,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          3.562
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round26_ct_tick_244628_255809_player_76561198113918779",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round26_ct_tick_244628_255809_player_76561198113918779_features.parquet",
+      "total_frames": 2793,
+      "total_seconds": 87.25,
+      "scene_cuts_total": 8,
+      "spectator_frames": 346,
+      "spectator_seconds": 10.81,
+      "spectator_share_pct": 12.39,
+      "cluster_intervals_s": [
+        [
+          19.344,
+          30.125
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round26_t_tick_244628_255641_player_76561198325066684",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round26_t_tick_244628_255641_player_76561198325066684_features.parquet",
+      "total_frames": 2751,
+      "total_seconds": 85.94,
+      "scene_cuts_total": 24,
+      "spectator_frames": 1064,
+      "spectator_seconds": 33.25,
+      "spectator_share_pct": 38.68,
+      "cluster_intervals_s": [
+        [
+          1.969,
+          12.469
+        ],
+        [
+          17.938,
+          40.625
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round2_ct_tick_9051_15151_player_76561198271595372",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round2_ct_tick_9051_15151_player_76561198271595372_features.parquet",
+      "total_frames": 3036,
+      "total_seconds": 94.84,
+      "scene_cuts_total": 10,
+      "spectator_frames": 135,
+      "spectator_seconds": 4.22,
+      "spectator_share_pct": 4.45,
+      "cluster_intervals_s": [
+        [
+          18.531,
+          22.719
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round2_t_tick_9051_12991_player_76561198325928293",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round2_t_tick_9051_12991_player_76561198325928293_features.parquet",
+      "total_frames": 983,
+      "total_seconds": 30.69,
+      "scene_cuts_total": 6,
+      "spectator_frames": 243,
+      "spectator_seconds": 7.59,
+      "spectator_share_pct": 24.72,
+      "cluster_intervals_s": [
+        [
+          4.594,
+          12.156
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round2_t_tick_9051_13375_player_76561199229368469",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round2_t_tick_9051_13375_player_76561199229368469_features.parquet",
+      "total_frames": 1993,
+      "total_seconds": 62.25,
+      "scene_cuts_total": 23,
+      "spectator_frames": 714,
+      "spectator_seconds": 22.31,
+      "spectator_share_pct": 35.83,
+      "cluster_intervals_s": [
+        [
+          29.438,
+          51.719
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round2_t_tick_9051_14263_player_76561198280130752",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round2_t_tick_9051_14263_player_76561198280130752_features.parquet",
+      "total_frames": 1301,
+      "total_seconds": 40.62,
+      "scene_cuts_total": 9,
+      "spectator_frames": 371,
+      "spectator_seconds": 11.59,
+      "spectator_share_pct": 28.52,
+      "cluster_intervals_s": [
+        [
+          0.906,
+          12.469
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round3_ct_tick_15171_23556_player_76561199037017390",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round3_ct_tick_15171_23556_player_76561199037017390_features.parquet",
+      "total_frames": 2094,
+      "total_seconds": 65.41,
+      "scene_cuts_total": 7,
+      "spectator_frames": 135,
+      "spectator_seconds": 4.22,
+      "spectator_share_pct": 6.45,
+      "cluster_intervals_s": [
+        [
+          18.531,
+          22.719
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round3_t_tick_15171_18228_player_76561198325928293",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round3_t_tick_15171_18228_player_76561198325928293_features.parquet",
+      "total_frames": 762,
+      "total_seconds": 23.78,
+      "scene_cuts_total": 9,
+      "spectator_frames": 277,
+      "spectator_seconds": 8.66,
+      "spectator_share_pct": 36.35,
+      "cluster_intervals_s": [
+        [
+          3.812,
+          12.438
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round3_t_tick_15171_18300_player_76561198862743777",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round3_t_tick_15171_18300_player_76561198862743777_features.parquet",
+      "total_frames": 781,
+      "total_seconds": 24.38,
+      "scene_cuts_total": 8,
+      "spectator_frames": 84,
+      "spectator_seconds": 2.62,
+      "spectator_share_pct": 10.76,
+      "cluster_intervals_s": [
+        [
+          20.156,
+          22.75
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round4_ct_tick_27334_32874_player_76561198271595372",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round4_ct_tick_27334_32874_player_76561198271595372_features.parquet",
+      "total_frames": 1793,
+      "total_seconds": 56.0,
+      "scene_cuts_total": 11,
+      "spectator_frames": 335,
+      "spectator_seconds": 10.47,
+      "spectator_share_pct": 18.68,
+      "cluster_intervals_s": [
+        [
+          35.531,
+          45.969
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round5_ct_tick_32876_36743_player_76561198143868310",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round5_ct_tick_32876_36743_player_76561198143868310_features.parquet",
+      "total_frames": 964,
+      "total_seconds": 30.09,
+      "scene_cuts_total": 8,
+      "spectator_frames": 399,
+      "spectator_seconds": 12.47,
+      "spectator_share_pct": 41.39,
+      "cluster_intervals_s": [
+        [
+          17.688,
+          30.125
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round5_t_tick_32876_39815_player_76561199229368469",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round5_t_tick_32876_39815_player_76561199229368469_features.parquet",
+      "total_frames": 2769,
+      "total_seconds": 86.5,
+      "scene_cuts_total": 9,
+      "spectator_frames": 55,
+      "spectator_seconds": 1.72,
+      "spectator_share_pct": 1.99,
+      "cluster_intervals_s": [
+        [
+          19.969,
+          21.656
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round6_ct_tick_40982_48558_player_76561198271595372",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round6_ct_tick_40982_48558_player_76561198271595372_features.parquet",
+      "total_frames": 2421,
+      "total_seconds": 75.62,
+      "scene_cuts_total": 7,
+      "spectator_frames": 146,
+      "spectator_seconds": 4.56,
+      "spectator_share_pct": 6.03,
+      "cluster_intervals_s": [
+        [
+          30.594,
+          35.125
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round6_ct_tick_40982_49038_player_76561198143868310",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round6_ct_tick_40982_49038_player_76561198143868310_features.parquet",
+      "total_frames": 2013,
+      "total_seconds": 62.88,
+      "scene_cuts_total": 16,
+      "spectator_frames": 480,
+      "spectator_seconds": 15.0,
+      "spectator_share_pct": 23.85,
+      "cluster_intervals_s": [
+        [
+          7.344,
+          11.656
+        ],
+        [
+          20.688,
+          31.312
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round6_t_tick_40982_44910_player_76561198862743777",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round6_t_tick_40982_44910_player_76561198862743777_features.parquet",
+      "total_frames": 980,
+      "total_seconds": 30.59,
+      "scene_cuts_total": 14,
+      "spectator_frames": 643,
+      "spectator_seconds": 20.09,
+      "spectator_share_pct": 65.61,
+      "cluster_intervals_s": [
+        [
+          1.656,
+          21.75
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round6_t_tick_40982_52998_player_76561198325928293",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round6_t_tick_40982_52998_player_76561198325928293_features.parquet",
+      "total_frames": 3003,
+      "total_seconds": 93.81,
+      "scene_cuts_total": 27,
+      "spectator_frames": 1305,
+      "spectator_seconds": 40.78,
+      "spectator_share_pct": 43.46,
+      "cluster_intervals_s": [
+        [
+          0.688,
+          41.438
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round6_t_tick_40982_54486_player_76561198280130752",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round6_t_tick_40982_54486_player_76561198280130752_features.parquet",
+      "total_frames": 1101,
+      "total_seconds": 34.38,
+      "scene_cuts_total": 17,
+      "spectator_frames": 398,
+      "spectator_seconds": 12.44,
+      "spectator_share_pct": 36.15,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          12.438
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round7_ct_tick_54494_59220_player_76561198143868310",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round7_ct_tick_54494_59220_player_76561198143868310_features.parquet",
+      "total_frames": 2170,
+      "total_seconds": 67.78,
+      "scene_cuts_total": 22,
+      "spectator_frames": 866,
+      "spectator_seconds": 27.06,
+      "spectator_share_pct": 39.91,
+      "cluster_intervals_s": [
+        [
+          15.656,
+          27.312
+        ],
+        [
+          52.469,
+          67.812
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round7_t_tick_54494_59196_player_76561198862743777",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round7_t_tick_54494_59196_player_76561198862743777_features.parquet",
+      "total_frames": 1299,
+      "total_seconds": 40.56,
+      "scene_cuts_total": 9,
+      "spectator_frames": 359,
+      "spectator_seconds": 11.22,
+      "spectator_share_pct": 27.64,
+      "cluster_intervals_s": [
+        [
+          1.25,
+          12.438
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round7_t_tick_54494_62820_player_76561198325928293",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round7_t_tick_54494_62820_player_76561198325928293_features.parquet",
+      "total_frames": 2393,
+      "total_seconds": 74.75,
+      "scene_cuts_total": 21,
+      "spectator_frames": 1072,
+      "spectator_seconds": 33.5,
+      "spectator_share_pct": 44.8,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          16.625
+        ],
+        [
+          39.531,
+          56.375
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round8_t_tick_64178_68922_player_76561198280130752",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round8_t_tick_64178_68922_player_76561198280130752_features.parquet",
+      "total_frames": 1185,
+      "total_seconds": 37.0,
+      "scene_cuts_total": 12,
+      "spectator_frames": 201,
+      "spectator_seconds": 6.28,
+      "spectator_share_pct": 16.96,
+      "cluster_intervals_s": [
+        [
+          0.188,
+          6.438
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round8_t_tick_64178_69594_player_76561198113918779",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round8_t_tick_64178_69594_player_76561198113918779_features.parquet",
+      "total_frames": 1353,
+      "total_seconds": 42.25,
+      "scene_cuts_total": 5,
+      "spectator_frames": 265,
+      "spectator_seconds": 8.28,
+      "spectator_share_pct": 19.59,
+      "cluster_intervals_s": [
+        [
+          23.406,
+          31.656
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round9_ct_tick_73870_77208_player_76561198325066684",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round9_ct_tick_73870_77208_player_76561198325066684_features.parquet",
+      "total_frames": 832,
+      "total_seconds": 25.97,
+      "scene_cuts_total": 10,
+      "spectator_frames": 500,
+      "spectator_seconds": 15.62,
+      "spectator_share_pct": 60.1,
+      "cluster_intervals_s": [
+        [
+          10.406,
+          26.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round9_t_tick_73870_81840_player_76561198280130752",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round9_t_tick_73870_81840_player_76561198280130752_features.parquet",
+      "total_frames": 1990,
+      "total_seconds": 62.16,
+      "scene_cuts_total": 15,
+      "spectator_frames": 388,
+      "spectator_seconds": 12.12,
+      "spectator_share_pct": 19.5,
+      "cluster_intervals_s": [
+        [
+          0.344,
+          12.438
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round10_t_tick_67397_71123_player_76561199050197969",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round10_t_tick_67397_71123_player_76561199050197969_features.parquet",
+      "total_frames": 930,
+      "total_seconds": 29.03,
+      "scene_cuts_total": 9,
+      "spectator_frames": 123,
+      "spectator_seconds": 3.84,
+      "spectator_share_pct": 13.23,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          3.844
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round11_t_tick_73011_75878_player_76561199123135463",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round11_t_tick_73011_75878_player_76561199123135463_features.parquet",
+      "total_frames": 715,
+      "total_seconds": 22.31,
+      "scene_cuts_total": 8,
+      "spectator_frames": 210,
+      "spectator_seconds": 6.56,
+      "spectator_share_pct": 29.37,
+      "cluster_intervals_s": [
+        [
+          0.125,
+          6.656
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round11_t_tick_73011_79622_player_76561199042378254",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round11_t_tick_73011_79622_player_76561199042378254_features.parquet",
+      "total_frames": 1651,
+      "total_seconds": 51.56,
+      "scene_cuts_total": 14,
+      "spectator_frames": 339,
+      "spectator_seconds": 10.59,
+      "spectator_share_pct": 20.53,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          10.594
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round12_t_tick_81928_84738_player_76561199123135463",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round12_t_tick_81928_84738_player_76561199123135463_features.parquet",
+      "total_frames": 700,
+      "total_seconds": 21.84,
+      "scene_cuts_total": 11,
+      "spectator_frames": 374,
+      "spectator_seconds": 11.69,
+      "spectator_share_pct": 53.43,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          11.688
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round12_t_tick_81928_86970_player_76561199050197969",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round12_t_tick_81928_86970_player_76561199050197969_features.parquet",
+      "total_frames": 1258,
+      "total_seconds": 39.28,
+      "scene_cuts_total": 9,
+      "spectator_frames": 230,
+      "spectator_seconds": 7.19,
+      "spectator_share_pct": 18.28,
+      "cluster_intervals_s": [
+        [
+          10.562,
+          17.719
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round13_t_tick_91085_97943_player_76561199042378254",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round13_t_tick_91085_97943_player_76561199042378254_features.parquet",
+      "total_frames": 1713,
+      "total_seconds": 53.5,
+      "scene_cuts_total": 15,
+      "spectator_frames": 619,
+      "spectator_seconds": 19.34,
+      "spectator_share_pct": 36.14,
+      "cluster_intervals_s": [
+        [
+          18.812,
+          38.125
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round14_t_tick_97961_103490_player_76561199050197969",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round14_t_tick_97961_103490_player_76561199050197969_features.parquet",
+      "total_frames": 1380,
+      "total_seconds": 43.09,
+      "scene_cuts_total": 7,
+      "spectator_frames": 288,
+      "spectator_seconds": 9.0,
+      "spectator_share_pct": 20.87,
+      "cluster_intervals_s": [
+        [
+          19.719,
+          28.688
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round14_t_tick_97961_105002_player_76561199123135463",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round14_t_tick_97961_105002_player_76561199123135463_features.parquet",
+      "total_frames": 1758,
+      "total_seconds": 54.91,
+      "scene_cuts_total": 18,
+      "spectator_frames": 330,
+      "spectator_seconds": 10.31,
+      "spectator_share_pct": 18.77,
+      "cluster_intervals_s": [
+        [
+          39.281,
+          49.562
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round15_t_tick_105929_110599_player_76561199042378254",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round15_t_tick_105929_110599_player_76561199042378254_features.parquet",
+      "total_frames": 1166,
+      "total_seconds": 36.41,
+      "scene_cuts_total": 13,
+      "spectator_frames": 832,
+      "spectator_seconds": 26.0,
+      "spectator_share_pct": 71.36,
+      "cluster_intervals_s": [
+        [
+          1.688,
+          9.906
+        ],
+        [
+          14.188,
+          31.906
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round18_ct_tick_127827_132669_player_76561199050197969",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round18_ct_tick_127827_132669_player_76561199050197969_features.parquet",
+      "total_frames": 1210,
+      "total_seconds": 37.78,
+      "scene_cuts_total": 9,
+      "spectator_frames": 135,
+      "spectator_seconds": 4.22,
+      "spectator_share_pct": 11.16,
+      "cluster_intervals_s": [
+        [
+          20.188,
+          24.375
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round18_ct_tick_127827_133653_player_76561199042378254",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round18_ct_tick_127827_133653_player_76561199042378254_features.parquet",
+      "total_frames": 1456,
+      "total_seconds": 45.47,
+      "scene_cuts_total": 6,
+      "spectator_frames": 87,
+      "spectator_seconds": 2.72,
+      "spectator_share_pct": 5.98,
+      "cluster_intervals_s": [
+        [
+          20.188,
+          22.875
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round2_t_tick_10495_14525_player_76561199123135463",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round2_t_tick_10495_14525_player_76561199123135463_features.parquet",
+      "total_frames": 1006,
+      "total_seconds": 31.41,
+      "scene_cuts_total": 8,
+      "spectator_frames": 265,
+      "spectator_seconds": 8.28,
+      "spectator_share_pct": 26.34,
+      "cluster_intervals_s": [
+        [
+          4.188,
+          12.438
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round3_t_tick_18160_20866_player_76561199123135463",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round3_t_tick_18160_20866_player_76561199123135463_features.parquet",
+      "total_frames": 675,
+      "total_seconds": 21.06,
+      "scene_cuts_total": 6,
+      "spectator_frames": 297,
+      "spectator_seconds": 9.28,
+      "spectator_share_pct": 44.0,
+      "cluster_intervals_s": [
+        [
+          3.188,
+          12.438
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round4_t_tick_23746_28669_player_76561198351739380",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round4_t_tick_23746_28669_player_76561198351739380_features.parquet",
+      "total_frames": 1229,
+      "total_seconds": 38.38,
+      "scene_cuts_total": 10,
+      "spectator_frames": 556,
+      "spectator_seconds": 17.38,
+      "spectator_share_pct": 45.24,
+      "cluster_intervals_s": [
+        [
+          21.062,
+          38.406
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round6_t_tick_38308_41827_player_76561199050197969",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round6_t_tick_38308_41827_player_76561199050197969_features.parquet",
+      "total_frames": 878,
+      "total_seconds": 27.41,
+      "scene_cuts_total": 6,
+      "spectator_frames": 98,
+      "spectator_seconds": 3.06,
+      "spectator_share_pct": 11.16,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          3.062
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round6_t_tick_38308_42955_player_76561199042378254",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round6_t_tick_38308_42955_player_76561199042378254_features.parquet",
+      "total_frames": 1160,
+      "total_seconds": 36.22,
+      "scene_cuts_total": 13,
+      "spectator_frames": 586,
+      "spectator_seconds": 18.31,
+      "spectator_share_pct": 50.52,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          12.375
+        ],
+        [
+          30.25,
+          36.156
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round7_t_tick_44597_48743_player_76561199123135463",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round7_t_tick_44597_48743_player_76561199123135463_features.parquet",
+      "total_frames": 1034,
+      "total_seconds": 32.28,
+      "scene_cuts_total": 21,
+      "spectator_frames": 398,
+      "spectator_seconds": 12.44,
+      "spectator_share_pct": 38.49,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          12.438
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round7_t_tick_44597_50087_player_76561199050197969",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round7_t_tick_44597_50087_player_76561199050197969_features.parquet",
+      "total_frames": 1370,
+      "total_seconds": 42.78,
+      "scene_cuts_total": 26,
+      "spectator_frames": 398,
+      "spectator_seconds": 12.44,
+      "spectator_share_pct": 29.05,
+      "cluster_intervals_s": [
+        [
+          0.031,
+          12.438
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round9_t_tick_58924_62550_player_76561199123135463",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round9_t_tick_58924_62550_player_76561199123135463_features.parquet",
+      "total_frames": 905,
+      "total_seconds": 28.25,
+      "scene_cuts_total": 14,
+      "spectator_frames": 836,
+      "spectator_seconds": 26.12,
+      "spectator_share_pct": 92.38,
+      "cluster_intervals_s": [
+        [
+          1.656,
+          27.781
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round9_t_tick_58924_66246_player_76561199042378254",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round9_t_tick_58924_66246_player_76561199042378254_features.parquet",
+      "total_frames": 1829,
+      "total_seconds": 57.12,
+      "scene_cuts_total": 13,
+      "spectator_frames": 312,
+      "spectator_seconds": 9.75,
+      "spectator_share_pct": 17.06,
+      "cluster_intervals_s": [
+        [
+          28.812,
+          38.531
+        ]
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round9_t_tick_58924_66486_player_76561199050197969",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round9_t_tick_58924_66486_player_76561199050197969_features.parquet",
+      "total_frames": 1889,
+      "total_seconds": 59.0,
+      "scene_cuts_total": 11,
+      "spectator_frames": 190,
+      "spectator_seconds": 5.94,
+      "spectator_share_pct": 10.06,
+      "cluster_intervals_s": [
+        [
+          37.562,
+          43.469
+        ]
+      ]
+    }
+  ]
+}

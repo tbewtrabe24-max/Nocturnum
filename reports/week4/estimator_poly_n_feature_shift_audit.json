@@ -1,0 +1,68 @@
+{
+  "csgo": [
+    {
+      "clip_id": "g151-c-20220408101229287323360_de_dust2_round12_ct_tick_107020_116613_player_76561198143868310",
+      "corr_velocity": 0.924,
+      "corr_log_jerk_over_vel": 0.9546,
+      "corr_reversal_rate": 0.9808,
+      "corr_max_over_med_10s": 0.9727,
+      "mean_v_p7": 0.005252,
+      "mean_v_p5": 0.007069,
+      "pct_shift_velocity": 34.59
+    },
+    {
+      "clip_id": "g151-c-20220408101229287323360_de_dust2_round12_ct_tick_107020_116613_player_76561198271595372",
+      "corr_velocity": 0.9706,
+      "corr_log_jerk_over_vel": 0.9493,
+      "corr_reversal_rate": 0.9879,
+      "corr_max_over_med_10s": 0.9928,
+      "mean_v_p7": 0.002478,
+      "mean_v_p5": 0.003495,
+      "pct_shift_velocity": 41.02
+    }
+  ],
+  "valorant": [
+    {
+      "clip_id": "clip_10_1767845234741",
+      "corr_velocity": 0.9717,
+      "corr_log_jerk_over_vel": 0.8748,
+      "corr_reversal_rate": 1.0,
+      "corr_max_over_med_10s": 1.0,
+      "mean_v_p7": 0.004316,
+      "mean_v_p5": 0.005018,
+      "pct_shift_velocity": 16.24
+    },
+    {
+      "clip_id": "clip_10_1767991985938",
+      "corr_velocity": 0.9434,
+      "corr_log_jerk_over_vel": 0.8643,
+      "corr_reversal_rate": 1.0,
+      "corr_max_over_med_10s": 0.9856,
+      "mean_v_p7": 0.002335,
+      "mean_v_p5": 0.003116,
+      "pct_shift_velocity": 33.45
+    }
+  ],
+  "teapearce": [
+    {
+      "clip_id": "hdf5_aim_july2021_expert_1",
+      "corr_velocity": 0.9044,
+      "corr_log_jerk_over_vel": 0.8339,
+      "corr_reversal_rate": 0.7384,
+      "corr_max_over_med_10s": 0.6209,
+      "mean_v_p7": 0.017053,
+      "mean_v_p5": 0.017219,
+      "pct_shift_velocity": 0.97
+    },
+    {
+      "clip_id": "hdf5_aim_july2021_expert_10",
+      "corr_velocity": 0.9049,
+      "corr_log_jerk_over_vel": 0.8592,
+      "corr_reversal_rate": 0.9512,
+      "corr_max_over_med_10s": 0.7514,
+      "mean_v_p7": 0.017536,
+      "mean_v_p5": 0.017618,
+      "pct_shift_velocity": 0.47
+    }
+  ]
+}

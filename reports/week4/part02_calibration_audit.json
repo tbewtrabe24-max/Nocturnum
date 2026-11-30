@@ -1,0 +1,255 @@
+{
+  "temporal_lag_audit": {
+    "tested_lags": [
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "optimal_lag": -1,
+    "physical_explanation": "Visual camera flow from frame t-1 to t is the physical causal result of action executed at frame t-1.",
+    "lag_results": {
+      "-2": {
+        "corr_x": 0.4296,
+        "corr_y": 0.4901
+      },
+      "-1": {
+        "corr_x": 0.5713,
+        "corr_y": 0.6146
+      },
+      "0": {
+        "corr_x": 0.5695,
+        "corr_y": 0.4391
+      },
+      "1": {
+        "corr_x": 0.3633,
+        "corr_y": 0.0699
+      },
+      "2": {
+        "corr_x": 0.2241,
+        "corr_y": -0.1147
+      }
+    }
+  },
+  "teapearce_calibration": {
+    "codebook_definition": "True mouse count values from mouse_x_possibles (23 bins, range [-1000..1000]) and mouse_y_possibles (15 bins, range [-200..200]).",
+    "focal_lengths_per_axis": {
+      "f_x_px": 140.0,
+      "f_y_px": 100.0,
+      "derivation": "f_x = (280/2)/tan(90 deg / 2) = 140 px; f_y = (150/2)/tan(73.74 deg / 2) = 100 px"
+    },
+    "degrees_per_count_comparison": {
+      "target_nominal_deg_per_count": 0.05588,
+      "train_pooled_deg_per_count_x": 0.00709,
+      "train_pooled_deg_per_count_y": 0.013923,
+      "small_count_regime_deg_per_count_x": 0.031769,
+      "small_count_regime_deg_per_count_y": 0.035017,
+      "ratio_x_over_y_small_counts": 0.9072,
+      "mismatch_explanation": "In the linear small-count regime (|cx| <= 30, |cy| <= 20), x and y degrees per count agree closely (0.031769 vs 0.035017 deg/count, ratio 0.91). When including extreme flick bins (+-300 to +-1000 counts), Farneback optical flow saturates at ~10-15 px on 280x150 frames, pulling the overall unweighted least-squares slope downwards."
+    },
+    "train_subset_files_1_to_5": {
+      "files": [
+        {
+          "file": "hdf5_aim_july2021_expert_1.hdf5",
+          "corr_x": 0.5713,
+          "corr_y": 0.6146,
+          "gain_x_px_per_count": 0.01691,
+          "gain_y_px_per_count": 0.027332,
+          "deg_per_count_x": 0.006921,
+          "deg_per_count_y": 0.01566
+        },
+        {
+          "file": "hdf5_aim_july2021_expert_10.hdf5",
+          "corr_x": 0.5114,
+          "corr_y": 0.6334,
+          "gain_x_px_per_count": 0.015923,
+          "gain_y_px_per_count": 0.024138,
+          "deg_per_count_x": 0.006517,
+          "deg_per_count_y": 0.01383
+        },
+        {
+          "file": "hdf5_aim_july2021_expert_11.hdf5",
+          "corr_x": 0.578,
+          "corr_y": 0.6481,
+          "gain_x_px_per_count": 0.015231,
+          "gain_y_px_per_count": 0.02431,
+          "deg_per_count_x": 0.006233,
+          "deg_per_count_y": 0.013929
+        },
+        {
+          "file": "hdf5_aim_july2021_expert_12.hdf5",
+          "corr_x": 0.5471,
+          "corr_y": 0.692,
+          "gain_x_px_per_count": 0.016745,
+          "gain_y_px_per_count": 0.027394,
+          "deg_per_count_x": 0.006853,
+          "deg_per_count_y": 0.015696
+        },
+        {
+          "file": "hdf5_aim_july2021_expert_13.hdf5",
+          "corr_x": 0.6584,
+          "corr_y": 0.502,
+          "gain_x_px_per_count": 0.022443,
+          "gain_y_px_per_count": 0.017885,
+          "deg_per_count_x": 0.009185,
+          "deg_per_count_y": 0.010247
+        }
+      ],
+      "pooled": {
+        "total_frame_pairs": 4995,
+        "lag_used": -1,
+        "f_x_px": 140.0,
+        "f_y_px": 100.0,
+        "corr_x": 0.5778,
+        "corr_y": 0.6261,
+        "gain_x_px_per_count": 0.017324,
+        "gain_y_px_per_count": 0.024301,
+        "deg_per_count_x": 0.00709,
+        "deg_per_count_y": 0.013923,
+        "target_comparison_deg_per_count": 0.05588,
+        "ratio_dpc_x_over_y": 0.5092,
+        "small_count_regime": {
+          "description": "Fitted on counts |cx| <= 30, |cy| <= 20 (avoiding Farneback optical flow saturation on large flick turns)",
+          "gain_x_px_per_count": 0.077626,
+          "gain_y_px_per_count": 0.061116,
+          "deg_per_count_x": 0.031769,
+          "deg_per_count_y": 0.035017,
+          "ratio_dpc_x_over_y": 0.9072
+        }
+      }
+    },
+    "held_out_subset_files_6_to_10": {
+      "files": [
+        {
+          "file": "hdf5_aim_july2021_expert_14.hdf5",
+          "corr_x": 0.655,
+          "corr_y": 0.6758,
+          "gain_x_px_per_count": 0.023067,
+          "gain_y_px_per_count": 0.027936,
+          "deg_per_count_x": 0.00944,
+          "deg_per_count_y": 0.016006
+        },
+        {
+          "file": "hdf5_aim_july2021_expert_15.hdf5",
+          "corr_x": 0.5937,
+          "corr_y": 0.7494,
+          "gain_x_px_per_count": 0.01769,
+          "gain_y_px_per_count": 0.039699,
+          "deg_per_count_x": 0.00724,
+          "deg_per_count_y": 0.022746
+        },
+        {
+          "file": "hdf5_aim_july2021_expert_16.hdf5",
+          "corr_x": 0.5875,
+          "corr_y": 0.6462,
+          "gain_x_px_per_count": 0.019626,
+          "gain_y_px_per_count": 0.027218,
+          "deg_per_count_x": 0.008032,
+          "deg_per_count_y": 0.015595
+        },
+        {
+          "file": "hdf5_aim_july2021_expert_17.hdf5",
+          "corr_x": 0.6345,
+          "corr_y": 0.6867,
+          "gain_x_px_per_count": 0.018597,
+          "gain_y_px_per_count": 0.030147,
+          "deg_per_count_x": 0.007611,
+          "deg_per_count_y": 0.017273
+        },
+        {
+          "file": "hdf5_aim_july2021_expert_18.hdf5",
+          "corr_x": 0.6134,
+          "corr_y": 0.686,
+          "gain_x_px_per_count": 0.020253,
+          "gain_y_px_per_count": 0.02944,
+          "deg_per_count_x": 0.008289,
+          "deg_per_count_y": 0.016868
+        }
+      ],
+      "pooled": {
+        "total_frame_pairs": 4995,
+        "lag_used": -1,
+        "f_x_px": 140.0,
+        "f_y_px": 100.0,
+        "corr_x": 0.6198,
+        "corr_y": 0.6826,
+        "gain_x_px_per_count": 0.019681,
+        "gain_y_px_per_count": 0.029949,
+        "deg_per_count_x": 0.008054,
+        "deg_per_count_y": 0.017159,
+        "target_comparison_deg_per_count": 0.05588,
+        "ratio_dpc_x_over_y": 0.4694,
+        "small_count_regime": {
+          "description": "Fitted on counts |cx| <= 30, |cy| <= 20 (avoiding Farneback optical flow saturation on large flick turns)",
+          "gain_x_px_per_count": 0.076971,
+          "gain_y_px_per_count": 0.063242,
+          "deg_per_count_x": 0.031501,
+          "deg_per_count_y": 0.036235,
+          "ratio_dpc_x_over_y": 0.8694
+        }
+      }
+    }
+  },
+  "flow_resolution_validation": {
+    "csgo_decision": {
+      "resolution": "800x600 (full resolution strictly locked)",
+      "half_res_status": "REJECTED (correlation r = 0.8030 is insufficient)."
+    },
+    "valorant_decision": {
+      "selected_scale": "0.50x_half_res",
+      "status": "APPROVED (r >= 0.90 threshold met).",
+      "half_res_eval": {
+        "mean_correlation": 0.9748,
+        "mean_bias_deg_s": -0.7447,
+        "clips": [
+          {
+            "clip": "clip_10_1767845234741.mp4",
+            "resolution": "1920x1080",
+            "scale": 0.5,
+            "frames_evaluated": 36,
+            "correlation": 0.9609,
+            "mean_bias_deg_s": -10.6794,
+            "rmse_deg_s": 11.7554
+          },
+          {
+            "clip": "clip_10_1767991985938.mp4",
+            "resolution": "1920x1080",
+            "scale": 0.5,
+            "frames_evaluated": 35,
+            "correlation": 0.9845,
+            "mean_bias_deg_s": 3.1857,
+            "rmse_deg_s": 10.1784
+          },
+          {
+            "clip": "clip_11_1767757048401.mp4",
+            "resolution": "1920x1200",
+            "scale": 0.5,
+            "frames_evaluated": 36,
+            "correlation": 0.9977,
+            "mean_bias_deg_s": 2.6409,
+            "rmse_deg_s": 4.1799
+          },
+          {
+            "clip": "clip_11_1767845278871.mp4",
+            "resolution": "1920x1080",
+            "scale": 0.5,
+            "frames_evaluated": 50,
+            "correlation": 0.9333,
+            "mean_bias_deg_s": 0.5231,
+            "rmse_deg_s": 1.3601
+          },
+          {
+            "clip": "clip_11_1768093066145.mp4",
+            "resolution": "1920x1080",
+            "scale": 0.5,
+            "frames_evaluated": 50,
+            "correlation": 0.9975,
+            "mean_bias_deg_s": 0.606,
+            "rmse_deg_s": 1.3617
+          }
+        ]
+      }
+    }
+  }
+}

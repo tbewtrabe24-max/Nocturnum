@@ -1,0 +1,374 @@
+{
+  "timestamp": "2026-11-30T00:19:57.201323",
+  "total_csgo_competitive_clips": 355,
+  "total_csgo_competitive_frames": 612690,
+  "unique_players_count": 21,
+  "unique_matches_count": 5,
+  "players_per_match": {
+    "g151-c-20220408101229287323360_de_dust2": 10,
+    "g151-c-20220402212855368210429_de_dust2": 6,
+    "g151-n-20220402174753329929803_de_dust2": 4,
+    "g151-c-20220408093547288403881_de_dust2": 1,
+    "g151-c-20220403132450318523519_de_dust2": 1
+  },
+  "player_summary": [
+    {
+      "player_id": "76561198113918779",
+      "clips": 21,
+      "frames": 41371,
+      "matches": [
+        "g151-c-20220408101229287323360_de_dust2"
+      ],
+      "matches_count": 1
+    },
+    {
+      "player_id": "76561198143868310",
+      "clips": 19,
+      "frames": 33549,
+      "matches": [
+        "g151-c-20220408101229287323360_de_dust2"
+      ],
+      "matches_count": 1
+    },
+    {
+      "player_id": "76561198146323670",
+      "clips": 21,
+      "frames": 43117,
+      "matches": [
+        "g151-c-20220402212855368210429_de_dust2"
+      ],
+      "matches_count": 1
+    },
+    {
+      "player_id": "76561198271595372",
+      "clips": 20,
+      "frames": 35209,
+      "matches": [
+        "g151-c-20220408101229287323360_de_dust2"
+      ],
+      "matches_count": 1
+    },
+    {
+      "player_id": "76561198280130752",
+      "clips": 18,
+      "frames": 29285,
+      "matches": [
+        "g151-c-20220408101229287323360_de_dust2"
+      ],
+      "matches_count": 1
+    },
+    {
+      "player_id": "76561198325066684",
+      "clips": 21,
+      "frames": 29188,
+      "matches": [
+        "g151-c-20220408101229287323360_de_dust2"
+      ],
+      "matches_count": 1
+    },
+    {
+      "player_id": "76561198325928293",
+      "clips": 23,
+      "frames": 39110,
+      "matches": [
+        "g151-c-20220408101229287323360_de_dust2"
+      ],
+      "matches_count": 1
+    },
+    {
+      "player_id": "76561198346885297",
+      "clips": 5,
+      "frames": 10720,
+      "matches": [
+        "g151-c-20220402212855368210429_de_dust2"
+      ],
+      "matches_count": 1
+    },
+    {
+      "player_id": "76561198351739380",
+      "clips": 4,
+      "frames": 5306,
+      "matches": [
+        "g151-n-20220402174753329929803_de_dust2"
+      ],
+      "matches_count": 1
+    },
+    {
+      "player_id": "76561198355750091",
+      "clips": 16,
+      "frames": 31297,
+      "matches": [
+        "g151-c-20220402212855368210429_de_dust2"
+      ],
+      "matches_count": 1
+    },
+    {
+      "player_id": "76561198370068025",
+      "clips": 19,
+      "frames": 45111,
+      "matches": [
+        "g151-c-20220402212855368210429_de_dust2"
+      ],
+      "matches_count": 1
+    },
+    {
+      "player_id": "76561198380609882",
+      "clips": 18,
+      "frames": 34770,
+      "matches": [
+        "g151-c-20220402212855368210429_de_dust2"
+      ],
+      "matches_count": 1
+    },
+    {
+      "player_id": "76561198398574836",
+      "clips": 18,
+      "frames": 34263,
+      "matches": [
+        "g151-c-20220402212855368210429_de_dust2"
+      ],
+      "matches_count": 1
+    },
+    {
+      "player_id": "76561198800806113",
+      "clips": 20,
+      "frames": 34678,
+      "matches": [
+        "g151-c-20220408101229287323360_de_dust2"
+      ],
+      "matches_count": 1
+    },
+    {
+      "player_id": "76561198862743777",
+      "clips": 20,
+      "frames": 26639,
+      "matches": [
+        "g151-c-20220408101229287323360_de_dust2"
+      ],
+      "matches_count": 1
+    },
+    {
+      "player_id": "76561198967583268",
+      "clips": 1,
+      "frames": 1454,
+      "matches": [
+        "g151-c-20220408093547288403881_de_dust2"
+      ],
+      "matches_count": 1
+    },
+    {
+      "player_id": "76561199037017390",
+      "clips": 16,
+      "frames": 32704,
+      "matches": [
+        "g151-c-20220408101229287323360_de_dust2"
+      ],
+      "matches_count": 1
+    },
+    {
+      "player_id": "76561199042378254",
+      "clips": 18,
+      "frames": 23089,
+      "matches": [
+        "g151-n-20220402174753329929803_de_dust2"
+      ],
+      "matches_count": 1
+    },
+    {
+      "player_id": "76561199050197969",
+      "clips": 20,
+      "frames": 29419,
+      "matches": [
+        "g151-n-20220402174753329929803_de_dust2"
+      ],
+      "matches_count": 1
+    },
+    {
+      "player_id": "76561199123135463",
+      "clips": 18,
+      "frames": 20820,
+      "matches": [
+        "g151-n-20220402174753329929803_de_dust2"
+      ],
+      "matches_count": 1
+    },
+    {
+      "player_id": "76561199229368469",
+      "clips": 18,
+      "frames": 31092,
+      "matches": [
+        "g151-c-20220408101229287323360_de_dust2"
+      ],
+      "matches_count": 1
+    },
+    {
+      "player_id": "unlabeled_single",
+      "clips": 1,
+      "frames": 499,
+      "matches": [
+        "g151-c-20220403132450318523519_de_dust2"
+      ],
+      "matches_count": 1
+    }
+  ],
+  "match_summary": [
+    {
+      "match_id": "g151-c-20220402212855368210429_de_dust2",
+      "clips": 97,
+      "frames": 199278,
+      "unique_players": 6,
+      "players": [
+        "76561198146323670",
+        "76561198355750091",
+        "76561198370068025",
+        "76561198380609882",
+        "76561198398574836",
+        "76561198346885297"
+      ]
+    },
+    {
+      "match_id": "g151-c-20220403132450318523519_de_dust2",
+      "clips": 1,
+      "frames": 499,
+      "unique_players": 1,
+      "players": [
+        "unlabeled_single"
+      ]
+    },
+    {
+      "match_id": "g151-c-20220408093547288403881_de_dust2",
+      "clips": 1,
+      "frames": 1454,
+      "unique_players": 1,
+      "players": [
+        "76561198967583268"
+      ]
+    },
+    {
+      "match_id": "g151-c-20220408101229287323360_de_dust2",
+      "clips": 196,
+      "frames": 332825,
+      "unique_players": 10,
+      "players": [
+        "76561198325066684",
+        "76561199037017390",
+        "76561198143868310",
+        "76561198800806113",
+        "76561198862743777",
+        "76561199229368469",
+        "76561198280130752",
+        "76561198113918779",
+        "76561198325928293",
+        "76561198271595372"
+      ]
+    },
+    {
+      "match_id": "g151-n-20220402174753329929803_de_dust2",
+      "clips": 60,
+      "frames": 78634,
+      "unique_players": 4,
+      "players": [
+        "76561199123135463",
+        "76561199050197969",
+        "76561199042378254",
+        "76561198351739380"
+      ]
+    }
+  ],
+  "proposed_split_plans": {
+    "plan_a_match_grouped": {
+      "name": "Plan A: Grouped by Match (Zero Match & Zero Player Leakage)",
+      "description": "Entire matches assigned as cohesive units. Completely prevents cross-player and cross-round correlation within the same game lobby.",
+      "train": {
+        "matches": [
+          "g151-c-20220408093547288403881_de_dust2",
+          "g151-c-20220408101229287323360_de_dust2"
+        ],
+        "players": [
+          "76561198967583268",
+          "76561198325066684",
+          "76561199037017390",
+          "76561198143868310",
+          "76561198800806113",
+          "76561198862743777",
+          "76561199229368469",
+          "76561198280130752",
+          "76561198113918779",
+          "76561198325928293",
+          "76561198271595372"
+        ],
+        "players_count": 11,
+        "clips": 197,
+        "clips_pct": 55.49,
+        "frames": 334279,
+        "frames_pct": 54.56
+      },
+      "val": {
+        "matches": [
+          "g151-c-20220402212855368210429_de_dust2"
+        ],
+        "players": [
+          "76561198146323670",
+          "76561198355750091",
+          "76561198370068025",
+          "76561198380609882",
+          "76561198398574836",
+          "76561198346885297"
+        ],
+        "players_count": 6,
+        "clips": 97,
+        "clips_pct": 27.32,
+        "frames": 199278,
+        "frames_pct": 32.53
+      },
+      "test": {
+        "matches": [
+          "g151-c-20220403132450318523519_de_dust2",
+          "g151-n-20220402174753329929803_de_dust2"
+        ],
+        "players": [
+          "unlabeled_single",
+          "76561199123135463",
+          "76561199050197969",
+          "76561199042378254",
+          "76561198351739380"
+        ],
+        "players_count": 5,
+        "clips": 61,
+        "clips_pct": 17.18,
+        "frames": 79133,
+        "frames_pct": 12.92
+      }
+    },
+    "plan_b_player_grouped": {
+      "name": "Plan B: Grouped Strictly by Player ID (Disjoint Players, Shared Matches Possible)",
+      "description": "Players are disjoint across splits (zero player leakage), but players who played in the same match may be split across train and val.",
+      "train": {
+        "players_count": 13,
+        "clips": 258,
+        "clips_pct": 72.68,
+        "frames": 441759,
+        "frames_pct": 72.1
+      },
+      "val": {
+        "players_count": 4,
+        "clips": 70,
+        "clips_pct": 19.72,
+        "frames": 120248,
+        "frames_pct": 19.63
+      },
+      "test": {
+        "players_count": 5,
+        "clips": 27,
+        "clips_pct": 7.61,
+        "frames": 50683,
+        "frames_pct": 8.27
+      }
+    }
+  },
+  "single_player_source_limitations": {
+    "valorant": "Valorant dataset (126 clips across 8 temporal sessions) is captured from a single recording account/POV; cross-player generalization cannot be verified within clean Valorant data.",
+    "teapearce": "TeaPearce dataset (45 HDF5 files) consists of benchmark aim drills from a single expert/subject configuration; cross-player generalization cannot be verified on clean data.",
+    "implication": "Cross-player generalization can only be rigorously evaluated within CS:GO competitive where 21 distinct Steam IDs are present."
+  }
+}

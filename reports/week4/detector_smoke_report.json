@@ -1,0 +1,238 @@
+{
+  "timestamp": "2026-11-28T10:30:34",
+  "gpu_model": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "csgo_summary": {
+    "clips_processed": 5,
+    "total_frames": 18692,
+    "total_inference_seconds": 127.22,
+    "overall_fps": 146.9,
+    "head_source_distribution": {
+      "detected_pct": 21.09,
+      "estimated_pct": 6.86,
+      "none_pct": 72.04
+    }
+  },
+  "valorant_summary": {
+    "clips_processed": 5,
+    "total_frames": 3628,
+    "total_inference_seconds": 73.58,
+    "overall_fps": 49.3,
+    "head_source_distribution": {
+      "detected_pct": 5.02,
+      "estimated_pct": 4.33,
+      "none_pct": 90.66
+    }
+  },
+  "clip_details": [
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round10_t_tick_99900_107913_player_76561198146323670",
+      "game": "csgo",
+      "frames": 2000,
+      "elapsed_s": 16.38,
+      "fps_achieved": 122.1,
+      "head_source_counts": {
+        "detected": 264,
+        "estimated": 81,
+        "none": 1655
+      },
+      "head_source_pct": {
+        "detected": 13.2,
+        "estimated": 4.05,
+        "none": 82.75
+      },
+      "target_dist_px": {
+        "detected_median": 97.03,
+        "estimated_median": 103.72
+      }
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round10_t_tick_99900_116602_player_76561198355750091",
+      "game": "csgo",
+      "frames": 4173,
+      "elapsed_s": 28.69,
+      "fps_achieved": 145.5,
+      "head_source_counts": {
+        "detected": 1285,
+        "estimated": 201,
+        "none": 2687
+      },
+      "head_source_pct": {
+        "detected": 30.79,
+        "estimated": 4.82,
+        "none": 64.39
+      },
+      "target_dist_px": {
+        "detected_median": 125.28,
+        "estimated_median": 127.53
+      }
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round10_t_tick_99900_116602_player_76561198370068025",
+      "game": "csgo",
+      "frames": 4173,
+      "elapsed_s": 28.75,
+      "fps_achieved": 145.1,
+      "head_source_counts": {
+        "detected": 1012,
+        "estimated": 380,
+        "none": 2781
+      },
+      "head_source_pct": {
+        "detected": 24.25,
+        "estimated": 9.11,
+        "none": 66.64
+      },
+      "target_dist_px": {
+        "detected_median": 124.7,
+        "estimated_median": 166.03
+      }
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round10_t_tick_99900_116602_player_76561198380609882",
+      "game": "csgo",
+      "frames": 4173,
+      "elapsed_s": 26.59,
+      "fps_achieved": 156.9,
+      "head_source_counts": {
+        "detected": 511,
+        "estimated": 386,
+        "none": 3276
+      },
+      "head_source_pct": {
+        "detected": 12.25,
+        "estimated": 9.25,
+        "none": 78.5
+      },
+      "target_dist_px": {
+        "detected_median": 227.06,
+        "estimated_median": 197.38
+      }
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round10_t_tick_99900_116602_player_76561198398574836",
+      "game": "csgo",
+      "frames": 4173,
+      "elapsed_s": 26.81,
+      "fps_achieved": 155.7,
+      "head_source_counts": {
+        "detected": 871,
+        "estimated": 235,
+        "none": 3067
+      },
+      "head_source_pct": {
+        "detected": 20.87,
+        "estimated": 5.63,
+        "none": 73.5
+      },
+      "target_dist_px": {
+        "detected_median": 87.91,
+        "estimated_median": 156.83
+      }
+    },
+    {
+      "clip_id": "val_clip_10_1767845234741",
+      "game": "valorant",
+      "frames": 959,
+      "elapsed_s": 19.06,
+      "fps_achieved": 50.3,
+      "head_source_counts": {
+        "detected": 47,
+        "estimated": 44,
+        "none": 868
+      },
+      "head_source_pct": {
+        "detected": 4.9,
+        "estimated": 4.59,
+        "none": 90.51
+      },
+      "target_dist_px": {
+        "detected_median": 30.28,
+        "estimated_median": 99.94
+      }
+    },
+    {
+      "clip_id": "val_clip_10_1767991985938",
+      "game": "valorant",
+      "frames": 719,
+      "elapsed_s": 14.07,
+      "fps_achieved": 51.1,
+      "head_source_counts": {
+        "detected": 87,
+        "estimated": 47,
+        "none": 585
+      },
+      "head_source_pct": {
+        "detected": 12.1,
+        "estimated": 6.54,
+        "none": 81.36
+      },
+      "target_dist_px": {
+        "detected_median": 120.09,
+        "estimated_median": 80.81
+      }
+    },
+    {
+      "clip_id": "val_clip_11_1767757048401",
+      "game": "valorant",
+      "frames": 785,
+      "elapsed_s": 17.44,
+      "fps_achieved": 45.0,
+      "head_source_counts": {
+        "detected": 19,
+        "estimated": 42,
+        "none": 724
+      },
+      "head_source_pct": {
+        "detected": 2.42,
+        "estimated": 5.35,
+        "none": 92.23
+      },
+      "target_dist_px": {
+        "detected_median": 155.98,
+        "estimated_median": 159.43
+      }
+    },
+    {
+      "clip_id": "val_clip_11_1767845278871",
+      "game": "valorant",
+      "frames": 578,
+      "elapsed_s": 11.33,
+      "fps_achieved": 51.0,
+      "head_source_counts": {
+        "detected": 0,
+        "estimated": 5,
+        "none": 573
+      },
+      "head_source_pct": {
+        "detected": 0.0,
+        "estimated": 0.87,
+        "none": 99.13
+      },
+      "target_dist_px": {
+        "detected_median": null,
+        "estimated_median": 569.72
+      }
+    },
+    {
+      "clip_id": "val_clip_12_1768093137346",
+      "game": "valorant",
+      "frames": 587,
+      "elapsed_s": 11.68,
+      "fps_achieved": 50.3,
+      "head_source_counts": {
+        "detected": 29,
+        "estimated": 19,
+        "none": 539
+      },
+      "head_source_pct": {
+        "detected": 4.94,
+        "estimated": 3.24,
+        "none": 91.82
+      },
+      "target_dist_px": {
+        "detected_median": 49.36,
+        "estimated_median": 63.92
+      }
+    }
+  ]
+}

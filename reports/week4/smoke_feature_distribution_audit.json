@@ -1,0 +1,326 @@
+{
+  "version_tag": "week4_part04_smoke_v4_domain_poly_10swin_whole_clips",
+  "scope": "Smoke Subset Batch Extraction - Whole Clips & Frame-Size-Scaled Settings (20 CS:GO, 20 Valorant, 5 TeaPearce HDF5)",
+  "scaled_flow_rule": {
+    "description": "Proportional scaling winsize(W) = round_odd(W * 0.03125), levels=5, poly_n=7, poly_sigma=1.5",
+    "teapearce_280x150": {
+      "pyr_scale": 0.5,
+      "levels": 5,
+      "winsize": 25,
+      "iterations": 3,
+      "poly_n": 7,
+      "poly_sigma": 1.5,
+      "flags": 0
+    },
+    "csgo_800x600": {
+      "pyr_scale": 0.5,
+      "levels": 5,
+      "winsize": 25,
+      "iterations": 3,
+      "poly_n": 7,
+      "poly_sigma": 1.5,
+      "flags": 0
+    },
+    "valorant_960x540": {
+      "pyr_scale": 0.5,
+      "levels": 5,
+      "winsize": 31,
+      "iterations": 3,
+      "poly_n": 5,
+      "poly_sigma": 1.1,
+      "flags": 0
+    }
+  },
+  "feature_schema": {
+    "metadata": [
+      "clip_id",
+      "game",
+      "source_stem",
+      "fps",
+      "frame_index",
+      "timestamp_s",
+      "flow_version",
+      "flow_params",
+      "resolution_group",
+      "roi_preset",
+      "roi_coverage",
+      "low_texture",
+      "scene_cut",
+      "static_period"
+    ],
+    "raw_flow": [
+      "flow_med_dx",
+      "flow_med_dy",
+      "flow_p25_dx",
+      "flow_p75_dx",
+      "flow_p25_dy",
+      "flow_p75_dy",
+      "flow_mag"
+    ],
+    "scale_invariant_primary": [
+      "norm_med_dx",
+      "norm_med_dy",
+      "norm_mag"
+    ],
+    "nominal_angular": [
+      "nominal_ang_vel_x_deg_s",
+      "nominal_ang_vel_y_deg_s",
+      "nominal_ang_speed_deg_s"
+    ],
+    "within_clip_ratios": [
+      "clip_acc",
+      "clip_jerk",
+      "clip_jerk_over_vel",
+      "clip_log_jerk_over_vel",
+      "clip_peak_over_med",
+      "clip_max_over_med",
+      "clip_reversal_rate",
+      "clip_zscore_vel",
+      "clip_zscore_dx",
+      "clip_zscore_dy"
+    ],
+    "events_and_head": [
+      "is_fire",
+      "head_source"
+    ]
+  },
+  "distributions": {
+    "csgo": {
+      "total_clips": 20,
+      "total_frames": 36065,
+      "zero_flow_frac": 0.226,
+      "static_period_pct": 48.99,
+      "low_texture_pct": 2.63,
+      "scene_cut_pct": 0.25,
+      "norm_mag": {
+        "mean": 0.004,
+        "std": 0.00955,
+        "median": 0.00055,
+        "p25": 0.0,
+        "p75": 0.00332,
+        "p95": 0.02024
+      },
+      "norm_med_dx": {
+        "mean": -6e-05,
+        "std": 0.0096,
+        "median": 0.0,
+        "p25": -0.00017,
+        "p75": 0.0002,
+        "p95": 0.00764
+      },
+      "norm_med_dy": {
+        "mean": -0.00012,
+        "std": 0.00388,
+        "median": 0.0,
+        "p25": -8e-05,
+        "p75": 3e-05,
+        "p95": 0.00294
+      },
+      "nominal_ang_speed_deg_s": {
+        "mean": 14.62963,
+        "std": 34.87398,
+        "median": 2.021,
+        "p25": 0.001,
+        "p75": 12.194,
+        "p95": 74.1734
+      },
+      "clip_jerk_over_vel": {
+        "mean": 1229.70978,
+        "std": 5556.28127,
+        "median": 202.5495,
+        "p25": 11.4933,
+        "p75": 689.9151,
+        "p95": 4328.58264
+      },
+      "clip_log_jerk_over_vel": {
+        "mean": 4.56241,
+        "std": 2.74662,
+        "median": 5.3159,
+        "p25": 2.5252,
+        "p75": 6.538,
+        "p95": 8.37324
+      },
+      "clip_peak_over_med": {
+        "mean": 1.18463,
+        "std": 2.84791,
+        "median": 0.1728,
+        "p25": 0.0,
+        "p75": 1.0352,
+        "p95": 5.87024
+      },
+      "per_clip_max_over_med": {
+        "mean": 28.0505,
+        "median": 26.2341,
+        "p95": 42.2989,
+        "min": 18.1815,
+        "max": 44.6871
+      },
+      "clip_reversal_rate": {
+        "mean": 0.32877,
+        "std": 0.84239,
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "p95": 2.0
+      }
+    },
+    "valorant": {
+      "total_clips": 20,
+      "total_frames": 21408,
+      "zero_flow_frac": 0.0293,
+      "static_period_pct": 37.71,
+      "low_texture_pct": 0.74,
+      "scene_cut_pct": 0.04,
+      "norm_mag": {
+        "mean": 0.00259,
+        "std": 0.00454,
+        "median": 0.00096,
+        "p25": 0.00018,
+        "p75": 0.00285,
+        "p95": 0.01119
+      },
+      "norm_med_dx": {
+        "mean": 0.0,
+        "std": 0.005,
+        "median": 0.0,
+        "p25": -0.00055,
+        "p75": 0.00064,
+        "p95": 0.00636
+      },
+      "norm_med_dy": {
+        "mean": -5e-05,
+        "std": 0.00152,
+        "median": -0.0,
+        "p25": -0.00018,
+        "p75": 6e-05,
+        "p95": 0.0016
+      },
+      "nominal_ang_speed_deg_s": {
+        "mean": 22.37267,
+        "std": 39.15018,
+        "median": 8.276,
+        "p25": 1.53775,
+        "p75": 24.64075,
+        "p95": 96.6702
+      },
+      "clip_jerk_over_vel": {
+        "mean": 2508.54059,
+        "std": 7745.71526,
+        "median": 859.9224,
+        "p25": 216.65858,
+        "p75": 2197.75005,
+        "p95": 8865.63397
+      },
+      "clip_log_jerk_over_vel": {
+        "mean": 6.29239,
+        "std": 2.18523,
+        "median": 6.758,
+        "p25": 5.38295,
+        "p75": 7.69562,
+        "p95": 9.09004
+      },
+      "clip_peak_over_med": {
+        "mean": 1.16952,
+        "std": 2.01486,
+        "median": 0.44735,
+        "p25": 0.0823,
+        "p75": 1.30947,
+        "p95": 4.98274
+      },
+      "per_clip_max_over_med": {
+        "mean": 17.5237,
+        "median": 16.4699,
+        "p95": 23.1016,
+        "min": 8.9022,
+        "max": 34.7972
+      },
+      "clip_reversal_rate": {
+        "mean": 0.1792,
+        "std": 0.65694,
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "p95": 1.0
+      }
+    },
+    "teapearce": {
+      "total_clips": 5,
+      "total_frames": 4995,
+      "zero_flow_frac": 0.0376,
+      "static_period_pct": 7.17,
+      "low_texture_pct": 0.0,
+      "scene_cut_pct": 0.18,
+      "norm_mag": {
+        "mean": 0.01651,
+        "std": 0.01563,
+        "median": 0.01138,
+        "p25": 0.00515,
+        "p75": 0.02355,
+        "p95": 0.04969
+      },
+      "norm_med_dx": {
+        "mean": -0.00235,
+        "std": 0.01914,
+        "median": -4e-05,
+        "p25": -0.00932,
+        "p75": 0.00448,
+        "p95": 0.02926
+      },
+      "norm_med_dy": {
+        "mean": -8e-05,
+        "std": 0.01205,
+        "median": 0.0,
+        "p25": -0.0043,
+        "p75": 0.00379,
+        "p95": 0.01733
+      },
+      "nominal_ang_speed_deg_s": {
+        "mean": 30.22203,
+        "std": 28.54059,
+        "median": 20.865,
+        "p25": 9.45,
+        "p75": 43.142,
+        "p95": 90.8126
+      },
+      "clip_jerk_over_vel": {
+        "mean": 566.47582,
+        "std": 2129.03079,
+        "median": 131.1653,
+        "p25": 57.05805,
+        "p75": 253.3348,
+        "p95": 1868.34112
+      },
+      "clip_log_jerk_over_vel": {
+        "mean": 4.84826,
+        "std": 1.54973,
+        "median": 4.8841,
+        "p25": 4.06145,
+        "p75": 5.53865,
+        "p95": 7.53337
+      },
+      "clip_peak_over_med": {
+        "mean": 1.31058,
+        "std": 1.23951,
+        "median": 0.9074,
+        "p25": 0.4103,
+        "p75": 1.8618,
+        "p95": 3.9448
+      },
+      "per_clip_max_over_med": {
+        "mean": 6.7979,
+        "median": 6.884,
+        "p95": 7.3902,
+        "min": 6.0957,
+        "max": 7.4995
+      },
+      "clip_reversal_rate": {
+        "mean": 0.56601,
+        "std": 1.04067,
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 1.0,
+        "p95": 3.0
+      }
+    }
+  }
+}

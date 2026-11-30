@@ -1,0 +1,840 @@
+{
+  "low_texture": [
+    {
+      "clip_id": "g151-n-20220402174753329929803_de_dust2_round15_t_tick_105929_111151_player_76561199050197969",
+      "video_path": "C:\\AI Projects\\Nocturnum\\csgo_competitive_dataset\\data\\data\\g151-n-20220402174753329929803_de_dust2_round15_t_tick_105929_111151_player_76561199050197969.mp4",
+      "target_flag": "low_texture",
+      "total_frames": 1304,
+      "flagged_frames_count": 363,
+      "flag_share_pct": 27.84,
+      "diagnosis_hypothesis": "Solid surface staring (untextured wall / floor / sky or full smoke volume)",
+      "evidence": [
+        "mean_brightness=84.9",
+        "avg_roi_std=8.4"
+      ],
+      "frame_samples": [
+        {
+          "frame_index": 695,
+          "timestamp_s": 21.719,
+          "laplacian_var_full": 92.97,
+          "laplacian_var_roi": 27.59,
+          "mean_brightness": 87.03,
+          "std_brightness": 21.75,
+          "roi_mean": 80.39,
+          "roi_std": 6.61,
+          "p5_brightness": 74.0,
+          "p95_brightness": 134.0
+        },
+        {
+          "frame_index": 975,
+          "timestamp_s": 30.469,
+          "laplacian_var_full": 6.88,
+          "laplacian_var_roi": 16.57,
+          "mean_brightness": 90.89,
+          "std_brightness": 9.63,
+          "roi_mean": 95.07,
+          "roi_std": 6.74,
+          "p5_brightness": 69.0,
+          "p95_brightness": 97.0
+        },
+        {
+          "frame_index": 1047,
+          "timestamp_s": 32.719,
+          "laplacian_var_full": 9.79,
+          "laplacian_var_roi": 24.65,
+          "mean_brightness": 82.37,
+          "std_brightness": 11.29,
+          "roi_mean": 86.6,
+          "roi_std": 9.51,
+          "p5_brightness": 55.0,
+          "p95_brightness": 91.0
+        },
+        {
+          "frame_index": 1119,
+          "timestamp_s": 34.969,
+          "laplacian_var_full": 9.77,
+          "laplacian_var_roi": 24.52,
+          "mean_brightness": 82.23,
+          "std_brightness": 11.39,
+          "roi_mean": 86.67,
+          "roi_std": 9.53,
+          "p5_brightness": 55.0,
+          "p95_brightness": 91.0
+        },
+        {
+          "frame_index": 1191,
+          "timestamp_s": 37.219,
+          "laplacian_var_full": 46.57,
+          "laplacian_var_roi": 24.04,
+          "mean_brightness": 82.07,
+          "std_brightness": 12.23,
+          "roi_mean": 86.45,
+          "roi_std": 9.46,
+          "p5_brightness": 55.0,
+          "p95_brightness": 91.0
+        }
+      ]
+    },
+    {
+      "clip_id": "g151-c-20220402212855368210429_de_dust2_round4_ct_tick_32569_39638_player_76561198346885297",
+      "video_path": "C:\\AI Projects\\Nocturnum\\csgo_competitive_dataset\\data\\data\\g151-c-20220402212855368210429_de_dust2_round4_ct_tick_32569_39638_player_76561198346885297.mp4",
+      "target_flag": "low_texture",
+      "total_frames": 1765,
+      "flagged_frames_count": 303,
+      "flag_share_pct": 17.17,
+      "diagnosis_hypothesis": "Low-contrast volumetric occlusion (smoke grenade or fog volume in central view)",
+      "evidence": [
+        "mean_brightness=64.9",
+        "avg_roi_std=13.2"
+      ],
+      "frame_samples": [
+        {
+          "frame_index": 1,
+          "timestamp_s": 0.031,
+          "laplacian_var_full": 19.89,
+          "laplacian_var_roi": 19.15,
+          "mean_brightness": 24.4,
+          "std_brightness": 21.86,
+          "roi_mean": 24.89,
+          "roi_std": 22.41,
+          "p5_brightness": 0.0,
+          "p95_brightness": 58.0
+        },
+        {
+          "frame_index": 146,
+          "timestamp_s": 4.562,
+          "laplacian_var_full": 17.29,
+          "laplacian_var_roi": 26.83,
+          "mean_brightness": 25.71,
+          "std_brightness": 23.15,
+          "roi_mean": 28.05,
+          "roi_std": 24.11,
+          "p5_brightness": 0.0,
+          "p95_brightness": 59.0
+        },
+        {
+          "frame_index": 605,
+          "timestamp_s": 18.906,
+          "laplacian_var_full": 15.53,
+          "laplacian_var_roi": 18.84,
+          "mean_brightness": 92.0,
+          "std_brightness": 9.38,
+          "roi_mean": 96.42,
+          "roi_std": 6.4,
+          "p5_brightness": 71.0,
+          "p95_brightness": 98.0
+        },
+        {
+          "frame_index": 678,
+          "timestamp_s": 21.188,
+          "laplacian_var_full": 6.89,
+          "laplacian_var_roi": 15.13,
+          "mean_brightness": 91.35,
+          "std_brightness": 9.63,
+          "roi_mean": 95.94,
+          "roi_std": 6.49,
+          "p5_brightness": 68.0,
+          "p95_brightness": 98.0
+        },
+        {
+          "frame_index": 738,
+          "timestamp_s": 23.062,
+          "laplacian_var_full": 6.71,
+          "laplacian_var_roi": 16.29,
+          "mean_brightness": 91.11,
+          "std_brightness": 9.34,
+          "roi_mean": 95.5,
+          "roi_std": 6.37,
+          "p5_brightness": 70.0,
+          "p95_brightness": 97.0
+        }
+      ]
+    },
+    {
+      "clip_id": "g151-c-20220408101229287323360_de_dust2_round7_t_tick_54494_62820_player_76561198325928293",
+      "video_path": "C:\\AI Projects\\Nocturnum\\csgo_competitive_dataset\\data\\data\\g151-c-20220408101229287323360_de_dust2_round7_t_tick_54494_62820_player_76561198325928293.mp4",
+      "target_flag": "low_texture",
+      "total_frames": 2393,
+      "flagged_frames_count": 389,
+      "flag_share_pct": 16.26,
+      "diagnosis_hypothesis": "Low-contrast volumetric occlusion (smoke grenade or fog volume in central view)",
+      "evidence": [
+        "mean_brightness=89.3",
+        "avg_roi_std=14.2"
+      ],
+      "frame_samples": [
+        {
+          "frame_index": 479,
+          "timestamp_s": 14.969,
+          "laplacian_var_full": 171.99,
+          "laplacian_var_roi": 20.17,
+          "mean_brightness": 109.13,
+          "std_brightness": 42.07,
+          "roi_mean": 85.93,
+          "roi_std": 33.84,
+          "p5_brightness": 39.0,
+          "p95_brightness": 184.0
+        },
+        {
+          "frame_index": 1040,
+          "timestamp_s": 32.5,
+          "laplacian_var_full": 16.64,
+          "laplacian_var_roi": 18.15,
+          "mean_brightness": 61.61,
+          "std_brightness": 14.4,
+          "roi_mean": 62.05,
+          "roi_std": 14.39,
+          "p5_brightness": 17.0,
+          "p95_brightness": 74.0
+        },
+        {
+          "frame_index": 1117,
+          "timestamp_s": 34.906,
+          "laplacian_var_full": 2.08,
+          "laplacian_var_roi": 2.57,
+          "mean_brightness": 92.17,
+          "std_brightness": 9.16,
+          "roi_mean": 95.21,
+          "roi_std": 7.88,
+          "p5_brightness": 70.0,
+          "p95_brightness": 98.0
+        },
+        {
+          "frame_index": 1194,
+          "timestamp_s": 37.312,
+          "laplacian_var_full": 51.17,
+          "laplacian_var_roi": 2.59,
+          "mean_brightness": 92.26,
+          "std_brightness": 10.29,
+          "roi_mean": 95.36,
+          "roi_std": 7.64,
+          "p5_brightness": 70.0,
+          "p95_brightness": 98.0
+        },
+        {
+          "frame_index": 1343,
+          "timestamp_s": 41.969,
+          "laplacian_var_full": 40.67,
+          "laplacian_var_roi": 2.14,
+          "mean_brightness": 91.51,
+          "std_brightness": 10.69,
+          "roi_mean": 95.51,
+          "roi_std": 7.07,
+          "p5_brightness": 69.0,
+          "p95_brightness": 98.0
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_44_1768095394771",
+      "video_path": "C:\\AI Projects\\Nocturnum\\Valorant_data\\Dataset\\Valorant\\Action\\clip_44_1768095394771.mp4",
+      "target_flag": "low_texture",
+      "total_frames": 875,
+      "flagged_frames_count": 110,
+      "flag_share_pct": 12.57,
+      "diagnosis_hypothesis": "Low-contrast volumetric occlusion (smoke grenade or fog volume in central view)",
+      "evidence": [
+        "mean_brightness=98.9",
+        "avg_roi_std=29.2"
+      ],
+      "frame_samples": [
+        {
+          "frame_index": 79,
+          "timestamp_s": 1.317,
+          "laplacian_var_full": 418.69,
+          "laplacian_var_roi": 60.35,
+          "mean_brightness": 86.28,
+          "std_brightness": 45.86,
+          "roi_mean": 103.16,
+          "roi_std": 34.72,
+          "p5_brightness": 0.0,
+          "p95_brightness": 171.0
+        },
+        {
+          "frame_index": 101,
+          "timestamp_s": 1.683,
+          "laplacian_var_full": 453.39,
+          "laplacian_var_roi": 70.19,
+          "mean_brightness": 84.76,
+          "std_brightness": 44.74,
+          "roi_mean": 100.22,
+          "roi_std": 33.16,
+          "p5_brightness": 0.0,
+          "p95_brightness": 166.0
+        },
+        {
+          "frame_index": 123,
+          "timestamp_s": 2.05,
+          "laplacian_var_full": 456.58,
+          "laplacian_var_roi": 74.24,
+          "mean_brightness": 83.22,
+          "std_brightness": 43.02,
+          "roi_mean": 95.22,
+          "roi_std": 30.53,
+          "p5_brightness": 0.0,
+          "p95_brightness": 156.0
+        },
+        {
+          "frame_index": 145,
+          "timestamp_s": 2.417,
+          "laplacian_var_full": 467.42,
+          "laplacian_var_roi": 73.71,
+          "mean_brightness": 82.17,
+          "std_brightness": 40.73,
+          "roi_mean": 89.75,
+          "roi_std": 26.7,
+          "p5_brightness": 0.0,
+          "p95_brightness": 141.0
+        },
+        {
+          "frame_index": 167,
+          "timestamp_s": 2.783,
+          "laplacian_var_full": 428.27,
+          "laplacian_var_roi": 54.27,
+          "mean_brightness": 158.0,
+          "std_brightness": 62.75,
+          "roi_mean": 176.8,
+          "roi_std": 20.98,
+          "p5_brightness": 0.0,
+          "p95_brightness": 193.0
+        }
+      ]
+    }
+  ],
+  "scene_cut": [
+    {
+      "clip_id": "g151-c-20220402212855368210429_de_dust2_round5_ct_tick_39646_45139_player_76561198346885297",
+      "video_path": "C:\\AI Projects\\Nocturnum\\csgo_competitive_dataset\\data\\data\\g151-c-20220402212855368210429_de_dust2_round5_ct_tick_39646_45139_player_76561198346885297.mp4",
+      "target_flag": "scene_cut",
+      "total_frames": 13,
+      "flagged_frames_count": 1,
+      "flag_share_pct": 7.69,
+      "diagnosis_hypothesis": "Discrete spectator camera snap / player perspective switch",
+      "evidence": [
+        "flag_count=1",
+        "total_frames=13",
+        "cut_share=7.69%"
+      ],
+      "frame_samples": [
+        {
+          "frame_index": 7,
+          "timestamp_s": 0.219,
+          "laplacian_var_full": 84.14,
+          "laplacian_var_roi": 58.63,
+          "mean_brightness": 20.55,
+          "std_brightness": 26.27,
+          "roi_mean": 17.72,
+          "roi_std": 19.31,
+          "p5_brightness": 0.0,
+          "p95_brightness": 76.0
+        }
+      ]
+    },
+    {
+      "clip_id": "g151-c-20220408101229287323360_de_dust2_round23_t_tick_215628_218782_player_76561198271595372",
+      "video_path": "C:\\AI Projects\\Nocturnum\\csgo_competitive_dataset\\data\\data\\g151-c-20220408101229287323360_de_dust2_round23_t_tick_215628_218782_player_76561198271595372.mp4",
+      "target_flag": "scene_cut",
+      "total_frames": 787,
+      "flagged_frames_count": 18,
+      "flag_share_pct": 2.29,
+      "diagnosis_hypothesis": "Round transition cut / sudden death camera repositioning",
+      "evidence": [
+        "flag_count=18",
+        "total_frames=787",
+        "cut_share=2.29%"
+      ],
+      "frame_samples": [
+        {
+          "frame_index": 2,
+          "timestamp_s": 0.062,
+          "laplacian_var_full": 41.78,
+          "laplacian_var_roi": 81.5,
+          "mean_brightness": 33.26,
+          "std_brightness": 32.49,
+          "roi_mean": 37.96,
+          "roi_std": 34.49,
+          "p5_brightness": 0.0,
+          "p95_brightness": 95.0
+        },
+        {
+          "frame_index": 120,
+          "timestamp_s": 3.75,
+          "laplacian_var_full": 183.97,
+          "laplacian_var_roi": 199.27,
+          "mean_brightness": 82.11,
+          "std_brightness": 32.99,
+          "roi_mean": 76.02,
+          "roi_std": 27.98,
+          "p5_brightness": 36.0,
+          "p95_brightness": 137.0
+        },
+        {
+          "frame_index": 160,
+          "timestamp_s": 5.0,
+          "laplacian_var_full": 529.01,
+          "laplacian_var_roi": 699.17,
+          "mean_brightness": 116.58,
+          "std_brightness": 71.12,
+          "roi_mean": 117.9,
+          "roi_std": 76.71,
+          "p5_brightness": 3.0,
+          "p95_brightness": 220.0
+        },
+        {
+          "frame_index": 308,
+          "timestamp_s": 9.625,
+          "laplacian_var_full": 141.93,
+          "laplacian_var_roi": 144.29,
+          "mean_brightness": 80.02,
+          "std_brightness": 38.76,
+          "roi_mean": 75.91,
+          "roi_std": 35.3,
+          "p5_brightness": 31.0,
+          "p95_brightness": 163.0
+        },
+        {
+          "frame_index": 624,
+          "timestamp_s": 19.5,
+          "laplacian_var_full": 27.5,
+          "laplacian_var_roi": 19.89,
+          "mean_brightness": 126.21,
+          "std_brightness": 9.57,
+          "roi_mean": 126.27,
+          "roi_std": 7.3,
+          "p5_brightness": 120.0,
+          "p95_brightness": 132.0
+        }
+      ]
+    },
+    {
+      "clip_id": "g151-c-20220408101229287323360_de_dust2_round19_ct_tick_167238_172555_player_76561198325928293",
+      "video_path": "C:\\AI Projects\\Nocturnum\\csgo_competitive_dataset\\data\\data\\g151-c-20220408101229287323360_de_dust2_round19_ct_tick_167238_172555_player_76561198325928293.mp4",
+      "target_flag": "scene_cut",
+      "total_frames": 1327,
+      "flagged_frames_count": 30,
+      "flag_share_pct": 2.26,
+      "diagnosis_hypothesis": "Round transition cut / sudden death camera repositioning",
+      "evidence": [
+        "flag_count=30",
+        "total_frames=1327",
+        "cut_share=2.26%"
+      ],
+      "frame_samples": [
+        {
+          "frame_index": 1,
+          "timestamp_s": 0.031,
+          "laplacian_var_full": 19.07,
+          "laplacian_var_roi": 25.27,
+          "mean_brightness": 28.19,
+          "std_brightness": 21.36,
+          "roi_mean": 37.53,
+          "roi_std": 21.88,
+          "p5_brightness": 0.0,
+          "p95_brightness": 58.0
+        },
+        {
+          "frame_index": 738,
+          "timestamp_s": 23.062,
+          "laplacian_var_full": 73.09,
+          "laplacian_var_roi": 196.92,
+          "mean_brightness": 22.56,
+          "std_brightness": 37.04,
+          "roi_mean": 51.5,
+          "roi_std": 35.1,
+          "p5_brightness": 0.0,
+          "p95_brightness": 99.0
+        },
+        {
+          "frame_index": 901,
+          "timestamp_s": 28.156,
+          "laplacian_var_full": 69.35,
+          "laplacian_var_roi": 176.43,
+          "mean_brightness": 27.31,
+          "std_brightness": 42.44,
+          "roi_mean": 59.68,
+          "roi_std": 36.69,
+          "p5_brightness": 0.0,
+          "p95_brightness": 108.0
+        },
+        {
+          "frame_index": 1168,
+          "timestamp_s": 36.5,
+          "laplacian_var_full": 115.14,
+          "laplacian_var_roi": 83.35,
+          "mean_brightness": 142.7,
+          "std_brightness": 27.83,
+          "roi_mean": 139.1,
+          "roi_std": 22.87,
+          "p5_brightness": 118.0,
+          "p95_brightness": 210.0
+        },
+        {
+          "frame_index": 1252,
+          "timestamp_s": 39.125,
+          "laplacian_var_full": 417.78,
+          "laplacian_var_roi": 264.87,
+          "mean_brightness": 112.22,
+          "std_brightness": 45.25,
+          "roi_mean": 110.67,
+          "roi_std": 47.75,
+          "p5_brightness": 57.0,
+          "p95_brightness": 192.0
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_11_1768093066145",
+      "video_path": "C:\\AI Projects\\Nocturnum\\Valorant_data\\Dataset\\Valorant\\Action\\clip_11_1768093066145.mp4",
+      "target_flag": "scene_cut",
+      "total_frames": 592,
+      "flagged_frames_count": 3,
+      "flag_share_pct": 0.51,
+      "diagnosis_hypothesis": "Discrete spectator camera snap / player perspective switch",
+      "evidence": [
+        "flag_count=3",
+        "total_frames=592",
+        "cut_share=0.51%"
+      ],
+      "frame_samples": [
+        {
+          "frame_index": 467,
+          "timestamp_s": 7.783,
+          "laplacian_var_full": 508.36,
+          "laplacian_var_roi": 146.19,
+          "mean_brightness": 135.32,
+          "std_brightness": 69.74,
+          "roi_mean": 172.39,
+          "roi_std": 51.07,
+          "p5_brightness": 0.0,
+          "p95_brightness": 235.0
+        },
+        {
+          "frame_index": 468,
+          "timestamp_s": 7.8,
+          "laplacian_var_full": 511.29,
+          "laplacian_var_roi": 65.14,
+          "mean_brightness": 184.56,
+          "std_brightness": 92.92,
+          "roi_mean": 238.71,
+          "roi_std": 44.95,
+          "p5_brightness": 0.0,
+          "p95_brightness": 255.0
+        },
+        {
+          "frame_index": 469,
+          "timestamp_s": 7.817,
+          "laplacian_var_full": 547.04,
+          "laplacian_var_roi": 112.18,
+          "mean_brightness": 156.87,
+          "std_brightness": 92.97,
+          "roi_mean": 200.04,
+          "roi_std": 69.84,
+          "p5_brightness": 0.0,
+          "p95_brightness": 255.0
+        }
+      ]
+    }
+  ],
+  "static_period": [
+    {
+      "clip_id": "clip_9_1767991923243",
+      "video_path": "C:\\AI Projects\\Nocturnum\\Valorant_data\\Dataset\\Valorant\\Action\\clip_9_1767991923243.mp4",
+      "target_flag": "static_period",
+      "total_frames": 1739,
+      "flagged_frames_count": 1669,
+      "flag_share_pct": 95.97,
+      "diagnosis_hypothesis": "Player AFK or spectating frozen dead body / prolonged pre-round warmup freeze",
+      "evidence": [
+        "static_share=95.97%",
+        "early_share=11.9%"
+      ],
+      "frame_samples": [
+        {
+          "frame_index": 1,
+          "timestamp_s": 0.017,
+          "laplacian_var_full": 641.25,
+          "laplacian_var_roi": 277.42,
+          "mean_brightness": 93.28,
+          "std_brightness": 66.11,
+          "roi_mean": 114.2,
+          "roi_std": 59.35,
+          "p5_brightness": 0.0,
+          "p95_brightness": 193.0
+        },
+        {
+          "frame_index": 334,
+          "timestamp_s": 5.567,
+          "laplacian_var_full": 665.55,
+          "laplacian_var_roi": 294.48,
+          "mean_brightness": 93.31,
+          "std_brightness": 66.14,
+          "roi_mean": 114.2,
+          "roi_std": 59.36,
+          "p5_brightness": 0.0,
+          "p95_brightness": 193.0
+        },
+        {
+          "frame_index": 667,
+          "timestamp_s": 11.117,
+          "laplacian_var_full": 715.44,
+          "laplacian_var_roi": 295.28,
+          "mean_brightness": 94.04,
+          "std_brightness": 66.25,
+          "roi_mean": 114.17,
+          "roi_std": 59.36,
+          "p5_brightness": 0.0,
+          "p95_brightness": 193.0
+        },
+        {
+          "frame_index": 1000,
+          "timestamp_s": 16.667,
+          "laplacian_var_full": 626.25,
+          "laplacian_var_roi": 265.35,
+          "mean_brightness": 93.15,
+          "std_brightness": 66.02,
+          "roi_mean": 114.12,
+          "roi_std": 59.34,
+          "p5_brightness": 0.0,
+          "p95_brightness": 193.0
+        },
+        {
+          "frame_index": 1333,
+          "timestamp_s": 22.217,
+          "laplacian_var_full": 690.99,
+          "laplacian_var_roi": 301.07,
+          "mean_brightness": 93.92,
+          "std_brightness": 66.25,
+          "roi_mean": 114.14,
+          "roi_std": 59.36,
+          "p5_brightness": 0.0,
+          "p95_brightness": 193.0
+        }
+      ]
+    },
+    {
+      "clip_id": "g151-c-20220402212855368210429_de_dust2_round5_ct_tick_39646_45139_player_76561198346885297",
+      "video_path": "C:\\AI Projects\\Nocturnum\\csgo_competitive_dataset\\data\\data\\g151-c-20220402212855368210429_de_dust2_round5_ct_tick_39646_45139_player_76561198346885297.mp4",
+      "target_flag": "static_period",
+      "total_frames": 13,
+      "flagged_frames_count": 12,
+      "flag_share_pct": 92.31,
+      "diagnosis_hypothesis": "Player AFK or spectating frozen dead body / prolonged pre-round warmup freeze",
+      "evidence": [
+        "static_share=92.31%",
+        "early_share=100.0%"
+      ],
+      "frame_samples": [
+        {
+          "frame_index": 1,
+          "timestamp_s": 0.031,
+          "laplacian_var_full": 326.08,
+          "laplacian_var_roi": 200.42,
+          "mean_brightness": 51.56,
+          "std_brightness": 20.65,
+          "roi_mean": 60.14,
+          "roi_std": 15.36,
+          "p5_brightness": 16.0,
+          "p95_brightness": 84.0
+        },
+        {
+          "frame_index": 3,
+          "timestamp_s": 0.094,
+          "laplacian_var_full": 312.42,
+          "laplacian_var_roi": 197.9,
+          "mean_brightness": 51.44,
+          "std_brightness": 20.25,
+          "roi_mean": 60.12,
+          "roi_std": 15.28,
+          "p5_brightness": 16.0,
+          "p95_brightness": 84.0
+        },
+        {
+          "frame_index": 5,
+          "timestamp_s": 0.156,
+          "laplacian_var_full": 298.04,
+          "laplacian_var_roi": 194.31,
+          "mean_brightness": 51.39,
+          "std_brightness": 20.06,
+          "roi_mean": 60.13,
+          "roi_std": 15.23,
+          "p5_brightness": 16.0,
+          "p95_brightness": 82.0
+        },
+        {
+          "frame_index": 8,
+          "timestamp_s": 0.25,
+          "laplacian_var_full": 89.25,
+          "laplacian_var_roi": 60.43,
+          "mean_brightness": 20.5,
+          "std_brightness": 26.22,
+          "roi_mean": 17.69,
+          "roi_std": 19.3,
+          "p5_brightness": 0.0,
+          "p95_brightness": 75.0
+        },
+        {
+          "frame_index": 10,
+          "timestamp_s": 0.312,
+          "laplacian_var_full": 84.05,
+          "laplacian_var_roi": 58.72,
+          "mean_brightness": 20.46,
+          "std_brightness": 26.19,
+          "roi_mean": 17.7,
+          "roi_std": 19.3,
+          "p5_brightness": 0.0,
+          "p95_brightness": 75.0
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_37_1768094934337",
+      "video_path": "C:\\AI Projects\\Nocturnum\\Valorant_data\\Dataset\\Valorant\\Action\\clip_37_1768094934337.mp4",
+      "target_flag": "static_period",
+      "total_frames": 844,
+      "flagged_frames_count": 759,
+      "flag_share_pct": 89.93,
+      "diagnosis_hypothesis": "Player AFK or spectating frozen dead body / prolonged pre-round warmup freeze",
+      "evidence": [
+        "static_share=89.93%",
+        "early_share=26.2%"
+      ],
+      "frame_samples": [
+        {
+          "frame_index": 1,
+          "timestamp_s": 0.017,
+          "laplacian_var_full": 650.6,
+          "laplacian_var_roi": 279.7,
+          "mean_brightness": 84.49,
+          "std_brightness": 52.82,
+          "roi_mean": 104.68,
+          "roi_std": 48.11,
+          "p5_brightness": 0.0,
+          "p95_brightness": 170.0
+        },
+        {
+          "frame_index": 152,
+          "timestamp_s": 2.533,
+          "laplacian_var_full": 673.97,
+          "laplacian_var_roi": 313.53,
+          "mean_brightness": 84.38,
+          "std_brightness": 52.79,
+          "roi_mean": 104.54,
+          "roi_std": 48.12,
+          "p5_brightness": 0.0,
+          "p95_brightness": 170.0
+        },
+        {
+          "frame_index": 303,
+          "timestamp_s": 5.05,
+          "laplacian_var_full": 662.46,
+          "laplacian_var_roi": 291.4,
+          "mean_brightness": 84.38,
+          "std_brightness": 52.71,
+          "roi_mean": 104.45,
+          "roi_std": 47.99,
+          "p5_brightness": 0.0,
+          "p95_brightness": 170.0
+        },
+        {
+          "frame_index": 454,
+          "timestamp_s": 7.567,
+          "laplacian_var_full": 686.65,
+          "laplacian_var_roi": 307.44,
+          "mean_brightness": 84.43,
+          "std_brightness": 52.89,
+          "roi_mean": 104.45,
+          "roi_std": 48.02,
+          "p5_brightness": 0.0,
+          "p95_brightness": 170.0
+        },
+        {
+          "frame_index": 605,
+          "timestamp_s": 10.083,
+          "laplacian_var_full": 698.92,
+          "laplacian_var_roi": 317.74,
+          "mean_brightness": 84.41,
+          "std_brightness": 52.83,
+          "roi_mean": 104.59,
+          "roi_std": 48.08,
+          "p5_brightness": 0.0,
+          "p95_brightness": 170.0
+        }
+      ]
+    },
+    {
+      "clip_id": "g151-c-20220402212855368210429_de_dust2_round14_t_tick_151104_153207_player_76561198398574836",
+      "video_path": "C:\\AI Projects\\Nocturnum\\csgo_competitive_dataset\\data\\data\\g151-c-20220402212855368210429_de_dust2_round14_t_tick_151104_153207_player_76561198398574836.mp4",
+      "target_flag": "static_period",
+      "total_frames": 525,
+      "flagged_frames_count": 442,
+      "flag_share_pct": 84.19,
+      "diagnosis_hypothesis": "Defensive angle hold / passive camping posture with zero crosshair movement",
+      "evidence": [
+        "static_share=84.19%",
+        "early_share=39.8%"
+      ],
+      "frame_samples": [
+        {
+          "frame_index": 1,
+          "timestamp_s": 0.031,
+          "laplacian_var_full": 475.76,
+          "laplacian_var_roi": 759.93,
+          "mean_brightness": 102.81,
+          "std_brightness": 57.9,
+          "roi_mean": 90.19,
+          "roi_std": 50.0,
+          "p5_brightness": 16.0,
+          "p95_brightness": 202.0
+        },
+        {
+          "frame_index": 91,
+          "timestamp_s": 2.844,
+          "laplacian_var_full": 601.66,
+          "laplacian_var_roi": 985.0,
+          "mean_brightness": 109.44,
+          "std_brightness": 67.36,
+          "roi_mean": 99.16,
+          "roi_std": 61.85,
+          "p5_brightness": 17.0,
+          "p95_brightness": 222.0
+        },
+        {
+          "frame_index": 200,
+          "timestamp_s": 6.25,
+          "laplacian_var_full": 208.99,
+          "laplacian_var_roi": 204.87,
+          "mean_brightness": 56.93,
+          "std_brightness": 47.87,
+          "roi_mean": 50.96,
+          "roi_std": 36.87,
+          "p5_brightness": 0.0,
+          "p95_brightness": 153.0
+        },
+        {
+          "frame_index": 292,
+          "timestamp_s": 9.125,
+          "laplacian_var_full": 132.35,
+          "laplacian_var_roi": 93.74,
+          "mean_brightness": 53.9,
+          "std_brightness": 43.26,
+          "roi_mean": 47.91,
+          "roi_std": 34.17,
+          "p5_brightness": 0.0,
+          "p95_brightness": 151.0
+        },
+        {
+          "frame_index": 380,
+          "timestamp_s": 11.875,
+          "laplacian_var_full": 246.8,
+          "laplacian_var_roi": 293.15,
+          "mean_brightness": 55.11,
+          "std_brightness": 48.18,
+          "roi_mean": 50.86,
+          "roi_std": 41.33,
+          "p5_brightness": 0.0,
+          "p95_brightness": 149.0
+        }
+      ]
+    }
+  ]
+}

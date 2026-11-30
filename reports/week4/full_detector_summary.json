@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-11-30T02:19:46.098335",
+  "total_clips_processed": 494,
+  "success": 413,
+  "resumed": 81,
+  "failed": 0,
+  "elapsed_seconds": 5821.99,
+  "elapsed_minutes": 97.03,
+  "elapsed_hours": 1.62,
+  "failures": []
+}

@@ -1,0 +1,116 @@
+{
+  "timestamp": "2026-11-30T04:17:38.344649",
+  "policy": "Recompute clip baselines excluding static_period, low_texture, scene_cut AND exclude_window",
+  "features_full_with_detector": {
+    "clips_updated": 539,
+    "spectator_clips_affected": 128,
+    "before": {
+      "clip_peak_over_med": {
+        "mean": 2.1068,
+        "median": 1.0014,
+        "std": 3.266,
+        "p05": 0.2101,
+        "p95": 7.9459,
+        "p99": 17.1013
+      },
+      "clip_max_over_med": {
+        "mean": 16.4389,
+        "median": 15.2579,
+        "std": 8.9723,
+        "p05": 4.8355,
+        "p95": 33.0006,
+        "p99": 42.1224
+      },
+      "clip_zscore_vel": {
+        "mean": 0.006,
+        "median": -0.3602,
+        "std": 1.0095,
+        "p05": -0.7336,
+        "p95": 2.0699,
+        "p99": 4.2543
+      }
+    },
+    "after": {
+      "clip_peak_over_med": {
+        "mean": 2.0936,
+        "median": 1.0,
+        "std": 3.2502,
+        "p05": 0.2092,
+        "p95": 7.8733,
+        "p99": 16.9603
+      },
+      "clip_max_over_med": {
+        "mean": 16.3747,
+        "median": 15.1515,
+        "std": 9.005,
+        "p05": 4.8257,
+        "p95": 32.8437,
+        "p99": 42.2803
+      },
+      "clip_zscore_vel": {
+        "mean": 0.0002,
+        "median": -0.3618,
+        "std": 1.0,
+        "p05": -0.7378,
+        "p95": 2.0527,
+        "p99": 4.208
+      }
+    }
+  },
+  "features_full": {
+    "clips_updated": 539,
+    "spectator_clips_affected": 128,
+    "before": {
+      "clip_peak_over_med": {
+        "mean": 2.1068,
+        "median": 1.0014,
+        "std": 3.266,
+        "p05": 0.2101,
+        "p95": 7.9459,
+        "p99": 17.1013
+      },
+      "clip_max_over_med": {
+        "mean": 16.4389,
+        "median": 15.2579,
+        "std": 8.9723,
+        "p05": 4.8355,
+        "p95": 33.0006,
+        "p99": 42.1224
+      },
+      "clip_zscore_vel": {
+        "mean": 0.006,
+        "median": -0.3602,
+        "std": 1.0095,
+        "p05": -0.7336,
+        "p95": 2.0699,
+        "p99": 4.2543
+      }
+    },
+    "after": {
+      "clip_peak_over_med": {
+        "mean": 2.0936,
+        "median": 1.0,
+        "std": 3.2502,
+        "p05": 0.2092,
+        "p95": 7.8733,
+        "p99": 16.9603
+      },
+      "clip_max_over_med": {
+        "mean": 16.3747,
+        "median": 15.1515,
+        "std": 9.005,
+        "p05": 4.8257,
+        "p95": 32.8437,
+        "p99": 42.2803
+      },
+      "clip_zscore_vel": {
+        "mean": 0.0002,
+        "median": -0.3618,
+        "std": 1.0,
+        "p05": -0.7378,
+        "p95": 2.0527,
+        "p99": 4.208
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "timestamp": "2026-11-28T10:13:09.081456",
+  "version_tag": "week4_features_full_v1",
+  "elapsed_seconds": 5312.49,
+  "disk_budget_audit": {
+    "estimated_total_frames": 835277,
+    "estimated_size_mb": 115.82,
+    "free_disk_space_gb": 113.29,
+    "budget_fraction_of_free_space_pct": 0.0998,
+    "safe_to_proceed": true
+  },
+  "estimator_metadata": {
+    "scale_factors": {
+      "description": "Empirical ratio mean(v_p5) / mean(v_p7) from same-clip comparison; stored as metadata, not applied to raw flow",
+      "valorant_p5_over_p7": 1.2486,
+      "csgo_p5_over_p7": 1.3782,
+      "teapearce_p5_over_p7": 1.0072,
+      "note": "Absolute speed is not directly comparable across games without accounting for the p5 vs p7 estimator scale factor"
+    },
+    "nominal_angle_geometry": {
+      "csgo": "square pixels, fx = fy = (800 / 2) / tan(45\u00b0) = 400.0 px (hfov = 90\u00b0)",
+      "valorant": "square pixels, fx = fy = (960 / 2) / tan(51.5\u00b0) = 381.76 px (hfov = 103\u00b0)",
+      "teapearce": "native square pixels, fx = fy = (280 / 2) / tan(45\u00b0) = 140.0 px; fitted fy/fx \u2248 0.8966 reserved for calibration audit only"
+    },
+    "static_period_threshold": {
+      "value_v_floor_norm": 0.0005,
+      "basis": "Derived from measured physical/sensor noise floor on stationary frames (median <= 0.00001, P75 < 0.0002)"
+    }
+  },
+  "throttling_events": [],
+  "summary_by_subset": {
+    "valorant": {
+      "total": 126,
+      "success": 126,
+      "resumed": 0,
+      "failed": 0,
+      "total_frames": 143180
+    },
+    "teapearce_expert": {
+      "total": 45,
+      "success": 45,
+      "resumed": 0,
+      "failed": 0,
+      "total_frames": 44955
+    },
+    "csgo_expert": {
+      "total": 13,
+      "success": 13,
+      "resumed": 0,
+      "failed": 0,
+      "total_frames": 34268
+    },
+    "csgo_competitive": {
+      "total": 356,
+      "success": 356,
+      "resumed": 0,
+      "failed": 0,
+      "total_frames": 612348
+    }
+  },
+  "total_media_processed": 540,
+  "total_failures": 0,
+  "failures": []
+}

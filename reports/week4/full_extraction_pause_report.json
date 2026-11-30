@@ -1,0 +1,71 @@
+{
+  "pause_timestamp": "2026-11-28T08:33:28.300851",
+  "total_files_written": 357,
+  "readable_files": 357,
+  "corrupt_files_count": 0,
+  "corrupt_files": [],
+  "output_size_mb": 78.32,
+  "output_size_bytes": 82127115,
+  "domain_breakdown": {
+    "valorant": {
+      "total_inventory": 126,
+      "clips_done": 126,
+      "clips_remaining": 0,
+      "pct_complete": 100.0,
+      "avg_seconds_per_clip": 179.61,
+      "workers_used": 8
+    },
+    "teapearce": {
+      "total_inventory": 45,
+      "clips_done": 45,
+      "clips_remaining": 0,
+      "pct_complete": 100.0,
+      "avg_seconds_per_clip": 9.77,
+      "workers_used": 6
+    },
+    "csgo_expert": {
+      "total_inventory": 13,
+      "clips_done": 13,
+      "clips_remaining": 0,
+      "pct_complete": 100.0,
+      "avg_seconds_per_clip": 382.2,
+      "workers_used": 6
+    },
+    "csgo_competitive": {
+      "total_inventory": 355,
+      "clips_done": 173,
+      "clips_remaining": 182,
+      "pct_complete": 48.73,
+      "avg_seconds_per_clip": 294.95,
+      "workers_used": 8
+    }
+  },
+  "totals": {
+    "total_inventory": 539,
+    "total_done": 357,
+    "total_remaining": 182,
+    "overall_pct_complete": 66.23
+  },
+  "failures_and_skips": {
+    "total_failed": 0,
+    "total_skipped": 0,
+    "failures": []
+  },
+  "eta_for_remainder": {
+    "remaining_clips": 182,
+    "avg_seconds_per_clip": 294.95,
+    "total_work_seconds": 53680.9,
+    "eta_at_current_workers_8": {
+      "workers": 8,
+      "eta_seconds": 6710.1,
+      "eta_minutes": 111.8,
+      "eta_hours": 1.86
+    },
+    "eta_at_10_workers": {
+      "workers": 10,
+      "eta_seconds": 5368.1,
+      "eta_minutes": 89.5,
+      "eta_hours": 1.49
+    }
+  }
+}

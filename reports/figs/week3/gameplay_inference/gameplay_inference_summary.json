@@ -1,0 +1,709 @@
+{
+  "seed": 42,
+  "csgo": {
+    "frames_processed": 30,
+    "total_detections": 39,
+    "class_totals": {
+      "Target": 21,
+      "Head": 18
+    },
+    "frames": [
+      {
+        "sample_idx": 1,
+        "image_file": "csgo_01_csgo_competitive_800x600_f313.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-c-20220402212855368210429_de_dust2_round17_ct_tick_183731_188751_player_76561198380609882",
+        "frame_idx": 313,
+        "total_dets": 3,
+        "class_counts": {
+          "Target": 2,
+          "Head": 1
+        }
+      },
+      {
+        "sample_idx": 2,
+        "image_file": "csgo_02_csgo_competitive_800x600_f626.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-c-20220402212855368210429_de_dust2_round17_ct_tick_183731_188751_player_76561198380609882",
+        "frame_idx": 626,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 3,
+        "image_file": "csgo_03_csgo_competitive_800x600_f939.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-c-20220402212855368210429_de_dust2_round17_ct_tick_183731_188751_player_76561198380609882",
+        "frame_idx": 939,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 4,
+        "image_file": "csgo_04_csgo_competitive_800x600_f835.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-c-20220402212855368210429_de_dust2_round17_ct_tick_183731_194872_player_76561198398574836",
+        "frame_idx": 835,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 5,
+        "image_file": "csgo_05_csgo_competitive_800x600_f1671.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-c-20220402212855368210429_de_dust2_round17_ct_tick_183731_194872_player_76561198398574836",
+        "frame_idx": 1671,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 6,
+        "image_file": "csgo_06_csgo_competitive_800x600_f2507.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-c-20220402212855368210429_de_dust2_round17_ct_tick_183731_194872_player_76561198398574836",
+        "frame_idx": 2507,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 7,
+        "image_file": "csgo_07_csgo_competitive_800x600_f357.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-c-20220408101229287323360_de_dust2_round16_ct_tick_146632_152354_player_76561199229368469",
+        "frame_idx": 357,
+        "total_dets": 1,
+        "class_counts": {
+          "Target": 1
+        }
+      },
+      {
+        "sample_idx": 8,
+        "image_file": "csgo_08_csgo_competitive_800x600_f714.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-c-20220408101229287323360_de_dust2_round16_ct_tick_146632_152354_player_76561199229368469",
+        "frame_idx": 714,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 9,
+        "image_file": "csgo_09_csgo_competitive_800x600_f1071.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-c-20220408101229287323360_de_dust2_round16_ct_tick_146632_152354_player_76561199229368469",
+        "frame_idx": 1071,
+        "total_dets": 1,
+        "class_counts": {
+          "Target": 1
+        }
+      },
+      {
+        "sample_idx": 10,
+        "image_file": "csgo_10_csgo_competitive_800x600_f241.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-c-20220408101229287323360_de_dust2_round16_t_tick_146632_150506_player_76561198143868310",
+        "frame_idx": 241,
+        "total_dets": 1,
+        "class_counts": {
+          "Head": 1
+        }
+      },
+      {
+        "sample_idx": 11,
+        "image_file": "csgo_11_csgo_competitive_800x600_f483.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-c-20220408101229287323360_de_dust2_round16_t_tick_146632_150506_player_76561198143868310",
+        "frame_idx": 483,
+        "total_dets": 1,
+        "class_counts": {
+          "Head": 1
+        }
+      },
+      {
+        "sample_idx": 12,
+        "image_file": "csgo_12_csgo_competitive_800x600_f725.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-c-20220408101229287323360_de_dust2_round16_t_tick_146632_150506_player_76561198143868310",
+        "frame_idx": 725,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 13,
+        "image_file": "csgo_13_csgo_competitive_800x600_f256.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-c-20220408101229287323360_de_dust2_round25_t_tick_238676_242771_player_76561198800806113",
+        "frame_idx": 256,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 14,
+        "image_file": "csgo_14_csgo_competitive_800x600_f512.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-c-20220408101229287323360_de_dust2_round25_t_tick_238676_242771_player_76561198800806113",
+        "frame_idx": 512,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 15,
+        "image_file": "csgo_15_csgo_competitive_800x600_f768.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-c-20220408101229287323360_de_dust2_round25_t_tick_238676_242771_player_76561198800806113",
+        "frame_idx": 768,
+        "total_dets": 5,
+        "class_counts": {
+          "Target": 3,
+          "Head": 2
+        }
+      },
+      {
+        "sample_idx": 16,
+        "image_file": "csgo_16_csgo_competitive_800x600_f523.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-c-20220408101229287323360_de_dust2_round3_ct_tick_15171_23556_player_76561199037017390",
+        "frame_idx": 523,
+        "total_dets": 3,
+        "class_counts": {
+          "Target": 1,
+          "Head": 2
+        }
+      },
+      {
+        "sample_idx": 17,
+        "image_file": "csgo_17_csgo_competitive_800x600_f1047.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-c-20220408101229287323360_de_dust2_round3_ct_tick_15171_23556_player_76561199037017390",
+        "frame_idx": 1047,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 18,
+        "image_file": "csgo_18_csgo_competitive_800x600_f1571.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-c-20220408101229287323360_de_dust2_round3_ct_tick_15171_23556_player_76561199037017390",
+        "frame_idx": 1571,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 19,
+        "image_file": "csgo_19_csgo_competitive_800x600_f137.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-c-20220408101229287323360_de_dust2_round6_ct_tick_40982_43182_player_76561198325066684",
+        "frame_idx": 137,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 20,
+        "image_file": "csgo_20_csgo_competitive_800x600_f274.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-c-20220408101229287323360_de_dust2_round6_ct_tick_40982_43182_player_76561198325066684",
+        "frame_idx": 274,
+        "total_dets": 1,
+        "class_counts": {
+          "Target": 1
+        }
+      },
+      {
+        "sample_idx": 21,
+        "image_file": "csgo_21_csgo_competitive_800x600_f411.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-c-20220408101229287323360_de_dust2_round6_ct_tick_40982_43182_player_76561198325066684",
+        "frame_idx": 411,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 22,
+        "image_file": "csgo_22_csgo_competitive_800x600_f314.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-n-20220402174753329929803_de_dust2_round12_t_tick_81928_86970_player_76561199050197969",
+        "frame_idx": 314,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 23,
+        "image_file": "csgo_23_csgo_competitive_800x600_f629.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-n-20220402174753329929803_de_dust2_round12_t_tick_81928_86970_player_76561199050197969",
+        "frame_idx": 629,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 24,
+        "image_file": "csgo_24_csgo_competitive_800x600_f944.jpg",
+        "subset": "csgo_competitive",
+        "resolution_group": "800x600",
+        "clip_id": "g151-n-20220402174753329929803_de_dust2_round12_t_tick_81928_86970_player_76561199050197969",
+        "frame_idx": 944,
+        "total_dets": 2,
+        "class_counts": {
+          "Target": 1,
+          "Head": 1
+        }
+      },
+      {
+        "sample_idx": 25,
+        "image_file": "csgo_25_csgo_expert_800x600_f710.jpg",
+        "subset": "csgo_expert",
+        "resolution_group": "800x600",
+        "clip_id": "expert_1654766543",
+        "frame_idx": 710,
+        "total_dets": 2,
+        "class_counts": {
+          "Head": 1,
+          "Target": 1
+        }
+      },
+      {
+        "sample_idx": 26,
+        "image_file": "csgo_26_csgo_expert_800x600_f1421.jpg",
+        "subset": "csgo_expert",
+        "resolution_group": "800x600",
+        "clip_id": "expert_1654766543",
+        "frame_idx": 1421,
+        "total_dets": 4,
+        "class_counts": {
+          "Target": 2,
+          "Head": 2
+        }
+      },
+      {
+        "sample_idx": 27,
+        "image_file": "csgo_27_csgo_expert_800x600_f2132.jpg",
+        "subset": "csgo_expert",
+        "resolution_group": "800x600",
+        "clip_id": "expert_1654766543",
+        "frame_idx": 2132,
+        "total_dets": 6,
+        "class_counts": {
+          "Target": 3,
+          "Head": 3
+        }
+      },
+      {
+        "sample_idx": 28,
+        "image_file": "csgo_28_csgo_expert_800x600_f531.jpg",
+        "subset": "csgo_expert",
+        "resolution_group": "800x600",
+        "clip_id": "expert_1654837999",
+        "frame_idx": 531,
+        "total_dets": 1,
+        "class_counts": {
+          "Target": 1
+        }
+      },
+      {
+        "sample_idx": 29,
+        "image_file": "csgo_29_csgo_expert_800x600_f1063.jpg",
+        "subset": "csgo_expert",
+        "resolution_group": "800x600",
+        "clip_id": "expert_1654837999",
+        "frame_idx": 1063,
+        "total_dets": 4,
+        "class_counts": {
+          "Target": 2,
+          "Head": 2
+        }
+      },
+      {
+        "sample_idx": 30,
+        "image_file": "csgo_30_csgo_expert_800x600_f1595.jpg",
+        "subset": "csgo_expert",
+        "resolution_group": "800x600",
+        "clip_id": "expert_1654837999",
+        "frame_idx": 1595,
+        "total_dets": 4,
+        "class_counts": {
+          "Target": 2,
+          "Head": 2
+        }
+      }
+    ]
+  },
+  "valorant": {
+    "frames_processed": 24,
+    "total_detections": 4,
+    "class_totals": {
+      "teammate": 4
+    },
+    "frames": [
+      {
+        "sample_idx": 1,
+        "image_file": "valorant_01_valorant_1920x1080_f345.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1080",
+        "clip_id": "clip_14_1768093245622",
+        "frame_idx": 345,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 2,
+        "image_file": "valorant_02_valorant_1920x1080_f690.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1080",
+        "clip_id": "clip_14_1768093245622",
+        "frame_idx": 690,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 3,
+        "image_file": "valorant_03_valorant_1920x1080_f1035.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1080",
+        "clip_id": "clip_14_1768093245622",
+        "frame_idx": 1035,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 4,
+        "image_file": "valorant_04_valorant_1920x1080_f277.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1080",
+        "clip_id": "clip_2_1768092397105",
+        "frame_idx": 277,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 5,
+        "image_file": "valorant_05_valorant_1920x1080_f555.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1080",
+        "clip_id": "clip_2_1768092397105",
+        "frame_idx": 555,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 6,
+        "image_file": "valorant_06_valorant_1920x1080_f832.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1080",
+        "clip_id": "clip_2_1768092397105",
+        "frame_idx": 832,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 7,
+        "image_file": "valorant_07_valorant_1920x1080_f348.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1080",
+        "clip_id": "clip_3_1768096276278",
+        "frame_idx": 348,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 8,
+        "image_file": "valorant_08_valorant_1920x1080_f696.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1080",
+        "clip_id": "clip_3_1768096276278",
+        "frame_idx": 696,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 9,
+        "image_file": "valorant_09_valorant_1920x1080_f1044.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1080",
+        "clip_id": "clip_3_1768096276278",
+        "frame_idx": 1044,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 10,
+        "image_file": "valorant_10_valorant_1920x1080_f307.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1080",
+        "clip_id": "clip_4_1767992874326",
+        "frame_idx": 307,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 11,
+        "image_file": "valorant_11_valorant_1920x1080_f615.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1080",
+        "clip_id": "clip_4_1767992874326",
+        "frame_idx": 615,
+        "total_dets": 1,
+        "class_counts": {
+          "teammate": 1
+        }
+      },
+      {
+        "sample_idx": 12,
+        "image_file": "valorant_12_valorant_1920x1080_f922.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1080",
+        "clip_id": "clip_4_1767992874326",
+        "frame_idx": 922,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 13,
+        "image_file": "valorant_13_valorant_1920x1200_f330.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1200",
+        "clip_id": "clip_1_1767597112187",
+        "frame_idx": 330,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 14,
+        "image_file": "valorant_14_valorant_1920x1200_f660.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1200",
+        "clip_id": "clip_1_1767597112187",
+        "frame_idx": 660,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 15,
+        "image_file": "valorant_15_valorant_1920x1200_f990.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1200",
+        "clip_id": "clip_1_1767597112187",
+        "frame_idx": 990,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 16,
+        "image_file": "valorant_16_valorant_1920x1200_f228.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1200",
+        "clip_id": "clip_3_1767843415071",
+        "frame_idx": 228,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 17,
+        "image_file": "valorant_17_valorant_1920x1200_f456.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1200",
+        "clip_id": "clip_3_1767843415071",
+        "frame_idx": 456,
+        "total_dets": 2,
+        "class_counts": {
+          "teammate": 2
+        }
+      },
+      {
+        "sample_idx": 18,
+        "image_file": "valorant_18_valorant_1920x1200_f684.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1200",
+        "clip_id": "clip_3_1767843415071",
+        "frame_idx": 684,
+        "total_dets": 1,
+        "class_counts": {
+          "teammate": 1
+        }
+      },
+      {
+        "sample_idx": 19,
+        "image_file": "valorant_19_valorant_1920x1200_f235.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1200",
+        "clip_id": "clip_4_1767925426838",
+        "frame_idx": 235,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 20,
+        "image_file": "valorant_20_valorant_1920x1200_f471.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1200",
+        "clip_id": "clip_4_1767925426838",
+        "frame_idx": 471,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 21,
+        "image_file": "valorant_21_valorant_1920x1200_f706.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1200",
+        "clip_id": "clip_4_1767925426838",
+        "frame_idx": 706,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 22,
+        "image_file": "valorant_22_valorant_1920x1200_f176.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1200",
+        "clip_id": "clip_5_1767843642556",
+        "frame_idx": 176,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 23,
+        "image_file": "valorant_23_valorant_1920x1200_f352.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1200",
+        "clip_id": "clip_5_1767843642556",
+        "frame_idx": 352,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 24,
+        "image_file": "valorant_24_valorant_1920x1200_f528.jpg",
+        "subset": "valorant",
+        "resolution_group": "1920x1200",
+        "clip_id": "clip_5_1767843642556",
+        "frame_idx": 528,
+        "total_dets": 0,
+        "class_counts": {}
+      }
+    ]
+  },
+  "valorant_combat": {
+    "frames_processed": 8,
+    "total_detections": 14,
+    "class_totals": {
+      "enemy": 6,
+      "enemyhead": 6,
+      "crosshair": 1,
+      "teammate": 1
+    },
+    "frames": [
+      {
+        "sample_idx": 1,
+        "image_file": "val_combat_01_1920x1080_f767.jpg",
+        "resolution_group": "1920x1080",
+        "clip_id": "clip_10_1767845234741",
+        "frame_idx": 767,
+        "total_dets": 2,
+        "class_counts": {
+          "enemy": 1,
+          "enemyhead": 1
+        }
+      },
+      {
+        "sample_idx": 2,
+        "image_file": "val_combat_02_1920x1080_f655.jpg",
+        "resolution_group": "1920x1080",
+        "clip_id": "clip_10_1767991985938",
+        "frame_idx": 655,
+        "total_dets": 2,
+        "class_counts": {
+          "enemy": 1,
+          "enemyhead": 1
+        }
+      },
+      {
+        "sample_idx": 3,
+        "image_file": "val_combat_03_1920x1080_f576.jpg",
+        "resolution_group": "1920x1080",
+        "clip_id": "clip_12_1768093137346",
+        "frame_idx": 576,
+        "total_dets": 2,
+        "class_counts": {
+          "enemy": 1,
+          "enemyhead": 1
+        }
+      },
+      {
+        "sample_idx": 4,
+        "image_file": "val_combat_04_1920x1080_f354.jpg",
+        "resolution_group": "1920x1080",
+        "clip_id": "clip_13_1767845513977",
+        "frame_idx": 354,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 5,
+        "image_file": "val_combat_05_1920x1200_f705.jpg",
+        "resolution_group": "1920x1200",
+        "clip_id": "clip_11_1767757048401",
+        "frame_idx": 705,
+        "total_dets": 0,
+        "class_counts": {}
+      },
+      {
+        "sample_idx": 6,
+        "image_file": "val_combat_06_1920x1200_f1317.jpg",
+        "resolution_group": "1920x1200",
+        "clip_id": "clip_1_1767597112187",
+        "frame_idx": 1317,
+        "total_dets": 3,
+        "class_counts": {
+          "enemy": 1,
+          "crosshair": 1,
+          "enemyhead": 1
+        }
+      },
+      {
+        "sample_idx": 7,
+        "image_file": "val_combat_07_1920x1200_f1238.jpg",
+        "resolution_group": "1920x1200",
+        "clip_id": "clip_1_1767756304120",
+        "frame_idx": 1238,
+        "total_dets": 1,
+        "class_counts": {
+          "teammate": 1
+        }
+      },
+      {
+        "sample_idx": 8,
+        "image_file": "val_combat_08_1920x1200_f569.jpg",
+        "resolution_group": "1920x1200",
+        "clip_id": "clip_1_1767843194129",
+        "frame_idx": 569,
+        "total_dets": 4,
+        "class_counts": {
+          "enemy": 2,
+          "enemyhead": 2
+        }
+      }
+    ]
+  }
+}

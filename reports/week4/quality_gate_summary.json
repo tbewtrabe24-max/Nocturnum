@@ -1,0 +1,199 @@
+{
+  "policy": "flag_only_never_delete",
+  "thresholds": {
+    "min_moving_seconds": 3.0,
+    "max_low_texture_pct": 15.0,
+    "max_static_share_pct": 80.0
+  },
+  "total_clips": 539,
+  "total_passed": 530,
+  "total_flagged": 9,
+  "overall_pass_rate_pct": 98.33,
+  "summary_by_domain": {
+    "valorant": {
+      "total_clips": 126,
+      "passed": 123,
+      "flagged": 3,
+      "pass_rate_pct": 97.62
+    },
+    "teapearce": {
+      "total_clips": 45,
+      "passed": 45,
+      "flagged": 0,
+      "pass_rate_pct": 100.0
+    },
+    "csgo_expert": {
+      "total_clips": 13,
+      "passed": 13,
+      "flagged": 0,
+      "pass_rate_pct": 100.0
+    },
+    "csgo_competitive": {
+      "total_clips": 355,
+      "passed": 349,
+      "flagged": 6,
+      "pass_rate_pct": 98.31
+    }
+  },
+  "flagged_clips_count": 9,
+  "flagged_clips": [
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round14_t_tick_151104_153207_player_76561198398574836",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round14_t_tick_151104_153207_player_76561198398574836_features.parquet",
+      "total_frames": 525,
+      "fps": 32.0,
+      "total_seconds": 16.41,
+      "moving_seconds": 2.59,
+      "low_texture_pct": 6.1,
+      "scene_cut_pct": 0.57,
+      "static_period_pct": 84.19,
+      "quality_gate_passed": false,
+      "quality_gate": "FAIL: moving_sec=2.59s < 3.0s; static_share=84.2% > 80.0%",
+      "reasons": [
+        "moving_sec=2.59s < 3.0s",
+        "static_share=84.2% > 80.0%"
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round4_ct_tick_32569_39638_player_76561198346885297",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round4_ct_tick_32569_39638_player_76561198346885297_features.parquet",
+      "total_frames": 1765,
+      "fps": 32.0,
+      "total_seconds": 55.16,
+      "moving_seconds": 29.31,
+      "low_texture_pct": 17.17,
+      "scene_cut_pct": 0.4,
+      "static_period_pct": 46.86,
+      "quality_gate_passed": false,
+      "quality_gate": "FAIL: low_texture=17.2% > 15.0%",
+      "reasons": [
+        "low_texture=17.2% > 15.0%"
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220402212855368210429_de_dust2_round5_ct_tick_39646_45139_player_76561198346885297",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220402212855368210429_de_dust2_round5_ct_tick_39646_45139_player_76561198346885297_features.parquet",
+      "total_frames": 13,
+      "fps": 32.0,
+      "total_seconds": 0.41,
+      "moving_seconds": 0.03,
+      "low_texture_pct": 0.0,
+      "scene_cut_pct": 7.69,
+      "static_period_pct": 92.31,
+      "quality_gate_passed": false,
+      "quality_gate": "FAIL: moving_sec=0.03s < 3.0s; static_share=92.3% > 80.0%",
+      "reasons": [
+        "moving_sec=0.03s < 3.0s",
+        "static_share=92.3% > 80.0%"
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round23_t_tick_215628_217870_player_76561198143868310",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round23_t_tick_215628_217870_player_76561198143868310_features.parquet",
+      "total_frames": 559,
+      "fps": 32.0,
+      "total_seconds": 17.47,
+      "moving_seconds": 2.78,
+      "low_texture_pct": 5.19,
+      "scene_cut_pct": 0.72,
+      "static_period_pct": 84.08,
+      "quality_gate_passed": false,
+      "quality_gate": "FAIL: moving_sec=2.78s < 3.0s; static_share=84.1% > 80.0%",
+      "reasons": [
+        "moving_sec=2.78s < 3.0s",
+        "static_share=84.1% > 80.0%"
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-c-20220408101229287323360_de_dust2_round7_t_tick_54494_62820_player_76561198325928293",
+      "domain": "csgo_competitive",
+      "file_name": "g151-c-20220408101229287323360_de_dust2_round7_t_tick_54494_62820_player_76561198325928293_features.parquet",
+      "total_frames": 2393,
+      "fps": 32.0,
+      "total_seconds": 74.78,
+      "moving_seconds": 43.91,
+      "low_texture_pct": 16.26,
+      "scene_cut_pct": 0.88,
+      "static_period_pct": 41.29,
+      "quality_gate_passed": false,
+      "quality_gate": "FAIL: low_texture=16.3% > 15.0%",
+      "reasons": [
+        "low_texture=16.3% > 15.0%"
+      ]
+    },
+    {
+      "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round15_t_tick_105929_111151_player_76561199050197969",
+      "domain": "csgo_competitive",
+      "file_name": "g151-n-20220402174753329929803_de_dust2_round15_t_tick_105929_111151_player_76561199050197969_features.parquet",
+      "total_frames": 1304,
+      "fps": 32.0,
+      "total_seconds": 40.75,
+      "moving_seconds": 19.75,
+      "low_texture_pct": 27.84,
+      "scene_cut_pct": 0.46,
+      "static_period_pct": 51.53,
+      "quality_gate_passed": false,
+      "quality_gate": "FAIL: low_texture=27.8% > 15.0%",
+      "reasons": [
+        "low_texture=27.8% > 15.0%"
+      ]
+    },
+    {
+      "clip_id": "val_clip_11_1768093066145",
+      "domain": "valorant",
+      "file_name": "clip_11_1768093066145_features.parquet",
+      "total_frames": 592,
+      "fps": 60.0,
+      "total_seconds": 9.87,
+      "moving_seconds": 2.62,
+      "low_texture_pct": 0.17,
+      "scene_cut_pct": 0.51,
+      "static_period_pct": 73.48,
+      "quality_gate_passed": false,
+      "quality_gate": "FAIL: moving_sec=2.62s < 3.0s",
+      "reasons": [
+        "moving_sec=2.62s < 3.0s"
+      ]
+    },
+    {
+      "clip_id": "val_clip_37_1768094934337",
+      "domain": "valorant",
+      "file_name": "clip_37_1768094934337_features.parquet",
+      "total_frames": 844,
+      "fps": 60.0,
+      "total_seconds": 14.07,
+      "moving_seconds": 1.42,
+      "low_texture_pct": 0.0,
+      "scene_cut_pct": 0.0,
+      "static_period_pct": 89.93,
+      "quality_gate_passed": false,
+      "quality_gate": "FAIL: moving_sec=1.42s < 3.0s; static_share=89.9% > 80.0%",
+      "reasons": [
+        "moving_sec=1.42s < 3.0s",
+        "static_share=89.9% > 80.0%"
+      ]
+    },
+    {
+      "clip_id": "val_clip_9_1767991923243",
+      "domain": "valorant",
+      "file_name": "clip_9_1767991923243_features.parquet",
+      "total_frames": 1739,
+      "fps": 60.0,
+      "total_seconds": 28.98,
+      "moving_seconds": 1.17,
+      "low_texture_pct": 0.0,
+      "scene_cut_pct": 0.0,
+      "static_period_pct": 95.97,
+      "quality_gate_passed": false,
+      "quality_gate": "FAIL: moving_sec=1.17s < 3.0s; static_share=96.0% > 80.0%",
+      "reasons": [
+        "moving_sec=1.17s < 3.0s",
+        "static_share=96.0% > 80.0%"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "version": "week4_window_model_features_v2",
+  "policy": "Strict separation between model-input features and domain-identifying metadata; drop raw clip_jerk_over_vel",
+  "rationale": "Columns such as fps, teammate_ambiguity, resolution_group, flow_estimator, and head_source fractions identify the recording domain rather than general aim kinematics. They are strictly prohibited from model training inputs. Raw clip_jerk_over_vel is heavy-tailed and near-zero epsilon sensitive; clip_log_jerk_over_vel provides stable, well-conditioned logarithmic scaling without numerical degeneration.",
+  "modelling_feature_groups": {
+    "scale_invariant_primary": [
+      "norm_med_dx",
+      "norm_med_dy",
+      "norm_mag"
+    ],
+    "nominal_angular": [
+      "nominal_ang_vel_x_deg_s",
+      "nominal_ang_vel_y_deg_s",
+      "nominal_ang_speed_deg_s"
+    ],
+    "within_clip_ratios": [
+      "clip_acc",
+      "clip_jerk",
+      "clip_log_jerk_over_vel",
+      "clip_peak_over_med",
+      "clip_max_over_med",
+      "clip_reversal_rate",
+      "clip_zscore_vel",
+      "clip_zscore_dx",
+      "clip_zscore_dy"
+    ],
+    "target_relative_experimental": [
+      "norm_target_dx",
+      "norm_target_dy",
+      "norm_target_dist",
+      "nominal_target_ang_x_deg",
+      "nominal_target_ang_y_deg",
+      "nominal_target_ang_deg"
+    ],
+    "categorical_and_events": [
+      "head_source",
+      "is_fire"
+    ]
+  },
+  "dropped_features": {
+    "clip_jerk_over_vel": "Dropped from modeling features in favor of clip_log_jerk_over_vel (heavy-tailed, epsilon-sensitive)"
+  },
+  "model_input_features": [
+    "clip_log_jerk_over_vel_mean",
+    "clip_log_jerk_over_vel_std",
+    "clip_acc_mean",
+    "clip_acc_std",
+    "clip_acc_p95",
+    "clip_jerk_mean",
+    "clip_jerk_std",
+    "clip_jerk_p95",
+    "clip_peak_over_med_mean",
+    "clip_peak_over_med_p95",
+    "clip_max_over_med",
+    "clip_zscore_vel_mean",
+    "clip_zscore_vel_std",
+    "clip_zscore_dx_mean",
+    "clip_zscore_dy_mean",
+    "norm_med_dx_mean",
+    "norm_med_dy_mean",
+    "norm_mag_mean",
+    "norm_mag_std",
+    "norm_mag_p95",
+    "nominal_ang_speed_mean",
+    "nominal_ang_speed_median",
+    "nominal_ang_speed_p95",
+    "reversal_rate_per_sec",
+    "target_presence_share",
+    "target_dist_mean_present",
+    "target_dist_p95_present",
+    "target_ang_speed_present",
+    "nominal_target_ang_deg_mean"
+  ],
+  "forbidden_domain_columns": [
+    "teammate_ambiguity",
+    "fps",
+    "resolution_group",
+    "flow_estimator",
+    "head_source_detected_frac",
+    "head_source_estimated_frac",
+    "head_source_none_frac"
+  ],
+  "metadata_columns": [
+    "clip_id",
+    "source_stem",
+    "domain",
+    "game",
+    "window_duration_s",
+    "window_start_s",
+    "window_end_s",
+    "n_frames",
+    "moving_fraction",
+    "default_split",
+    "lomo_fold1",
+    "lomo_fold2",
+    "lomo_fold3",
+    "match_id",
+    "round_id",
+    "player_id"
+  ]
+}

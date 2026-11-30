@@ -1,0 +1,8 @@
+path: C:/AI Projects/Nocturnum
+train: C:/AI Projects/Nocturnum/data/derived/detection/valorant_train.txt
+val: C:/AI Projects/Nocturnum/data/derived/detection/valorant_d3_1200p.txt
+names:
+  0: crosshair
+  1: enemy
+  2: enemyhead
+  3: teammate

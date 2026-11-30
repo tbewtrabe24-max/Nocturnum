@@ -1,0 +1,355 @@
+{
+  "timestamp": "2026-11-28T10:25:23.662370",
+  "csgo": {
+    "total_clips": 368,
+    "unique_match_ids": 18,
+    "unique_round_ids": 84,
+    "match_counts": {
+      "g151-c-20220408101229287323360_de_dust2": 196,
+      "g151-c-20220402212855368210429_de_dust2": 97,
+      "g151-n-20220402174753329929803_de_dust2": 60,
+      "expert_1654766145": 1,
+      "expert_1654766543": 1,
+      "expert_1654766858": 1,
+      "expert_1654767759": 1,
+      "expert_1654767338": 1,
+      "expert_1654767487": 1,
+      "expert_1654767635": 1,
+      "expert_1654837873": 1,
+      "expert_1654837692": 1,
+      "expert_1654837342": 1,
+      "expert_1654837999": 1,
+      "expert_1654838343": 1,
+      "expert_1654838173": 1,
+      "g151-c-20220408093547288403881_de_dust2": 1,
+      "g151-c-20220403132450318523519_de_dust2": 1
+    },
+    "round_counts_summary": {
+      "min_clips_per_round": 1,
+      "max_clips_per_round": 10,
+      "median_clips_per_round": 4.0
+    },
+    "ambiguous_count": 14,
+    "ambiguous_clips": [
+      {
+        "clip_id": "expert_1654766145",
+        "subset": "csgo_expert",
+        "stem": "expert_1654766145",
+        "reason": "Does not strictly match canonical g151 match-round-player regex",
+        "match_id_inferred": "expert_1654766145",
+        "round_id_inferred": "expert_1654766145"
+      },
+      {
+        "clip_id": "expert_1654766543",
+        "subset": "csgo_expert",
+        "stem": "expert_1654766543",
+        "reason": "Does not strictly match canonical g151 match-round-player regex",
+        "match_id_inferred": "expert_1654766543",
+        "round_id_inferred": "expert_1654766543"
+      },
+      {
+        "clip_id": "expert_1654766858",
+        "subset": "csgo_expert",
+        "stem": "expert_1654766858",
+        "reason": "Does not strictly match canonical g151 match-round-player regex",
+        "match_id_inferred": "expert_1654766858",
+        "round_id_inferred": "expert_1654766858"
+      },
+      {
+        "clip_id": "expert_1654767338",
+        "subset": "csgo_expert",
+        "stem": "expert_1654767338",
+        "reason": "Does not strictly match canonical g151 match-round-player regex",
+        "match_id_inferred": "expert_1654767338",
+        "round_id_inferred": "expert_1654767338"
+      },
+      {
+        "clip_id": "expert_1654767487",
+        "subset": "csgo_expert",
+        "stem": "expert_1654767487",
+        "reason": "Does not strictly match canonical g151 match-round-player regex",
+        "match_id_inferred": "expert_1654767487",
+        "round_id_inferred": "expert_1654767487"
+      },
+      {
+        "clip_id": "expert_1654767635",
+        "subset": "csgo_expert",
+        "stem": "expert_1654767635",
+        "reason": "Does not strictly match canonical g151 match-round-player regex",
+        "match_id_inferred": "expert_1654767635",
+        "round_id_inferred": "expert_1654767635"
+      },
+      {
+        "clip_id": "expert_1654767759",
+        "subset": "csgo_expert",
+        "stem": "expert_1654767759",
+        "reason": "Does not strictly match canonical g151 match-round-player regex",
+        "match_id_inferred": "expert_1654767759",
+        "round_id_inferred": "expert_1654767759"
+      },
+      {
+        "clip_id": "expert_1654837342",
+        "subset": "csgo_expert",
+        "stem": "expert_1654837342",
+        "reason": "Does not strictly match canonical g151 match-round-player regex",
+        "match_id_inferred": "expert_1654837342",
+        "round_id_inferred": "expert_1654837342"
+      },
+      {
+        "clip_id": "expert_1654837692",
+        "subset": "csgo_expert",
+        "stem": "expert_1654837692",
+        "reason": "Does not strictly match canonical g151 match-round-player regex",
+        "match_id_inferred": "expert_1654837692",
+        "round_id_inferred": "expert_1654837692"
+      },
+      {
+        "clip_id": "expert_1654837873",
+        "subset": "csgo_expert",
+        "stem": "expert_1654837873",
+        "reason": "Does not strictly match canonical g151 match-round-player regex",
+        "match_id_inferred": "expert_1654837873",
+        "round_id_inferred": "expert_1654837873"
+      },
+      {
+        "clip_id": "expert_1654837999",
+        "subset": "csgo_expert",
+        "stem": "expert_1654837999",
+        "reason": "Does not strictly match canonical g151 match-round-player regex",
+        "match_id_inferred": "expert_1654837999",
+        "round_id_inferred": "expert_1654837999"
+      },
+      {
+        "clip_id": "expert_1654838173",
+        "subset": "csgo_expert",
+        "stem": "expert_1654838173",
+        "reason": "Does not strictly match canonical g151 match-round-player regex",
+        "match_id_inferred": "expert_1654838173",
+        "round_id_inferred": "expert_1654838173"
+      },
+      {
+        "clip_id": "expert_1654838343",
+        "subset": "csgo_expert",
+        "stem": "expert_1654838343",
+        "reason": "Does not strictly match canonical g151 match-round-player regex",
+        "match_id_inferred": "expert_1654838343",
+        "round_id_inferred": "expert_1654838343"
+      },
+      {
+        "clip_id": "g151-c-20220403132450318523519_de_dust2",
+        "subset": "csgo_competitive",
+        "stem": "g151-c-20220403132450318523519_de_dust2",
+        "reason": "Does not strictly match canonical g151 match-round-player regex",
+        "match_id_inferred": "g151-c-20220403132450318523519_de_dust2",
+        "round_id_inferred": "g151-c-20220403132450318523519_de_dust2"
+      }
+    ]
+  },
+  "valorant": {
+    "total_clips": 126,
+    "parsed_clips": 126,
+    "ambiguous_count": 0,
+    "ambiguous_clips": [],
+    "session_gap_threshold_minutes": 45.0,
+    "unique_sessions_count": 8,
+    "session_summary": {
+      "val_session_01": {
+        "clip_count": 6,
+        "start_time_utc": "2026-01-05T07:11:52.187000+00:00",
+        "end_time_utc": "2026-01-05T07:17:04.376000+00:00",
+        "session_span_minutes": 5.2,
+        "clip_numbers": [
+          1,
+          2,
+          2,
+          3,
+          3,
+          5
+        ]
+      },
+      "val_session_02": {
+        "clip_count": 11,
+        "start_time_utc": "2026-01-07T03:25:04.120000+00:00",
+        "end_time_utc": "2026-01-07T03:37:28.401000+00:00",
+        "session_span_minutes": 12.4,
+        "clip_numbers": [
+          1,
+          2,
+          3,
+          4,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11
+        ]
+      },
+      "val_session_03": {
+        "clip_count": 31,
+        "start_time_utc": "2026-01-08T03:33:14.129000+00:00",
+        "end_time_utc": "2026-01-08T04:22:36.174000+00:00",
+        "session_span_minutes": 49.4,
+        "clip_numbers": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5,
+          6,
+          6,
+          6,
+          7,
+          7,
+          9,
+          10,
+          11,
+          13,
+          14,
+          16,
+          17,
+          19,
+          21,
+          22,
+          22,
+          23
+        ]
+      },
+      "val_session_04": {
+        "clip_count": 7,
+        "start_time_utc": "2026-01-09T02:20:51.133000+00:00",
+        "end_time_utc": "2026-01-09T02:36:48.189000+00:00",
+        "session_span_minutes": 16.0,
+        "clip_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          15
+        ]
+      },
+      "val_session_05": {
+        "clip_count": 4,
+        "start_time_utc": "2026-01-09T12:21:42.471000+00:00",
+        "end_time_utc": "2026-01-09T12:25:41.256000+00:00",
+        "session_span_minutes": 4.0,
+        "clip_numbers": [
+          24,
+          24,
+          27,
+          28
+        ]
+      },
+      "val_session_06": {
+        "clip_count": 13,
+        "start_time_utc": "2026-01-09T20:38:06.461000+00:00",
+        "end_time_utc": "2026-01-09T21:07:54.326000+00:00",
+        "session_span_minutes": 29.8,
+        "clip_numbers": [
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          5,
+          6,
+          7,
+          7,
+          9,
+          10
+        ]
+      },
+      "val_session_07": {
+        "clip_count": 1,
+        "start_time_utc": "2026-01-09T23:20:19.555000+00:00",
+        "end_time_utc": "2026-01-09T23:20:19.555000+00:00",
+        "session_span_minutes": 0.0,
+        "clip_numbers": [
+          1
+        ]
+      },
+      "val_session_08": {
+        "clip_count": 53,
+        "start_time_utc": "2026-01-11T00:46:37.105000+00:00",
+        "end_time_utc": "2026-01-11T01:58:51.683000+00:00",
+        "session_span_minutes": 72.2,
+        "clip_numbers": [
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          5,
+          5,
+          6,
+          7,
+          7,
+          8,
+          8,
+          9,
+          9,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          21,
+          25,
+          26,
+          27,
+          27,
+          28,
+          29,
+          30,
+          31,
+          33,
+          34,
+          35,
+          35,
+          36,
+          37,
+          37,
+          38,
+          38,
+          39,
+          40,
+          41,
+          41,
+          42,
+          42,
+          43,
+          44,
+          45,
+          49
+        ]
+      }
+    }
+  },
+  "teapearce": {
+    "total_files": 45,
+    "unique_groups": 45,
+    "group_key_type": "file_stem",
+    "ambiguous_count": 0,
+    "ambiguous_clips": []
+  }
+}

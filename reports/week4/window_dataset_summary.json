@@ -1,0 +1,525 @@
+{
+  "timestamp": "2026-11-30T04:19:05.488372",
+  "exclusion_rule": "exclude_window | (~quality_gate_passed) | (moving_frames_pct < 0.50)",
+  "window_configurations": {
+    "2s_windows": {
+      "window_duration_s": 2.0,
+      "hop_duration_s": 1.0,
+      "output_parquet": "C:\\AI Projects\\Nocturnum\\data\\derived\\windows\\windows_2s.parquet",
+      "file_size_mb": 1.54,
+      "total_kept_windows": 12042,
+      "domain_summary": {
+        "valorant": {
+          "total_candidate_windows": 2175,
+          "kept_windows": 1680,
+          "kept_pct": 77.24,
+          "excluded_total": 495,
+          "excluded_pct": 22.76,
+          "rule_shares_independent": {
+            "rule_gate_fail_pct": 2.21,
+            "rule_spectator_exclude_pct": 2.21,
+            "rule_low_motion_pct": 22.62,
+            "rule_gate_fail_count": 48,
+            "rule_spectator_exclude_count": 48,
+            "rule_low_motion_count": 492
+          },
+          "primary_exclusion_cause": {
+            "primary_gate_fail_pct": 2.21,
+            "primary_spectator_pct": 0.0,
+            "primary_low_motion_pct": 20.55,
+            "primary_gate_fail_count": 48,
+            "primary_spectator_count": 0,
+            "primary_low_motion_count": 447
+          }
+        },
+        "teapearce": {
+          "total_candidate_windows": 2745,
+          "kept_windows": 2736,
+          "kept_pct": 99.67,
+          "excluded_total": 9,
+          "excluded_pct": 0.33,
+          "rule_shares_independent": {
+            "rule_gate_fail_pct": 0.0,
+            "rule_spectator_exclude_pct": 0.0,
+            "rule_low_motion_pct": 0.33,
+            "rule_gate_fail_count": 0,
+            "rule_spectator_exclude_count": 0,
+            "rule_low_motion_count": 9
+          },
+          "primary_exclusion_cause": {
+            "primary_gate_fail_pct": 0.0,
+            "primary_spectator_pct": 0.0,
+            "primary_low_motion_pct": 0.33,
+            "primary_gate_fail_count": 0,
+            "primary_spectator_count": 0,
+            "primary_low_motion_count": 9
+          }
+        },
+        "csgo_expert": {
+          "total_candidate_windows": 1050,
+          "kept_windows": 330,
+          "kept_pct": 31.43,
+          "excluded_total": 720,
+          "excluded_pct": 68.57,
+          "rule_shares_independent": {
+            "rule_gate_fail_pct": 0.0,
+            "rule_spectator_exclude_pct": 0.0,
+            "rule_low_motion_pct": 68.57,
+            "rule_gate_fail_count": 0,
+            "rule_spectator_exclude_count": 0,
+            "rule_low_motion_count": 720
+          },
+          "primary_exclusion_cause": {
+            "primary_gate_fail_pct": 0.0,
+            "primary_spectator_pct": 0.0,
+            "primary_low_motion_pct": 68.57,
+            "primary_gate_fail_count": 0,
+            "primary_spectator_count": 0,
+            "primary_low_motion_count": 720
+          }
+        },
+        "csgo_competitive": {
+          "total_candidate_windows": 18596,
+          "kept_windows": 7296,
+          "kept_pct": 39.23,
+          "excluded_total": 11300,
+          "excluded_pct": 60.77,
+          "rule_shares_independent": {
+            "rule_gate_fail_pct": 1.06,
+            "rule_spectator_exclude_pct": 28.58,
+            "rule_low_motion_pct": 41.59,
+            "rule_gate_fail_count": 197,
+            "rule_spectator_exclude_count": 5314,
+            "rule_low_motion_count": 7735
+          },
+          "primary_exclusion_cause": {
+            "primary_gate_fail_pct": 1.06,
+            "primary_spectator_pct": 27.52,
+            "primary_low_motion_pct": 32.19,
+            "primary_gate_fail_count": 197,
+            "primary_spectator_count": 5117,
+            "primary_low_motion_count": 5986
+          }
+        }
+      },
+      "all_domains_split_counts": {
+        "default_plan_a": {
+          "train": 6188,
+          "val": 3179,
+          "test": 2345,
+          "eval_only": 330
+        },
+        "lomo_fold1": {
+          "train": 6188,
+          "val": 3179,
+          "test": 2345,
+          "eval_only": 330
+        },
+        "lomo_fold2": {
+          "val": 4277,
+          "test": 3885,
+          "train": 3550,
+          "eval_only": 330
+        },
+        "lomo_fold3": {
+          "train": 5090,
+          "test": 4983,
+          "val": 1639,
+          "eval_only": 330
+        }
+      },
+      "csgo_competitive_split_counts": {
+        "default_plan_a": {
+          "train": 3682,
+          "val": 2577,
+          "test": 1037
+        },
+        "lomo_fold1": {
+          "train": 3682,
+          "val": 2577,
+          "test": 1037
+        },
+        "lomo_fold2": {
+          "val": 3675,
+          "test": 2577,
+          "train": 1044
+        },
+        "lomo_fold3": {
+          "test": 3675,
+          "train": 2584,
+          "val": 1037
+        }
+      }
+    },
+    "4s_windows": {
+      "window_duration_s": 4.0,
+      "hop_duration_s": 2.0,
+      "output_parquet": "C:\\AI Projects\\Nocturnum\\data\\derived\\windows\\windows_4s.parquet",
+      "file_size_mb": 0.87,
+      "total_kept_windows": 5774,
+      "domain_summary": {
+        "valorant": {
+          "total_candidate_windows": 991,
+          "kept_windows": 797,
+          "kept_pct": 80.42,
+          "excluded_total": 194,
+          "excluded_pct": 19.58,
+          "rule_shares_independent": {
+            "rule_gate_fail_pct": 2.22,
+            "rule_spectator_exclude_pct": 2.22,
+            "rule_low_motion_pct": 19.58,
+            "rule_gate_fail_count": 22,
+            "rule_spectator_exclude_count": 22,
+            "rule_low_motion_count": 194
+          },
+          "primary_exclusion_cause": {
+            "primary_gate_fail_pct": 2.22,
+            "primary_spectator_pct": 0.0,
+            "primary_low_motion_pct": 17.36,
+            "primary_gate_fail_count": 22,
+            "primary_spectator_count": 0,
+            "primary_low_motion_count": 172
+          }
+        },
+        "teapearce": {
+          "total_candidate_windows": 1350,
+          "kept_windows": 1349,
+          "kept_pct": 99.93,
+          "excluded_total": 1,
+          "excluded_pct": 0.07,
+          "rule_shares_independent": {
+            "rule_gate_fail_pct": 0.0,
+            "rule_spectator_exclude_pct": 0.0,
+            "rule_low_motion_pct": 0.07,
+            "rule_gate_fail_count": 0,
+            "rule_spectator_exclude_count": 0,
+            "rule_low_motion_count": 1
+          },
+          "primary_exclusion_cause": {
+            "primary_gate_fail_pct": 0.0,
+            "primary_spectator_pct": 0.0,
+            "primary_low_motion_pct": 0.07,
+            "primary_gate_fail_count": 0,
+            "primary_spectator_count": 0,
+            "primary_low_motion_count": 1
+          }
+        },
+        "csgo_expert": {
+          "total_candidate_windows": 515,
+          "kept_windows": 88,
+          "kept_pct": 17.09,
+          "excluded_total": 427,
+          "excluded_pct": 82.91,
+          "rule_shares_independent": {
+            "rule_gate_fail_pct": 0.0,
+            "rule_spectator_exclude_pct": 0.0,
+            "rule_low_motion_pct": 82.91,
+            "rule_gate_fail_count": 0,
+            "rule_spectator_exclude_count": 0,
+            "rule_low_motion_count": 427
+          },
+          "primary_exclusion_cause": {
+            "primary_gate_fail_pct": 0.0,
+            "primary_spectator_pct": 0.0,
+            "primary_low_motion_pct": 82.91,
+            "primary_gate_fail_count": 0,
+            "primary_spectator_count": 0,
+            "primary_low_motion_count": 427
+          }
+        },
+        "csgo_competitive": {
+          "total_candidate_windows": 9041,
+          "kept_windows": 3540,
+          "kept_pct": 39.15,
+          "excluded_total": 5501,
+          "excluded_pct": 60.85,
+          "rule_shares_independent": {
+            "rule_gate_fail_pct": 1.05,
+            "rule_spectator_exclude_pct": 29.0,
+            "rule_low_motion_pct": 41.1,
+            "rule_gate_fail_count": 95,
+            "rule_spectator_exclude_count": 2622,
+            "rule_low_motion_count": 3716
+          },
+          "primary_exclusion_cause": {
+            "primary_gate_fail_pct": 1.05,
+            "primary_spectator_pct": 27.95,
+            "primary_low_motion_pct": 31.84,
+            "primary_gate_fail_count": 95,
+            "primary_spectator_count": 2527,
+            "primary_low_motion_count": 2879
+          }
+        }
+      },
+      "all_domains_split_counts": {
+        "default_plan_a": {
+          "train": 2992,
+          "val": 1555,
+          "test": 1139,
+          "eval_only": 88
+        },
+        "lomo_fold1": {
+          "train": 2992,
+          "val": 1555,
+          "test": 1139,
+          "eval_only": 88
+        },
+        "lomo_fold2": {
+          "val": 2061,
+          "test": 1893,
+          "train": 1732,
+          "eval_only": 88
+        },
+        "lomo_fold3": {
+          "train": 2486,
+          "test": 2399,
+          "val": 801,
+          "eval_only": 88
+        }
+      },
+      "csgo_competitive_split_counts": {
+        "default_plan_a": {
+          "train": 1770,
+          "val": 1262,
+          "test": 508
+        },
+        "lomo_fold1": {
+          "train": 1770,
+          "val": 1262,
+          "test": 508
+        },
+        "lomo_fold2": {
+          "val": 1768,
+          "test": 1262,
+          "train": 510
+        },
+        "lomo_fold3": {
+          "test": 1768,
+          "train": 1264,
+          "val": 508
+        }
+      }
+    }
+  },
+  "csgo_competitive_folds_summary": {
+    "description": "Leave-One-Match-Out (LOMO) cross-validation folds and Plan A default split on CS:GO competitive (355 clips, 612,690 decoded frames, 612,335 flow rows, 22 player groups across 5 matches). Single-clip matches S1 and S2 always assigned to Train.",
+    "frame_counts_reconciliation": {
+      "decoded_video_frames_manifest": {
+        "M1": 332825,
+        "M2": 199278,
+        "M3": 78634,
+        "S1": 1454,
+        "S2": 499,
+        "total": 612690
+      },
+      "flow_feature_rows_parquet": {
+        "M1": 332629,
+        "M2": 199181,
+        "M3": 78574,
+        "S1": 1453,
+        "S2": 498,
+        "total": 612335
+      },
+      "explanation": "Flow vectors are calculated between consecutive frame pairs, yielding N-1 flow rows for N decoded frames per clip across all 355 clips (612,690 - 355 = 612,335). The earlier draft note of (335,849 / 172,323 / 102,126) was an unverified scratch allocation; decoded frames are 332,825 / 199,278 / 78,634."
+    },
+    "matches": {
+      "M1": {
+        "match_id": "g151-c-20220408101229287323360_de_dust2",
+        "clips": 196,
+        "decoded_frames": 332825,
+        "flow_frames": 332629,
+        "players": 10
+      },
+      "M2": {
+        "match_id": "g151-c-20220402212855368210429_de_dust2",
+        "clips": 97,
+        "decoded_frames": 199278,
+        "flow_frames": 199181,
+        "players": 6
+      },
+      "M3": {
+        "match_id": "g151-n-20220402174753329929803_de_dust2",
+        "clips": 60,
+        "decoded_frames": 78634,
+        "flow_frames": 78574,
+        "players": 4
+      },
+      "S1": {
+        "match_id": "g151-c-20220408093547288403881_de_dust2",
+        "clips": 1,
+        "decoded_frames": 1454,
+        "flow_frames": 1453,
+        "players": 1
+      },
+      "S2": {
+        "match_id": "g151-c-20220403132450318523519_de_dust2",
+        "clips": 1,
+        "decoded_frames": 499,
+        "flow_frames": 498,
+        "players": 1
+      }
+    },
+    "default_plan_a": {
+      "train": {
+        "matches": [
+          "M1",
+          "S1",
+          "S2"
+        ],
+        "clips": 198,
+        "clips_pct": 55.77,
+        "decoded_frames": 334778,
+        "flow_frames": 334580,
+        "players": 12
+      },
+      "val": {
+        "matches": [
+          "M2"
+        ],
+        "clips": 97,
+        "clips_pct": 27.32,
+        "decoded_frames": 199278,
+        "flow_frames": 199181,
+        "players": 6
+      },
+      "test": {
+        "matches": [
+          "M3"
+        ],
+        "clips": 60,
+        "clips_pct": 16.9,
+        "decoded_frames": 78634,
+        "flow_frames": 78574,
+        "players": 4
+      }
+    },
+    "lomo_fold1": {
+      "description": "Hold out M3 as Test, M2 as Val, M1+S1+S2 as Train",
+      "train": {
+        "clips": 198,
+        "decoded_frames": 334778,
+        "flow_frames": 334580,
+        "players": 12
+      },
+      "val": {
+        "clips": 97,
+        "decoded_frames": 199278,
+        "flow_frames": 199181,
+        "players": 6
+      },
+      "test": {
+        "clips": 60,
+        "decoded_frames": 78634,
+        "flow_frames": 78574,
+        "players": 4
+      }
+    },
+    "lomo_fold2": {
+      "description": "Hold out M2 as Test, M1 as Val, M3+S1+S2 as Train",
+      "train": {
+        "clips": 62,
+        "decoded_frames": 80587,
+        "flow_frames": 80525,
+        "players": 6
+      },
+      "val": {
+        "clips": 196,
+        "decoded_frames": 332825,
+        "flow_frames": 332629,
+        "players": 10
+      },
+      "test": {
+        "clips": 97,
+        "decoded_frames": 199278,
+        "flow_frames": 199181,
+        "players": 6
+      }
+    },
+    "lomo_fold3": {
+      "description": "Hold out M1 as Test, M3 as Val, M2+S1+S2 as Train",
+      "train": {
+        "clips": 99,
+        "decoded_frames": 201231,
+        "flow_frames": 201132,
+        "players": 8
+      },
+      "val": {
+        "clips": 60,
+        "decoded_frames": 78634,
+        "flow_frames": 78574,
+        "players": 4
+      },
+      "test": {
+        "clips": 196,
+        "decoded_frames": 332825,
+        "flow_frames": 332629,
+        "players": 10
+      }
+    }
+  },
+  "valorant_splits_summary": {
+    "description": "Valorant dataset split strictly by 8 temporal recording sessions (zero temporal leakage).",
+    "total_clips": 126,
+    "total_decoded_frames": 143306,
+    "total_flow_frames": 143180,
+    "splits": {
+      "train": {
+        "sessions": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "clips": 59,
+        "clips_pct": 46.83
+      },
+      "val": {
+        "sessions": [
+          6,
+          7
+        ],
+        "clips": 14,
+        "clips_pct": 11.11
+      },
+      "test": {
+        "sessions": [
+          8
+        ],
+        "clips": 53,
+        "clips_pct": 42.06
+      }
+    }
+  },
+  "teapearce_splits_summary": {
+    "description": "TeaPearce dataset split strictly by file index across 45 HDF5-derived files.",
+    "domain_boundary_note": "TeaPearce is a separate domain (2D benchmark target clicking, 16 fps, 280x150, 0.032-0.035 deg/count empirical calibration). It must be modelled per domain and never naively pooled with in-game 3D tactical FPS footage.",
+    "total_files": 45,
+    "total_flow_frames": 44955,
+    "splits": {
+      "train": {
+        "files_range": "expert_1 to expert_30",
+        "files_count": 30,
+        "files_pct": 66.67
+      },
+      "val": {
+        "files_range": "expert_31 to expert_37",
+        "files_count": 7,
+        "files_pct": 15.56
+      },
+      "test": {
+        "files_range": "expert_38 to expert_45",
+        "files_count": 8,
+        "files_pct": 17.78
+      }
+    }
+  },
+  "csgo_expert_summary": {
+    "description": "CS:GO expert aim benchmark dataset (Aim Botz / Deathmatch scenario).",
+    "role": "Evaluation-only benchmark (never used in train/val sets)",
+    "total_clips": 13,
+    "total_decoded_frames": 34281,
+    "total_flow_frames": 34268,
+    "split_assignment": "eval_only"
+  }
+}
