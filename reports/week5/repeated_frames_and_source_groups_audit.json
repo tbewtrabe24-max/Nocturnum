@@ -1,0 +1,690 @@
+{
+  "timestamp": "2026-11-30T23:09:50.007672",
+  "total_clips": 21,
+  "clips_needing_collapse_count": 8,
+  "clips_needing_collapse": [
+    "cheat_valorant_01",
+    "cheat_valorant_09",
+    "cheat_valorant_10",
+    "cheat_csgo_05",
+    "cheat_csgo_06",
+    "cheat_csgo_08",
+    "cheat_csgo_10",
+    "cheat_csgo_11"
+  ],
+  "canonical_widths": {
+    "cheat_csgo_01": {
+      "source_width": 1280,
+      "source_height": 720,
+      "canonical_width": 800,
+      "scale_factor": 0.625,
+      "interpolation": "cv2.INTER_AREA",
+      "below_640px_flag": false
+    },
+    "cheat_csgo_02": {
+      "source_width": 1280,
+      "source_height": 720,
+      "canonical_width": 800,
+      "scale_factor": 0.625,
+      "interpolation": "cv2.INTER_AREA",
+      "below_640px_flag": false
+    },
+    "cheat_csgo_03": {
+      "source_width": 1920,
+      "source_height": 1080,
+      "canonical_width": 800,
+      "scale_factor": 0.4167,
+      "interpolation": "cv2.INTER_AREA",
+      "below_640px_flag": false
+    },
+    "cheat_csgo_04": {
+      "source_width": 1280,
+      "source_height": 720,
+      "canonical_width": 800,
+      "scale_factor": 0.625,
+      "interpolation": "cv2.INTER_AREA",
+      "below_640px_flag": false
+    },
+    "cheat_valorant_01": {
+      "source_width": 1920,
+      "source_height": 1080,
+      "canonical_width": 960,
+      "scale_factor": 0.5,
+      "interpolation": "cv2.INTER_AREA",
+      "below_640px_flag": false
+    },
+    "cheat_valorant_02": {
+      "source_width": 1920,
+      "source_height": 1080,
+      "canonical_width": 960,
+      "scale_factor": 0.5,
+      "interpolation": "cv2.INTER_AREA",
+      "below_640px_flag": false
+    },
+    "cheat_valorant_03": {
+      "source_width": 1920,
+      "source_height": 1080,
+      "canonical_width": 960,
+      "scale_factor": 0.5,
+      "interpolation": "cv2.INTER_AREA",
+      "below_640px_flag": false
+    },
+    "cheat_valorant_04": {
+      "source_width": 1920,
+      "source_height": 1080,
+      "canonical_width": 960,
+      "scale_factor": 0.5,
+      "interpolation": "cv2.INTER_AREA",
+      "below_640px_flag": false
+    },
+    "cheat_valorant_05": {
+      "source_width": 1920,
+      "source_height": 1080,
+      "canonical_width": 960,
+      "scale_factor": 0.5,
+      "interpolation": "cv2.INTER_AREA",
+      "below_640px_flag": false
+    },
+    "cheat_valorant_06": {
+      "source_width": 1920,
+      "source_height": 1080,
+      "canonical_width": 960,
+      "scale_factor": 0.5,
+      "interpolation": "cv2.INTER_AREA",
+      "below_640px_flag": false
+    },
+    "cheat_valorant_07": {
+      "source_width": 1920,
+      "source_height": 1080,
+      "canonical_width": 960,
+      "scale_factor": 0.5,
+      "interpolation": "cv2.INTER_AREA",
+      "below_640px_flag": false
+    },
+    "cheat_valorant_08": {
+      "source_width": 1920,
+      "source_height": 1080,
+      "canonical_width": 960,
+      "scale_factor": 0.5,
+      "interpolation": "cv2.INTER_AREA",
+      "below_640px_flag": false
+    },
+    "cheat_valorant_09": {
+      "source_width": 1920,
+      "source_height": 1080,
+      "canonical_width": 960,
+      "scale_factor": 0.5,
+      "interpolation": "cv2.INTER_AREA",
+      "below_640px_flag": false
+    },
+    "cheat_valorant_10": {
+      "source_width": 1280,
+      "source_height": 720,
+      "canonical_width": 960,
+      "scale_factor": 0.75,
+      "interpolation": "cv2.INTER_AREA",
+      "below_640px_flag": false
+    },
+    "cheat_csgo_05": {
+      "source_width": 848,
+      "source_height": 478,
+      "canonical_width": 800,
+      "scale_factor": 0.9434,
+      "interpolation": "cv2.INTER_AREA",
+      "below_640px_flag": false
+    },
+    "cheat_csgo_06": {
+      "source_width": 848,
+      "source_height": 478,
+      "canonical_width": 800,
+      "scale_factor": 0.9434,
+      "interpolation": "cv2.INTER_AREA",
+      "below_640px_flag": false
+    },
+    "cheat_csgo_07": {
+      "source_width": 848,
+      "source_height": 478,
+      "canonical_width": 800,
+      "scale_factor": 0.9434,
+      "interpolation": "cv2.INTER_AREA",
+      "below_640px_flag": false
+    },
+    "cheat_csgo_08": {
+      "source_width": 848,
+      "source_height": 478,
+      "canonical_width": 800,
+      "scale_factor": 0.9434,
+      "interpolation": "cv2.INTER_AREA",
+      "below_640px_flag": false
+    },
+    "cheat_csgo_09": {
+      "source_width": 848,
+      "source_height": 478,
+      "canonical_width": 800,
+      "scale_factor": 0.9434,
+      "interpolation": "cv2.INTER_AREA",
+      "below_640px_flag": false
+    },
+    "cheat_csgo_10": {
+      "source_width": 848,
+      "source_height": 478,
+      "canonical_width": 800,
+      "scale_factor": 0.9434,
+      "interpolation": "cv2.INTER_AREA",
+      "below_640px_flag": false
+    },
+    "cheat_csgo_11": {
+      "source_width": 848,
+      "source_height": 478,
+      "canonical_width": 800,
+      "scale_factor": 0.9434,
+      "interpolation": "cv2.INTER_AREA",
+      "below_640px_flag": false
+    }
+  },
+  "source_groups": {
+    "cheat_csgo_01": "cheat_csgo_01",
+    "cheat_csgo_02": "cheat_csgo_02",
+    "cheat_csgo_03": "cheat_csgo_03",
+    "cheat_csgo_04": "cheat_csgo_04",
+    "cheat_valorant_01": "cheat_valorant_01",
+    "cheat_valorant_02": "cheat_valorant_02",
+    "cheat_valorant_03": "cheat_valorant_03",
+    "cheat_valorant_04": "cheat_valorant_04",
+    "cheat_valorant_05": "cheat_valorant_05",
+    "cheat_valorant_06": "cheat_valorant_06",
+    "cheat_valorant_07": "cheat_valorant_07",
+    "cheat_valorant_08": "cheat_valorant_08",
+    "cheat_valorant_09": "cheat_valorant_09",
+    "cheat_valorant_10": "cheat_valorant_10",
+    "cheat_csgo_05": "unverified_flush_cheat_csgo_05",
+    "cheat_csgo_06": "unverified_flush_cheat_csgo_06",
+    "cheat_csgo_07": "unverified_flush_cheat_csgo_07",
+    "cheat_csgo_08": "cluster_flush_4_7",
+    "cheat_csgo_09": "unverified_flush_cheat_csgo_09",
+    "cheat_csgo_10": "unverified_flush_cheat_csgo_10",
+    "cheat_csgo_11": "cluster_flush_4_7"
+  },
+  "valorant_overlay_audit": {
+    "reconciled_esp_count": 5,
+    "reconciled_menu_count": 4,
+    "clips": {
+      "cheat_valorant_01": {
+        "menu": true,
+        "esp": false,
+        "watermark": true,
+        "notes": "ImGui cheat menu visible in intro; corner watermark"
+      },
+      "cheat_valorant_02": {
+        "menu": true,
+        "esp": false,
+        "watermark": true,
+        "notes": "Cheat loader UI visible in intro; corner watermark"
+      },
+      "cheat_valorant_03": {
+        "menu": false,
+        "esp": false,
+        "watermark": true,
+        "notes": "Gameplay with corner watermark; clean combat"
+      },
+      "cheat_valorant_04": {
+        "menu": false,
+        "esp": true,
+        "watermark": true,
+        "notes": "Blatant ESP bounding boxes and snaplines"
+      },
+      "cheat_valorant_05": {
+        "menu": true,
+        "esp": true,
+        "watermark": true,
+        "notes": "ImGui cheat menu active, ESP boxes and 2D radar"
+      },
+      "cheat_valorant_06": {
+        "menu": false,
+        "esp": true,
+        "watermark": true,
+        "notes": "Blatant ESP boxes, tracer lines, aim snap"
+      },
+      "cheat_valorant_07": {
+        "menu": false,
+        "esp": false,
+        "watermark": true,
+        "notes": "Spectator POV / montage clip; corner watermark"
+      },
+      "cheat_valorant_08": {
+        "menu": true,
+        "esp": true,
+        "watermark": true,
+        "notes": "Cheat showcase with menu overlay and ESP chams"
+      },
+      "cheat_valorant_09": {
+        "menu": false,
+        "esp": false,
+        "watermark": true,
+        "notes": "Corner watermark; no blatant ESP bounding boxes"
+      },
+      "cheat_valorant_10": {
+        "menu": false,
+        "esp": true,
+        "watermark": true,
+        "notes": "Blatant rage ESP and snaplines"
+      }
+    }
+  },
+  "noise_floor_confound": {
+    "finding": "CRITICAL DOMAIN CONFOUND: Clean Valorant static-frame median noise floor is 0.000374 (65.0% below floor), while Cheat Valorant is 0.000016 (97.8% below floor).",
+    "interpretation": "This 23x noise floor difference is an encoding/capture hardware artifact (clean data from OBS local high-bitrate capture with slight camera shake/render noise; cheat clips from heavily filtered/compressed YouTube streams). A model could use static noise magnitude to trivially distinguish clean from cheat. This is documented as a source confound, not a pass."
+  },
+  "clip_dedup_audits": {
+    "cheat_csgo_01": {
+      "total_frames_read": 500,
+      "unique_frames_count": 485,
+      "duplicate_frames_count": 15,
+      "container_fps": 60.0,
+      "effective_fps": 58.2,
+      "dup_frac": 0.0301,
+      "dup_pct": 3.01,
+      "needs_collapse": false,
+      "is_30_in_60_telecine": false,
+      "run_length_distribution": {
+        "1": 477,
+        "2": 2,
+        "3": 5,
+        "4": 1
+      },
+      "max_duplicate_run": 4,
+      "mean_frame_diff": 8.734
+    },
+    "cheat_csgo_02": {
+      "total_frames_read": 500,
+      "unique_frames_count": 495,
+      "duplicate_frames_count": 5,
+      "container_fps": 60.0,
+      "effective_fps": 59.4,
+      "dup_frac": 0.01,
+      "dup_pct": 1.0,
+      "needs_collapse": false,
+      "is_30_in_60_telecine": false,
+      "run_length_distribution": {
+        "1": 493,
+        "2": 1,
+        "5": 1
+      },
+      "max_duplicate_run": 5,
+      "mean_frame_diff": 9.587
+    },
+    "cheat_csgo_03": {
+      "total_frames_read": 500,
+      "unique_frames_count": 459,
+      "duplicate_frames_count": 41,
+      "container_fps": 60.0,
+      "effective_fps": 55.08,
+      "dup_frac": 0.0822,
+      "dup_pct": 8.22,
+      "needs_collapse": false,
+      "is_30_in_60_telecine": false,
+      "run_length_distribution": {
+        "1": 420,
+        "2": 38,
+        "4": 1
+      },
+      "max_duplicate_run": 4,
+      "mean_frame_diff": 5.231
+    },
+    "cheat_csgo_04": {
+      "total_frames_read": 500,
+      "unique_frames_count": 454,
+      "duplicate_frames_count": 46,
+      "container_fps": 30.0,
+      "effective_fps": 27.24,
+      "dup_frac": 0.0922,
+      "dup_pct": 9.22,
+      "needs_collapse": false,
+      "is_30_in_60_telecine": false,
+      "run_length_distribution": {
+        "1": 419,
+        "2": 27,
+        "3": 5,
+        "4": 3
+      },
+      "max_duplicate_run": 4,
+      "mean_frame_diff": 5.206
+    },
+    "cheat_valorant_01": {
+      "total_frames_read": 500,
+      "unique_frames_count": 377,
+      "duplicate_frames_count": 123,
+      "container_fps": 59.44,
+      "effective_fps": 44.82,
+      "dup_frac": 0.2465,
+      "dup_pct": 24.65,
+      "needs_collapse": true,
+      "is_30_in_60_telecine": false,
+      "run_length_distribution": {
+        "1": 334,
+        "2": 14,
+        "3": 9,
+        "4": 8,
+        "5": 5,
+        "6": 1,
+        "7": 2,
+        "8": 2,
+        "9": 2
+      },
+      "max_duplicate_run": 9,
+      "mean_frame_diff": 3.198
+    },
+    "cheat_valorant_02": {
+      "total_frames_read": 500,
+      "unique_frames_count": 500,
+      "duplicate_frames_count": 0,
+      "container_fps": 60.0,
+      "effective_fps": 60.0,
+      "dup_frac": 0.0,
+      "dup_pct": 0.0,
+      "needs_collapse": false,
+      "is_30_in_60_telecine": false,
+      "run_length_distribution": {
+        "1": 500
+      },
+      "max_duplicate_run": 1,
+      "mean_frame_diff": 7.128
+    },
+    "cheat_valorant_03": {
+      "total_frames_read": 500,
+      "unique_frames_count": 489,
+      "duplicate_frames_count": 11,
+      "container_fps": 60.0,
+      "effective_fps": 58.68,
+      "dup_frac": 0.022,
+      "dup_pct": 2.2,
+      "needs_collapse": false,
+      "is_30_in_60_telecine": false,
+      "run_length_distribution": {
+        "1": 481,
+        "2": 5,
+        "3": 3
+      },
+      "max_duplicate_run": 3,
+      "mean_frame_diff": 8.734
+    },
+    "cheat_valorant_04": {
+      "total_frames_read": 500,
+      "unique_frames_count": 491,
+      "duplicate_frames_count": 9,
+      "container_fps": 60.0,
+      "effective_fps": 58.92,
+      "dup_frac": 0.018,
+      "dup_pct": 1.8,
+      "needs_collapse": false,
+      "is_30_in_60_telecine": false,
+      "run_length_distribution": {
+        "1": 483,
+        "2": 7,
+        "3": 1
+      },
+      "max_duplicate_run": 3,
+      "mean_frame_diff": 4.995
+    },
+    "cheat_valorant_05": {
+      "total_frames_read": 500,
+      "unique_frames_count": 499,
+      "duplicate_frames_count": 1,
+      "container_fps": 60.0,
+      "effective_fps": 59.88,
+      "dup_frac": 0.002,
+      "dup_pct": 0.2,
+      "needs_collapse": false,
+      "is_30_in_60_telecine": false,
+      "run_length_distribution": {
+        "1": 498,
+        "2": 1
+      },
+      "max_duplicate_run": 2,
+      "mean_frame_diff": 7.579
+    },
+    "cheat_valorant_06": {
+      "total_frames_read": 500,
+      "unique_frames_count": 498,
+      "duplicate_frames_count": 2,
+      "container_fps": 60.0,
+      "effective_fps": 59.76,
+      "dup_frac": 0.004,
+      "dup_pct": 0.4,
+      "needs_collapse": false,
+      "is_30_in_60_telecine": false,
+      "run_length_distribution": {
+        "1": 496,
+        "2": 2
+      },
+      "max_duplicate_run": 2,
+      "mean_frame_diff": 8.081
+    },
+    "cheat_valorant_07": {
+      "total_frames_read": 500,
+      "unique_frames_count": 500,
+      "duplicate_frames_count": 0,
+      "container_fps": 60.0,
+      "effective_fps": 60.0,
+      "dup_frac": 0.0,
+      "dup_pct": 0.0,
+      "needs_collapse": false,
+      "is_30_in_60_telecine": false,
+      "run_length_distribution": {
+        "1": 500
+      },
+      "max_duplicate_run": 1,
+      "mean_frame_diff": 11.722
+    },
+    "cheat_valorant_08": {
+      "total_frames_read": 500,
+      "unique_frames_count": 455,
+      "duplicate_frames_count": 45,
+      "container_fps": 60.0,
+      "effective_fps": 54.6,
+      "dup_frac": 0.0902,
+      "dup_pct": 9.02,
+      "needs_collapse": false,
+      "is_30_in_60_telecine": false,
+      "run_length_distribution": {
+        "1": 437,
+        "2": 6,
+        "3": 5,
+        "4": 3,
+        "5": 1,
+        "6": 2,
+        "7": 1
+      },
+      "max_duplicate_run": 7,
+      "mean_frame_diff": 2.534
+    },
+    "cheat_valorant_09": {
+      "total_frames_read": 500,
+      "unique_frames_count": 448,
+      "duplicate_frames_count": 52,
+      "container_fps": 60.0,
+      "effective_fps": 53.76,
+      "dup_frac": 0.1042,
+      "dup_pct": 10.42,
+      "needs_collapse": true,
+      "is_30_in_60_telecine": false,
+      "run_length_distribution": {
+        "1": 416,
+        "2": 22,
+        "3": 6,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1
+      },
+      "max_duplicate_run": 7,
+      "mean_frame_diff": 4.707
+    },
+    "cheat_valorant_10": {
+      "total_frames_read": 500,
+      "unique_frames_count": 440,
+      "duplicate_frames_count": 60,
+      "container_fps": 60.0,
+      "effective_fps": 52.8,
+      "dup_frac": 0.1202,
+      "dup_pct": 12.02,
+      "needs_collapse": true,
+      "is_30_in_60_telecine": false,
+      "run_length_distribution": {
+        "1": 381,
+        "2": 58,
+        "3": 1
+      },
+      "max_duplicate_run": 3,
+      "mean_frame_diff": 7.187
+    },
+    "cheat_csgo_05": {
+      "total_frames_read": 500,
+      "unique_frames_count": 257,
+      "duplicate_frames_count": 243,
+      "container_fps": 60.0,
+      "effective_fps": 30.84,
+      "dup_frac": 0.487,
+      "dup_pct": 48.7,
+      "needs_collapse": true,
+      "is_30_in_60_telecine": true,
+      "run_length_distribution": {
+        "1": 51,
+        "2": 191,
+        "3": 4,
+        "4": 6,
+        "5": 1,
+        "6": 2,
+        "7": 2
+      },
+      "max_duplicate_run": 7,
+      "mean_frame_diff": 1.908
+    },
+    "cheat_csgo_06": {
+      "total_frames_read": 500,
+      "unique_frames_count": 233,
+      "duplicate_frames_count": 267,
+      "container_fps": 60.0,
+      "effective_fps": 27.96,
+      "dup_frac": 0.5351,
+      "dup_pct": 53.51,
+      "needs_collapse": true,
+      "is_30_in_60_telecine": true,
+      "run_length_distribution": {
+        "1": 7,
+        "2": 204,
+        "3": 16,
+        "4": 3,
+        "5": 1,
+        "6": 1,
+        "14": 1
+      },
+      "max_duplicate_run": 14,
+      "mean_frame_diff": 3.379
+    },
+    "cheat_csgo_07": {
+      "total_frames_read": 500,
+      "unique_frames_count": 460,
+      "duplicate_frames_count": 40,
+      "container_fps": 60.0,
+      "effective_fps": 55.2,
+      "dup_frac": 0.0802,
+      "dup_pct": 8.02,
+      "needs_collapse": false,
+      "is_30_in_60_telecine": false,
+      "run_length_distribution": {
+        "1": 435,
+        "2": 14,
+        "3": 8,
+        "4": 2,
+        "5": 1
+      },
+      "max_duplicate_run": 5,
+      "mean_frame_diff": 3.912
+    },
+    "cheat_csgo_08": {
+      "total_frames_read": 500,
+      "unique_frames_count": 201,
+      "duplicate_frames_count": 299,
+      "container_fps": 60.0,
+      "effective_fps": 24.12,
+      "dup_frac": 0.5992,
+      "dup_pct": 59.92,
+      "needs_collapse": true,
+      "is_30_in_60_telecine": true,
+      "run_length_distribution": {
+        "1": 4,
+        "2": 100,
+        "3": 94,
+        "4": 2,
+        "6": 1
+      },
+      "max_duplicate_run": 6,
+      "mean_frame_diff": 3.528
+    },
+    "cheat_csgo_09": {
+      "total_frames_read": 500,
+      "unique_frames_count": 499,
+      "duplicate_frames_count": 1,
+      "container_fps": 60.0,
+      "effective_fps": 59.88,
+      "dup_frac": 0.002,
+      "dup_pct": 0.2,
+      "needs_collapse": false,
+      "is_30_in_60_telecine": false,
+      "run_length_distribution": {
+        "1": 498,
+        "2": 1
+      },
+      "max_duplicate_run": 2,
+      "mean_frame_diff": 4.018
+    },
+    "cheat_csgo_10": {
+      "total_frames_read": 500,
+      "unique_frames_count": 199,
+      "duplicate_frames_count": 301,
+      "container_fps": 60.0,
+      "effective_fps": 23.88,
+      "dup_frac": 0.6032,
+      "dup_pct": 60.32,
+      "needs_collapse": true,
+      "is_30_in_60_telecine": true,
+      "run_length_distribution": {
+        "1": 36,
+        "2": 119,
+        "3": 9,
+        "4": 16,
+        "5": 4,
+        "6": 6,
+        "7": 3,
+        "8": 2,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1
+      },
+      "max_duplicate_run": 12,
+      "mean_frame_diff": 1.602
+    },
+    "cheat_csgo_11": {
+      "total_frames_read": 500,
+      "unique_frames_count": 200,
+      "duplicate_frames_count": 300,
+      "container_fps": 60.0,
+      "effective_fps": 24.0,
+      "dup_frac": 0.6012,
+      "dup_pct": 60.12,
+      "needs_collapse": true,
+      "is_30_in_60_telecine": true,
+      "run_length_distribution": {
+        "1": 3,
+        "2": 98,
+        "3": 96,
+        "4": 2,
+        "5": 1
+      },
+      "max_duplicate_run": 5,
+      "mean_frame_diff": 3.518
+    }
+  }
+}

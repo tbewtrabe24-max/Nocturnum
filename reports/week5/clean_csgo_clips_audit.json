@@ -1,0 +1,125 @@
+{
+  "total_clips": 10,
+  "clips": [
+    {
+      "filename": "csgo_overpass_01_00-08_to_00-29.mp4",
+      "filesize_bytes": 19792813,
+      "filesize_mb": 18.88,
+      "md5": "1a87a0ae93b27632f0d328c49d91d36c",
+      "resolution": "1280x720",
+      "width": 1280,
+      "height": 720,
+      "fps": 59.94,
+      "frame_count": 1259,
+      "duration_s": 21.004
+    },
+    {
+      "filename": "csgo_overpass_02_01-56_to_02-21.mp4",
+      "filesize_bytes": 17138793,
+      "filesize_mb": 16.34,
+      "md5": "11e01f849adac951568f2e45297eaf1e",
+      "resolution": "1280x720",
+      "width": 1280,
+      "height": 720,
+      "fps": 59.94,
+      "frame_count": 1498,
+      "duration_s": 24.992
+    },
+    {
+      "filename": "csgo_overpass_03_04-00_to_04-28.mp4",
+      "filesize_bytes": 27006432,
+      "filesize_mb": 25.76,
+      "md5": "7c55e3ec67324cf81d9e00aa2f80615f",
+      "resolution": "1280x720",
+      "width": 1280,
+      "height": 720,
+      "fps": 59.94,
+      "frame_count": 1679,
+      "duration_s": 28.011
+    },
+    {
+      "filename": "csgo_overpass_04_05-00_to_05-34.mp4",
+      "filesize_bytes": 27344536,
+      "filesize_mb": 26.08,
+      "md5": "53954cf8ceac4fce1317d14f58f64912",
+      "resolution": "1280x720",
+      "width": 1280,
+      "height": 720,
+      "fps": 59.94,
+      "frame_count": 2037,
+      "duration_s": 33.984
+    },
+    {
+      "filename": "csgo_overpass_05_08-35_to_08-56.mp4",
+      "filesize_bytes": 24457274,
+      "filesize_mb": 23.32,
+      "md5": "31472e728e5aa2affa925ac263735f92",
+      "resolution": "1280x720",
+      "width": 1280,
+      "height": 720,
+      "fps": 59.94,
+      "frame_count": 1258,
+      "duration_s": 20.988
+    },
+    {
+      "filename": "csgo_overpass_06_10-41_to_11-13.mp4",
+      "filesize_bytes": 33585524,
+      "filesize_mb": 32.03,
+      "md5": "6c6dbe9137d068f87bb4d5488459ca60",
+      "resolution": "1280x720",
+      "width": 1280,
+      "height": 720,
+      "fps": 59.94,
+      "frame_count": 1919,
+      "duration_s": 32.015
+    },
+    {
+      "filename": "csgo_overpass_07_12-01_to_12-22.mp4",
+      "filesize_bytes": 24069711,
+      "filesize_mb": 22.95,
+      "md5": "75fb7fc9eccd4c10113d86a0d3ff18db",
+      "resolution": "1280x720",
+      "width": 1280,
+      "height": 720,
+      "fps": 59.94,
+      "frame_count": 1259,
+      "duration_s": 21.004
+    },
+    {
+      "filename": "csgo_overpass_08_12-40_to_13-12.mp4",
+      "filesize_bytes": 31355928,
+      "filesize_mb": 29.9,
+      "md5": "dc439f3af7bb69ab952ebc31262c1fa6",
+      "resolution": "1280x720",
+      "width": 1280,
+      "height": 720,
+      "fps": 59.94,
+      "frame_count": 1918,
+      "duration_s": 31.999
+    },
+    {
+      "filename": "csgo_overpass_09_13-32_to_14-06.mp4",
+      "filesize_bytes": 32517193,
+      "filesize_mb": 31.01,
+      "md5": "64b5ff6ddd559b5260fb1da1036b009b",
+      "resolution": "1280x720",
+      "width": 1280,
+      "height": 720,
+      "fps": 59.94,
+      "frame_count": 2037,
+      "duration_s": 33.984
+    },
+    {
+      "filename": "csgo_overpass_10_15-30_to_15-55.mp4",
+      "filesize_bytes": 24055368,
+      "filesize_mb": 22.94,
+      "md5": "a277c1cb1f19cf0e31309e5ac36e8b04",
+      "resolution": "1280x720",
+      "width": 1280,
+      "height": 720,
+      "fps": 59.94,
+      "frame_count": 1498,
+      "duration_s": 24.992
+    }
+  ]
+}

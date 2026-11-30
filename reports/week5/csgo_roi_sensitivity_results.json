@@ -1,0 +1,118 @@
+{
+  "timestamp": "1796022838.0271144",
+  "primary_all_passed": false,
+  "clean_aggregate": {
+    "mean_r": 0.9944,
+    "min_r": 0.98746,
+    "mean_ratio": 0.98787,
+    "max_ratio_diff_pct": 5.67
+  },
+  "cheat_aggregate": {
+    "mean_r": 0.99682,
+    "min_r": 0.99113,
+    "mean_ratio": 1.01584,
+    "max_ratio_diff_pct": 2.31
+  },
+  "primary_clips": {
+    "csgo_exp_expert_1654766145": {
+      "frames_evaluated": 250,
+      "moving_frames": 108,
+      "pearson_r": 0.98746,
+      "mean_v_option_a": 0.00541,
+      "mean_v_option_b": 0.005736,
+      "mean_ratio_A_over_B": 0.94328,
+      "ratio_diff_pct": 5.67,
+      "passes_correlation_gate": true,
+      "passes_ratio_gate": false,
+      "type": "clean",
+      "clip_id": "csgo_exp_expert_1654766145",
+      "filename": "expert_1654766145.mp4"
+    },
+    "csgo_comp_dust2_p1": {
+      "frames_evaluated": 250,
+      "moving_frames": 41,
+      "pearson_r": 0.99677,
+      "mean_v_option_a": 0.023345,
+      "mean_v_option_b": 0.022878,
+      "mean_ratio_A_over_B": 1.0204,
+      "ratio_diff_pct": 2.04,
+      "passes_correlation_gate": true,
+      "passes_ratio_gate": true,
+      "type": "clean",
+      "clip_id": "csgo_comp_dust2_p1",
+      "filename": "g151-c-20220402212855368210429_de_dust2_round10_t_tick_99900_107913_player_76561198146323670.mp4"
+    },
+    "csgo_comp_dust2_p2": {
+      "frames_evaluated": 250,
+      "moving_frames": 250,
+      "pearson_r": 0.99898,
+      "mean_v_option_a": 0.000441,
+      "mean_v_option_b": 0.000441,
+      "mean_ratio_A_over_B": 0.99993,
+      "ratio_diff_pct": 0.01,
+      "passes_correlation_gate": true,
+      "passes_ratio_gate": true,
+      "type": "clean",
+      "clip_id": "csgo_comp_dust2_p2",
+      "filename": "g151-c-20220402212855368210429_de_dust2_round10_t_tick_99900_116602_player_76561198355750091.mp4"
+    },
+    "cheat_csgo_01": {
+      "frames_evaluated": 250,
+      "moving_frames": 208,
+      "pearson_r": 0.99968,
+      "mean_v_option_a": 0.005045,
+      "mean_v_option_b": 0.005001,
+      "mean_ratio_A_over_B": 1.00879,
+      "ratio_diff_pct": 0.88,
+      "passes_correlation_gate": true,
+      "passes_ratio_gate": true,
+      "type": "cheat",
+      "clip_id": "cheat_csgo_01",
+      "filename": "plt-cl-ev-27f899cddaa8_720.mp4"
+    },
+    "cheat_csgo_02": {
+      "frames_evaluated": 250,
+      "moving_frames": 223,
+      "pearson_r": 0.99113,
+      "mean_v_option_a": 0.00517,
+      "mean_v_option_b": 0.005053,
+      "mean_ratio_A_over_B": 1.0231,
+      "ratio_diff_pct": 2.31,
+      "passes_correlation_gate": true,
+      "passes_ratio_gate": true,
+      "type": "cheat",
+      "clip_id": "cheat_csgo_02",
+      "filename": "plt-cl-ev-bfefd19a8b5a_720.mp4"
+    },
+    "cheat_csgo_03": {
+      "frames_evaluated": 250,
+      "moving_frames": 167,
+      "pearson_r": 0.99964,
+      "mean_v_option_a": 0.001714,
+      "mean_v_option_b": 0.001688,
+      "mean_ratio_A_over_B": 1.01564,
+      "ratio_diff_pct": 1.56,
+      "passes_correlation_gate": true,
+      "passes_ratio_gate": true,
+      "type": "cheat",
+      "clip_id": "cheat_csgo_03",
+      "filename": "Probably-The-Worst-SnapYT.App.mp4"
+    }
+  },
+  "diagnostic_clips": {
+    "cheat_csgo_05_raw": {
+      "frames_evaluated": 250,
+      "moving_frames": 48,
+      "pearson_r": 0.94257,
+      "mean_v_option_a": 0.001867,
+      "mean_v_option_b": 0.001764,
+      "mean_ratio_A_over_B": 1.0584,
+      "ratio_diff_pct": 5.84,
+      "passes_correlation_gate": false,
+      "passes_ratio_gate": false,
+      "type": "cheat_telecine_raw",
+      "clip_id": "cheat_csgo_05_raw",
+      "filename": "flush1.mp4"
+    }
+  }
+}

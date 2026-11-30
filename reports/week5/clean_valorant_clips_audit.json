@@ -1,0 +1,125 @@
+{
+  "total_clips": 10,
+  "clips": [
+    {
+      "filename": "clip_01_00-42_to_00-59.mp4",
+      "filesize_bytes": 19840735,
+      "filesize_mb": 18.92,
+      "md5": "90b287a32ecf63c2b4f20c9fdfb61ef5",
+      "resolution": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frame_count": 1020,
+      "duration_s": 17.0
+    },
+    {
+      "filename": "clip_02_01-02_to_01-29.mp4",
+      "filesize_bytes": 37760844,
+      "filesize_mb": 36.01,
+      "md5": "de3a751fcc754ebbd633ddd03d231bdd",
+      "resolution": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frame_count": 1620,
+      "duration_s": 27.0
+    },
+    {
+      "filename": "clip_03_01-32_to_01-51.mp4",
+      "filesize_bytes": 25958465,
+      "filesize_mb": 24.76,
+      "md5": "7d129066fe6ef59b2f523d4258868c76",
+      "resolution": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frame_count": 1140,
+      "duration_s": 19.0
+    },
+    {
+      "filename": "clip_04_01-53_to_02-10.mp4",
+      "filesize_bytes": 23070656,
+      "filesize_mb": 22.0,
+      "md5": "00cb877c4b97b87755d7791e9b35277f",
+      "resolution": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frame_count": 1020,
+      "duration_s": 17.0
+    },
+    {
+      "filename": "clip_05_02-12_to_02-24.mp4",
+      "filesize_bytes": 14611823,
+      "filesize_mb": 13.93,
+      "md5": "ef0efea85f83b094255856083a4e548d",
+      "resolution": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frame_count": 720,
+      "duration_s": 12.0
+    },
+    {
+      "filename": "clip_06_02-25_to_02-39.mp4",
+      "filesize_bytes": 19488261,
+      "filesize_mb": 18.59,
+      "md5": "1fc609ea34a1f06767c5d803b0b04c2c",
+      "resolution": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frame_count": 840,
+      "duration_s": 14.0
+    },
+    {
+      "filename": "clip_07_02-41_to_02-50.mp4",
+      "filesize_bytes": 8529358,
+      "filesize_mb": 8.13,
+      "md5": "009b87b3c100e57e5a49b15979aa0c9e",
+      "resolution": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frame_count": 540,
+      "duration_s": 9.0
+    },
+    {
+      "filename": "clip_08_02-52_to_03-14.mp4",
+      "filesize_bytes": 20082671,
+      "filesize_mb": 19.15,
+      "md5": "6ddc832b38ba655cd410474c0ec96a62",
+      "resolution": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frame_count": 1320,
+      "duration_s": 22.0
+    },
+    {
+      "filename": "clip_09_03-31_to_03-41.mp4",
+      "filesize_bytes": 11965629,
+      "filesize_mb": 11.41,
+      "md5": "d5e61a2bd73ace323254b7f678e4fca1",
+      "resolution": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frame_count": 600,
+      "duration_s": 10.0
+    },
+    {
+      "filename": "clip_10_03-43_to_03-53.mp4",
+      "filesize_bytes": 10724041,
+      "filesize_mb": 10.23,
+      "md5": "ad7cb880dddc94a23686fc4341363fe9",
+      "resolution": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frame_count": 600,
+      "duration_s": 10.0
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "timestamp": "2026-11-30T18:06:14.640377",
+  "clean_baseline": {
+    "csgo_competitive": {
+      "clips_count": 355,
+      "total_frames": 612690,
+      "total_duration_s": 19146.6,
+      "resolutions": {
+        "800x600": 355
+      },
+      "fps": 32.0,
+      "aspect_ratio": "4:3 (800x600)",
+      "nominal_hfov_deg": 90.0,
+      "players_count": 27,
+      "matches_count": 5
+    },
+    "csgo_expert": {
+      "clips_count": 13,
+      "total_frames": 34281,
+      "resolutions": {
+        "800x600": 13
+      },
+      "fps": 32.0,
+      "aspect_ratio": "4:3 (800x600)"
+    },
+    "valorant": {
+      "clips_count": 126,
+      "total_frames": 143306,
+      "total_duration_s": 2388.4,
+      "resolutions": {
+        "1920x1080": 94,
+        "1920x1200": 32
+      },
+      "fps": 60.0,
+      "aspect_ratio": "16:9 (1080p: 120 clips), 16:10 (1200p: 6 clips)",
+      "nominal_hfov_deg": 103.0,
+      "sessions_count": 8,
+      "players_count": 1
+    }
+  },
+  "cheat_clips": {
+    "csgo": {
+      "clips_count": 4,
+      "total_duration_s": 490.07,
+      "resolutions": {
+        "1280x720": 3,
+        "1920x1080": 1
+      },
+      "fps_distribution": {
+        "60.0": 3,
+        "30.0": 1
+      },
+      "duration_s_stats": {
+        "min": 29.7,
+        "median": 42.724999999999994,
+        "max": 374.92
+      },
+      "aspect_ratio": "16:9 exclusively (720p & 1080p)",
+      "nominal_hfov_deg": 106.26
+    },
+    "valorant": {
+      "clips_count": 10,
+      "total_duration_s": 594.82,
+      "resolutions": {
+        "1920x1080": 9,
+        "1280x720": 1
+      },
+      "fps_distribution": {
+        "60.0": 9,
+        "59.44": 1
+      },
+      "duration_s_stats": {
+        "min": 15.55,
+        "median": 50.86,
+        "max": 135.55
+      },
+      "aspect_ratio": "16:9 exclusively (1080p: 9 clips, 720p: 1 clip)",
+      "nominal_hfov_deg": 103.0
+    }
+  },
+  "mismatches": {
+    "csgo": [
+      {
+        "confounder": "Resolution & Aspect Ratio",
+        "clean": "800x600 (4:3, ratio 1.333)",
+        "cheat": "1280x720 / 1920x1080 (16:9, ratio 1.778)",
+        "severity": "CRITICAL",
+        "risk": "Any raw pixel displacement, bounding box size, or screen coordinate leaks ground truth 100%.",
+        "mitigation": "Normalize all displacements by frame width W on both axes; use fractional bounding box coordinates."
+      },
+      {
+        "confounder": "Framerate (FPS)",
+        "clean": "32.0 fps fixed (demos)",
+        "cheat": "60.0 fps (3 clips) and 30.0 fps (1 clip)",
+        "severity": "CRITICAL",
+        "risk": "Frame-to-frame displacement dt differs by 1.875x. Raw frame-step acceleration or jerk trivially separates domains.",
+        "mitigation": "All kinematics MUST be converted to physical seconds (dt = 1/fps; acc = dv * fps; reversal rate in reversals/sec)."
+      },
+      {
+        "confounder": "Field of View (FOV) Geometry",
+        "clean": "Horizontal FOV = 90.0\u00b0 (native 4:3 CS:GO)",
+        "cheat": "Horizontal FOV = 106.26\u00b0 (native 16:9 CS:GO Hor+ expansion maintaining 73.74\u00b0 vertical FOV)",
+        "severity": "HIGH",
+        "risk": "Focal length formula fx = (W/2)/tan(HFOV/2) will miscalculate angular speeds if 90\u00b0 is assumed on 16:9.",
+        "mitigation": "Use aspect-ratio aware focal length: HFOV = 2*atan((W/H)*tan(deg2rad(73.74/2))), fx = (W/2)/tan(deg2rad(HFOV/2))."
+      },
+      {
+        "confounder": "Duration & Round Structure",
+        "clean": "Round clips (~45s median, structured competitive 5v5 defusal)",
+        "cheat": "Montages / continuous sessions up to 374.9s with edits and spectator transitions",
+        "severity": "MEDIUM",
+        "risk": "Duration features or window coverage differences.",
+        "mitigation": "Use fixed-length 2.0s and 4.0s sliding windows with strict moving-frame minimums."
+      }
+    ],
+    "valorant": [
+      {
+        "confounder": "Player Homogeneity (Clean)",
+        "clean": "1 single player POV across all 8 sessions (Sunain)",
+        "cheat": "Multiple distinct anonymous web creators / cheaters across YouTube",
+        "severity": "HIGH",
+        "risk": "Model may learn Sunain's individual mouse-holding habits vs everyone else, rather than cheat behavior.",
+        "mitigation": "All evaluation is provisional until same-source clean clips (from same creators) are added."
+      },
+      {
+        "confounder": "Watermarks and Cheat UI Overlays",
+        "clean": "Clean HUD only, no streamer watermarks, no bounding boxes",
+        "cheat": "Visible ESP boxes, snaplines, FOV circles, ImGui cheat menus, YouTube channel logos",
+        "severity": "CRITICAL",
+        "risk": "Optical flow tracking cheat UI elements or stationary watermarks instead of player aim movement.",
+        "mitigation": "Strict central ROI cropping + human annotation of overlays + exclusion of menu segments."
+      }
+    ]
+  },
+  "roi_presets": {
+    "csgo_4x3_clean": {
+      "aspect_ratio": "4:3",
+      "description": "CS:GO Clean 4:3 baseline (800x600)",
+      "roi_fracs": [
+        0.2,
+        0.75,
+        0.2,
+        0.8
+      ],
+      "excluded": "Top timer/score (0-0.20), bottom viewmodel/HUD (0.75-1.0), left radar (0-0.20), right killfeed (0.80-1.0)"
+    },
+    "csgo_16x9_cheat": {
+      "aspect_ratio": "16:9",
+      "description": "CS:GO Cheat 16:9 proposed (1280x720, 1920x1080)",
+      "roi_fracs": [
+        0.2,
+        0.7,
+        0.22,
+        0.78
+      ],
+      "excluded": "Top timer/round stats (0-0.20), bottom viewmodel & ammo/health (0.70-1.0), left radar (0-0.22), right killfeed (0.78-1.0)"
+    },
+    "valorant_clean": {
+      "aspect_ratio": "16:9 & 16:10",
+      "description": "Valorant Clean baseline (1080p, 1200p)",
+      "roi_fracs": [
+        0.25,
+        0.75,
+        0.25,
+        0.75
+      ],
+      "excluded": "Top scoreboard/minimap (0-0.25), bottom abilities/health (0.75-1.0), lateral borders (0-0.25, 0.75-1.0)"
+    },
+    "valorant_16x9_cheat": {
+      "aspect_ratio": "16:9",
+      "description": "Valorant Cheat 16:9 proposed (1080p, 720p)",
+      "roi_fracs": [
+        0.25,
+        0.72,
+        0.25,
+        0.75
+      ],
+      "excluded": "Top scoreboard/minimap (0-0.25), bottom weapon recoil/abilities (0.72-1.0), side killfeeds/watermarks (0-0.25, 0.75-1.0)"
+    }
+  }
+}
