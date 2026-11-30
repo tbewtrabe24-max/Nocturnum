@@ -1,0 +1,14 @@
+# Nocturnum – Week 2 dependencies
+# Deep learning frameworks are NOT included (see PART 8)
+# Install in the project venv: pip install -r requirements.txt
+
+numpy>=1.26,<3
+pandas>=2.2,<3
+opencv-python>=4.9,<5
+matplotlib>=3.8,<4
+pyyaml>=6.0,<7
+pytest>=8.0,<10
+tqdm>=4.66,<5
+pyarrow>=16.0,<20
+jupyter>=1.0,<2
+h5py>=3.10.0,<4

@@ -24,4 +24,6 @@ runs/
 # Python/local environment
 __pycache__/
 .venv/
+venv/
 .ipynb_checkpoints/
+*.pt
