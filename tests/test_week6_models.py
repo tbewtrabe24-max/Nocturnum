@@ -1,6 +1,6 @@
 """tests/test_week6_models.py
 Unit tests verifying Week 6 model integrity, reproducibility,
-forbidden column exclusion, and strict absence of cheat data in training.
+forbidden column exclusion, runtime cheat guards, and GPU seeding.
 """
 
 import json
@@ -27,6 +27,7 @@ from scripts.train_week6_oneclass import (
     compute_anomaly_scores,
     train_autoencoder,
     KINEMATIC_WITHOUT_ZSCORES,
+    assert_no_cheat_path,
 )
 
 
@@ -58,17 +59,36 @@ def test_no_forbidden_columns_in_models():
             assert fc not in cols, f"Forbidden column {fc} found in {p_path}"
 
 
-def test_no_cheat_data_touched_in_training():
-    """Verify training scripts and manifests only operate on clean windows."""
-    manifest_path = repo_root / "data" / "derived" / "models" / "week6" / "models_manifest.json"
-    assert manifest_path.exists(), "Manifest file missing"
-    with open(manifest_path, "r", encoding="utf-8") as f:
-        manifest = json.load(f)
+def test_cheat_path_runtime_guard():
+    """Verify that runtime guard assert_no_cheat_path triggers error if path contains 'cheat'."""
+    # Clean paths must pass
+    assert_no_cheat_path(repo_root / "data" / "derived" / "windows" / "windows_2s.parquet")
+    assert_no_cheat_path("data/clean_clips/csgo/clip1.mp4")
 
-    # Check domains trained
-    trained_domains = set(manifest.keys())
-    assert trained_domains.issubset({"csgo_competitive", "valorant", "teapearce"})
-    assert "cheat" not in str(trained_domains).lower()
+    # Cheat paths must raise RuntimeError
+    with pytest.raises(RuntimeError, match="CRITICAL SAFETY GUARD VIOLATION"):
+        assert_no_cheat_path(repo_root / "data" / "derived" / "windows_cheat" / "windows_2s_cheat.parquet")
+
+    with pytest.raises(RuntimeError, match="CRITICAL SAFETY GUARD VIOLATION"):
+        assert_no_cheat_path("data/cheat_clips/csgo/cheat_01.mp4")
+
+
+def test_gpu_seeding_reproducibility():
+    """Verify that setting torch manual_seed and generator produces deterministic GPU tensors."""
+    seed = 42
+    torch.manual_seed(seed)
+    if torch.cuda.is_available():
+        torch.cuda.manual_seed_all(seed)
+
+    t1 = torch.randn(20, 16, device="cuda" if torch.cuda.is_available() else "cpu")
+
+    torch.manual_seed(seed)
+    if torch.cuda.is_available():
+        torch.cuda.manual_seed_all(seed)
+
+    t2 = torch.randn(20, 16, device="cuda" if torch.cuda.is_available() else "cpu")
+
+    assert torch.equal(t1, t2), "GPU random tensor generation is non-deterministic under identical seed"
 
 
 def test_thresholds_calibrated_strictly_on_validation():

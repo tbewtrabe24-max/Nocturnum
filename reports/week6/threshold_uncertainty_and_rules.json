@@ -1,0 +1,1154 @@
+{
+  "csgo_competitive": {
+    "2s_without_zscores": {
+      "isolation_forest": {
+        "n_val_clips": 84,
+        "n_val_windows": 2577,
+        "n_test_clips": 46,
+        "n_test_windows": 1037,
+        "threshold_1pct": {
+          "nominal": 0.6301,
+          "ci95": [
+            0.611,
+            0.6593
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 0.5548,
+          "ci95": [
+            0.5412,
+            0.5652
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0212,
+          "ci95": [
+            0.0043,
+            0.0403
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.0839,
+          "ci95": [
+            0.0586,
+            0.1151
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.181,
+          "val_clip_fpr_calibrated": 0.0595,
+          "test_clip_fpr_nominal": 0.1304,
+          "test_clip_fpr_ci95": [
+            0.0435,
+            0.2609
+          ]
+        }
+      },
+      "elliptic_envelope": {
+        "n_val_clips": 84,
+        "n_val_windows": 2577,
+        "n_test_clips": 46,
+        "n_test_windows": 1037,
+        "threshold_1pct": {
+          "nominal": 22470.9797,
+          "ci95": [
+            16497.7092,
+            36613.9814
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 5315.8776,
+          "ci95": [
+            3683.1438,
+            7227.3592
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0203,
+          "ci95": [
+            0.009,
+            0.0346
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.081,
+          "ci95": [
+            0.0519,
+            0.1228
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.1654,
+          "val_clip_fpr_calibrated": 0.0595,
+          "test_clip_fpr_nominal": 0.1522,
+          "test_clip_fpr_ci95": [
+            0.0435,
+            0.2826
+          ]
+        }
+      },
+      "one_class_svm": {
+        "n_val_clips": 84,
+        "n_val_windows": 2577,
+        "n_test_clips": 46,
+        "n_test_windows": 1037,
+        "threshold_1pct": {
+          "nominal": 3.0464,
+          "ci95": [
+            2.2835,
+            3.9818
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 0.5373,
+          "ci95": [
+            -0.1204,
+            1.0348
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0434,
+          "ci95": [
+            0.0208,
+            0.069
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.0791,
+          "ci95": [
+            0.0543,
+            0.1212
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.2443,
+          "val_clip_fpr_calibrated": 0.0595,
+          "test_clip_fpr_nominal": 0.087,
+          "test_clip_fpr_ci95": [
+            0.0217,
+            0.1962
+          ]
+        }
+      },
+      "autoencoder": {
+        "n_val_clips": 84,
+        "n_val_windows": 2577,
+        "n_test_clips": 46,
+        "n_test_windows": 1037,
+        "threshold_1pct": {
+          "nominal": 0.1116,
+          "ci95": [
+            0.097,
+            0.1269
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 0.0554,
+          "ci95": [
+            0.0518,
+            0.0619
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0183,
+          "ci95": [
+            0.008,
+            0.0355
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.081,
+          "ci95": [
+            0.0573,
+            0.1168
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.2121,
+          "val_clip_fpr_calibrated": 0.0595,
+          "test_clip_fpr_nominal": 0.087,
+          "test_clip_fpr_ci95": [
+            0.0217,
+            0.1739
+          ]
+        }
+      }
+    },
+    "2s_kinematics_only": {
+      "isolation_forest": {
+        "n_val_clips": 84,
+        "n_val_windows": 2577,
+        "n_test_clips": 46,
+        "n_test_windows": 1037,
+        "threshold_1pct": {
+          "nominal": 0.6205,
+          "ci95": [
+            0.602,
+            0.6357
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 0.5477,
+          "ci95": [
+            0.5365,
+            0.5549
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0183,
+          "ci95": [
+            0.0051,
+            0.0377
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.0762,
+          "ci95": [
+            0.0544,
+            0.105
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.1667,
+          "val_clip_fpr_calibrated": 0.0714,
+          "test_clip_fpr_nominal": 0.1739,
+          "test_clip_fpr_ci95": [
+            0.0652,
+            0.3043
+          ]
+        }
+      },
+      "elliptic_envelope": {
+        "n_val_clips": 84,
+        "n_val_windows": 2577,
+        "n_test_clips": 46,
+        "n_test_windows": 1037,
+        "threshold_1pct": {
+          "nominal": 20190.8507,
+          "ci95": [
+            15284.4729,
+            33182.1502
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 4819.5576,
+          "ci95": [
+            3528.1972,
+            6388.4401
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0203,
+          "ci95": [
+            0.0077,
+            0.0341
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.081,
+          "ci95": [
+            0.0497,
+            0.1155
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.1654,
+          "val_clip_fpr_calibrated": 0.0595,
+          "test_clip_fpr_nominal": 0.1522,
+          "test_clip_fpr_ci95": [
+            0.0435,
+            0.2609
+          ]
+        }
+      },
+      "one_class_svm": {
+        "n_val_clips": 84,
+        "n_val_windows": 2577,
+        "n_test_clips": 46,
+        "n_test_windows": 1037,
+        "threshold_1pct": {
+          "nominal": 3.0875,
+          "ci95": [
+            2.3633,
+            3.5838
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 0.4414,
+          "ci95": [
+            0.0024,
+            0.8783
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0424,
+          "ci95": [
+            0.0239,
+            0.0719
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.0839,
+          "ci95": [
+            0.0569,
+            0.122
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.2044,
+          "val_clip_fpr_calibrated": 0.0595,
+          "test_clip_fpr_nominal": 0.1304,
+          "test_clip_fpr_ci95": [
+            0.0435,
+            0.2826
+          ]
+        }
+      },
+      "autoencoder": {
+        "n_val_clips": 84,
+        "n_val_windows": 2577,
+        "n_test_clips": 46,
+        "n_test_windows": 1037,
+        "threshold_1pct": {
+          "nominal": 0.1139,
+          "ci95": [
+            0.1017,
+            0.1311
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 0.07,
+          "ci95": [
+            0.0638,
+            0.074
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0395,
+          "ci95": [
+            0.0219,
+            0.0636
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.1032,
+          "ci95": [
+            0.0742,
+            0.1481
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.2634,
+          "val_clip_fpr_calibrated": 0.0595,
+          "test_clip_fpr_nominal": 0.1522,
+          "test_clip_fpr_ci95": [
+            0.0435,
+            0.2826
+          ]
+        }
+      }
+    }
+  },
+  "valorant": {
+    "2s_without_zscores": {
+      "isolation_forest": {
+        "n_val_clips": 13,
+        "n_val_windows": 177,
+        "n_test_clips": 51,
+        "n_test_windows": 823,
+        "threshold_1pct": {
+          "nominal": 0.6332,
+          "ci95": [
+            0.5478,
+            0.6728
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 0.5782,
+          "ci95": [
+            0.4999,
+            0.6098
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0134,
+          "ci95": [
+            0.0025,
+            0.06
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.0352,
+          "ci95": [
+            0.0149,
+            0.1408
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.3333,
+          "val_clip_fpr_calibrated": 0.1538,
+          "test_clip_fpr_nominal": 0.0196,
+          "test_clip_fpr_ci95": [
+            0.0,
+            0.1373
+          ]
+        }
+      },
+      "elliptic_envelope": {
+        "n_val_clips": 13,
+        "n_val_windows": 177,
+        "n_test_clips": 51,
+        "n_test_windows": 823,
+        "threshold_1pct": {
+          "nominal": 691.1953,
+          "ci95": [
+            262.9253,
+            781.1087
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 297.7017,
+          "ci95": [
+            180.1693,
+            651.5185
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0231,
+          "ci95": [
+            0.0092,
+            0.1406
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.1142,
+          "ci95": [
+            0.0234,
+            0.2136
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.2533,
+          "val_clip_fpr_calibrated": 0.0769,
+          "test_clip_fpr_nominal": 0.1373,
+          "test_clip_fpr_ci95": [
+            0.0,
+            0.2941
+          ]
+        }
+      },
+      "one_class_svm": {
+        "n_val_clips": 13,
+        "n_val_windows": 177,
+        "n_test_clips": 51,
+        "n_test_windows": 823,
+        "threshold_1pct": {
+          "nominal": 1.1999,
+          "ci95": [
+            0.6165,
+            1.4772
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 0.5851,
+          "ci95": [
+            0.2184,
+            1.178
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0073,
+          "ci95": [
+            0.0012,
+            0.0529
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.068,
+          "ci95": [
+            0.0053,
+            0.1558
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.3792,
+          "val_clip_fpr_calibrated": 0.0769,
+          "test_clip_fpr_nominal": 0.0392,
+          "test_clip_fpr_ci95": [
+            0.0,
+            0.1176
+          ]
+        }
+      },
+      "autoencoder": {
+        "n_val_clips": 13,
+        "n_val_windows": 177,
+        "n_test_clips": 51,
+        "n_test_windows": 823,
+        "threshold_1pct": {
+          "nominal": 0.3174,
+          "ci95": [
+            0.2093,
+            0.5497
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 0.2088,
+          "ci95": [
+            0.1005,
+            0.3145
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0085,
+          "ci95": [
+            0.0,
+            0.0516
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.0462,
+          "ci95": [
+            0.0053,
+            0.2264
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.2833,
+          "val_clip_fpr_calibrated": 0.0769,
+          "test_clip_fpr_nominal": 0.0588,
+          "test_clip_fpr_ci95": [
+            0.0,
+            0.2946
+          ]
+        }
+      }
+    },
+    "2s_kinematics_only": {
+      "isolation_forest": {
+        "n_val_clips": 13,
+        "n_val_windows": 177,
+        "n_test_clips": 51,
+        "n_test_windows": 823,
+        "threshold_1pct": {
+          "nominal": 0.5903,
+          "ci95": [
+            0.5396,
+            0.6317
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 0.5488,
+          "ci95": [
+            0.4974,
+            0.5763
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0231,
+          "ci95": [
+            0.0046,
+            0.0573
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.0401,
+          "ci95": [
+            0.0168,
+            0.123
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.2833,
+          "val_clip_fpr_calibrated": 0.0769,
+          "test_clip_fpr_nominal": 0.0392,
+          "test_clip_fpr_ci95": [
+            0.0,
+            0.1569
+          ]
+        }
+      },
+      "elliptic_envelope": {
+        "n_val_clips": 13,
+        "n_val_windows": 177,
+        "n_test_clips": 51,
+        "n_test_windows": 823,
+        "threshold_1pct": {
+          "nominal": 875.7417,
+          "ci95": [
+            371.8633,
+            1868.8002
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 395.1507,
+          "ci95": [
+            207.7086,
+            640.1005
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0146,
+          "ci95": [
+            0.0025,
+            0.1063
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.0899,
+          "ci95": [
+            0.0217,
+            0.2075
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.3333,
+          "val_clip_fpr_calibrated": 0.1538,
+          "test_clip_fpr_nominal": 0.0784,
+          "test_clip_fpr_ci95": [
+            0.0,
+            0.2549
+          ]
+        }
+      },
+      "one_class_svm": {
+        "n_val_clips": 13,
+        "n_val_windows": 177,
+        "n_test_clips": 51,
+        "n_test_windows": 823,
+        "threshold_1pct": {
+          "nominal": 1.1149,
+          "ci95": [
+            0.7931,
+            1.3837
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 0.6391,
+          "ci95": [
+            0.264,
+            0.9912
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0073,
+          "ci95": [
+            0.0012,
+            0.0266
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.045,
+          "ci95": [
+            0.006,
+            0.137
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.3667,
+          "val_clip_fpr_calibrated": 0.0769,
+          "test_clip_fpr_nominal": 0.0196,
+          "test_clip_fpr_ci95": [
+            0.0,
+            0.098
+          ]
+        }
+      },
+      "autoencoder": {
+        "n_val_clips": 13,
+        "n_val_windows": 177,
+        "n_test_clips": 51,
+        "n_test_windows": 823,
+        "threshold_1pct": {
+          "nominal": 0.4721,
+          "ci95": [
+            0.2768,
+            0.7523
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 0.2906,
+          "ci95": [
+            0.1667,
+            0.3798
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0049,
+          "ci95": [
+            0.0,
+            0.0472
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.0352,
+          "ci95": [
+            0.0095,
+            0.1601
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.4667,
+          "val_clip_fpr_calibrated": 0.0769,
+          "test_clip_fpr_nominal": 0.0,
+          "test_clip_fpr_ci95": [
+            0.0,
+            0.0789
+          ]
+        }
+      }
+    }
+  },
+  "teapearce": {
+    "2s_without_zscores": {
+      "isolation_forest": {
+        "n_val_clips": 7,
+        "n_val_windows": 425,
+        "n_test_clips": 8,
+        "n_test_windows": 485,
+        "threshold_1pct": {
+          "nominal": 0.552,
+          "ci95": [
+            0.5403,
+            0.5717
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 0.5139,
+          "ci95": [
+            0.5109,
+            0.5286
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0144,
+          "ci95": [
+            0.0041,
+            0.0268
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.0515,
+          "ci95": [
+            0.029,
+            0.0758
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.078,
+          "val_clip_fpr_calibrated": 0.1429,
+          "test_clip_fpr_nominal": 0.25,
+          "test_clip_fpr_ci95": [
+            0.0,
+            0.625
+          ]
+        }
+      },
+      "elliptic_envelope": {
+        "n_val_clips": 7,
+        "n_val_windows": 425,
+        "n_test_clips": 8,
+        "n_test_windows": 485,
+        "threshold_1pct": {
+          "nominal": 558.3013,
+          "ci95": [
+            377.9378,
+            611.8169
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 292.4311,
+          "ci95": [
+            188.5158,
+            390.3041
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0124,
+          "ci95": [
+            0.0041,
+            0.033
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.0433,
+          "ci95": [
+            0.0184,
+            0.0872
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.1103,
+          "val_clip_fpr_calibrated": 0.1429,
+          "test_clip_fpr_nominal": 0.0,
+          "test_clip_fpr_ci95": [
+            0.0,
+            0.375
+          ]
+        }
+      },
+      "one_class_svm": {
+        "n_val_clips": 7,
+        "n_val_windows": 425,
+        "n_test_clips": 8,
+        "n_test_windows": 485,
+        "threshold_1pct": {
+          "nominal": 1.4366,
+          "ci95": [
+            0.5723,
+            1.6361
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 0.2095,
+          "ci95": [
+            -0.2786,
+            0.5921
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0165,
+          "ci95": [
+            0.0062,
+            0.0738
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.0742,
+          "ci95": [
+            0.0186,
+            0.1968
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.1103,
+          "val_clip_fpr_calibrated": 0.1429,
+          "test_clip_fpr_nominal": 0.125,
+          "test_clip_fpr_ci95": [
+            0.0,
+            0.375
+          ]
+        }
+      },
+      "autoencoder": {
+        "n_val_clips": 7,
+        "n_val_windows": 425,
+        "n_test_clips": 8,
+        "n_test_windows": 485,
+        "threshold_1pct": {
+          "nominal": 0.1156,
+          "ci95": [
+            0.1024,
+            0.1672
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 0.0731,
+          "ci95": [
+            0.0627,
+            0.0854
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0103,
+          "ci95": [
+            0.002,
+            0.0225
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.0289,
+          "ci95": [
+            0.0063,
+            0.0598
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.0995,
+          "val_clip_fpr_calibrated": 0.1429,
+          "test_clip_fpr_nominal": 0.0,
+          "test_clip_fpr_ci95": [
+            0.0,
+            0.25
+          ]
+        }
+      }
+    },
+    "2s_kinematics_only": {
+      "isolation_forest": {
+        "n_val_clips": 7,
+        "n_val_windows": 425,
+        "n_test_clips": 8,
+        "n_test_windows": 485,
+        "threshold_1pct": {
+          "nominal": 0.5423,
+          "ci95": [
+            0.5301,
+            0.5833
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 0.514,
+          "ci95": [
+            0.5068,
+            0.523
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0206,
+          "ci95": [
+            0.0,
+            0.0471
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.0474,
+          "ci95": [
+            0.0228,
+            0.0758
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.0946,
+          "val_clip_fpr_calibrated": 0.1429,
+          "test_clip_fpr_nominal": 0.25,
+          "test_clip_fpr_ci95": [
+            0.0,
+            0.5
+          ]
+        }
+      },
+      "elliptic_envelope": {
+        "n_val_clips": 7,
+        "n_val_windows": 425,
+        "n_test_clips": 8,
+        "n_test_windows": 485,
+        "threshold_1pct": {
+          "nominal": 585.3822,
+          "ci95": [
+            411.3214,
+            661.4907
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 317.2196,
+          "ci95": [
+            197.425,
+            407.7414
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0124,
+          "ci95": [
+            0.0041,
+            0.0309
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.0454,
+          "ci95": [
+            0.0205,
+            0.0877
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.1103,
+          "val_clip_fpr_calibrated": 0.1429,
+          "test_clip_fpr_nominal": 0.125,
+          "test_clip_fpr_ci95": [
+            0.0,
+            0.375
+          ]
+        }
+      },
+      "one_class_svm": {
+        "n_val_clips": 7,
+        "n_val_windows": 425,
+        "n_test_clips": 8,
+        "n_test_windows": 485,
+        "threshold_1pct": {
+          "nominal": 1.1843,
+          "ci95": [
+            0.7563,
+            1.4466
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 0.0444,
+          "ci95": [
+            -0.2255,
+            0.6089
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0206,
+          "ci95": [
+            0.0062,
+            0.0536
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.0825,
+          "ci95": [
+            0.0187,
+            0.1845
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.0946,
+          "val_clip_fpr_calibrated": 0.1429,
+          "test_clip_fpr_nominal": 0.125,
+          "test_clip_fpr_ci95": [
+            0.0,
+            0.5
+          ]
+        }
+      },
+      "autoencoder": {
+        "n_val_clips": 7,
+        "n_val_windows": 425,
+        "n_test_clips": 8,
+        "n_test_windows": 485,
+        "threshold_1pct": {
+          "nominal": 0.1395,
+          "ci95": [
+            0.1142,
+            0.1771
+          ]
+        },
+        "threshold_5pct": {
+          "nominal": 0.092,
+          "ci95": [
+            0.0736,
+            0.1202
+          ]
+        },
+        "test_window_fpr_1pct": {
+          "nominal": 0.0103,
+          "ci95": [
+            0.0,
+            0.0289
+          ]
+        },
+        "test_window_fpr_5pct": {
+          "nominal": 0.0454,
+          "ci95": [
+            0.0123,
+            0.1004
+          ]
+        },
+        "clip_decision_rule": {
+          "basis": "Fraction of windows above 5% threshold >= theta_clip",
+          "theta_clip_calibrated_on_val": 0.1367,
+          "val_clip_fpr_calibrated": 0.1429,
+          "test_clip_fpr_nominal": 0.0,
+          "test_clip_fpr_ci95": [
+            0.0,
+            0.5
+          ]
+        }
+      }
+    }
+  },
+  "csgo_expert": {
+    "2s_without_zscores": {
+      "isolation_forest": {
+        "n_expert_clips": 13,
+        "n_expert_windows": 330,
+        "expert_clip_fa_nominal": 0.0,
+        "expert_clip_fa_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "elliptic_envelope": {
+        "n_expert_clips": 13,
+        "n_expert_windows": 330,
+        "expert_clip_fa_nominal": 0.0,
+        "expert_clip_fa_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "one_class_svm": {
+        "n_expert_clips": 13,
+        "n_expert_windows": 330,
+        "expert_clip_fa_nominal": 1.0,
+        "expert_clip_fa_ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "autoencoder": {
+        "n_expert_clips": 13,
+        "n_expert_windows": 330,
+        "expert_clip_fa_nominal": 1.0,
+        "expert_clip_fa_ci95": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "2s_kinematics_only": {
+      "isolation_forest": {
+        "n_expert_clips": 13,
+        "n_expert_windows": 330,
+        "expert_clip_fa_nominal": 0.0,
+        "expert_clip_fa_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "elliptic_envelope": {
+        "n_expert_clips": 13,
+        "n_expert_windows": 330,
+        "expert_clip_fa_nominal": 0.0,
+        "expert_clip_fa_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "one_class_svm": {
+        "n_expert_clips": 13,
+        "n_expert_windows": 330,
+        "expert_clip_fa_nominal": 1.0,
+        "expert_clip_fa_ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "autoencoder": {
+        "n_expert_clips": 13,
+        "n_expert_windows": 330,
+        "expert_clip_fa_nominal": 1.0,
+        "expert_clip_fa_ci95": [
+          1.0,
+          1.0
+        ]
+      }
+    }
+  }
+}

@@ -34,6 +34,7 @@ from scripts.train_week6_oneclass import (
     compute_anomaly_scores,
     train_autoencoder,
     KINEMATIC_WITHOUT_ZSCORES,
+    assert_no_cheat_path,
 )
 
 
@@ -220,6 +221,8 @@ def run_evaluation():
     repo_root = Path(__file__).resolve().parent.parent
     clean_2s_path = repo_root / "data" / "derived" / "windows" / "windows_2s.parquet"
     clean_4s_path = repo_root / "data" / "derived" / "windows" / "windows_4s.parquet"
+    assert_no_cheat_path(clean_2s_path)
+    assert_no_cheat_path(clean_4s_path)
     models_dir = repo_root / "data" / "derived" / "models" / "week6"
     manifest_path = models_dir / "models_manifest.json"
     inspection_dir = repo_root / "reports" / "week6" / "inspection"

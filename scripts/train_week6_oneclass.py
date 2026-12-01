@@ -40,6 +40,15 @@ ZSCORE_FEATURES = [
 KINEMATIC_WITHOUT_ZSCORES = [f for f in MODEL_INPUT_KINEMATIC_FEATURES if f not in ZSCORE_FEATURES]
 
 
+def assert_no_cheat_path(path: str | Path) -> None:
+    """Runtime safety guard: raises RuntimeError if any input path contains 'cheat'."""
+    normalized = str(path).replace("\\", "/").lower()
+    if "cheat" in normalized:
+        raise RuntimeError(
+            f"CRITICAL SAFETY GUARD VIOLATION: Input path '{path}' contains forbidden substring 'cheat'! Week 6 is clean-data only."
+        )
+
+
 class MLPAutoencoder(nn.Module):
     def __init__(self, in_dim: int, hidden_dim: int = 16, latent_dim: int = 8):
         super().__init__()
@@ -183,6 +192,8 @@ def run_training():
     repo_root = Path(__file__).resolve().parent.parent
     clean_2s_path = repo_root / "data" / "derived" / "windows" / "windows_2s.parquet"
     clean_4s_path = repo_root / "data" / "derived" / "windows" / "windows_4s.parquet"
+    assert_no_cheat_path(clean_2s_path)
+    assert_no_cheat_path(clean_4s_path)
     models_dir = repo_root / "data" / "derived" / "models" / "week6"
     models_dir.mkdir(parents=True, exist_ok=True)
 
