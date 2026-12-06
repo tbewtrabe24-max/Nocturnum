@@ -1,0 +1,36 @@
+{
+  "expert": {
+    "count": 13,
+    "width": [
+      800
+    ],
+    "height": [
+      600
+    ],
+    "fps_mean": 32.0,
+    "bitrate_kbps_mean": 6111.617494515407,
+    "bitrate_kbps_std": 1429.3525740224518,
+    "dup_frac_05_mean": 0.4285347373828174,
+    "dup_frac_01_mean": 0.03685629895980481,
+    "mean_frame_diff_mean": 6.9845307119475,
+    "mean_flow_mag_mean": 2.8956038860174327,
+    "dt_std_ms_mean": 0.0
+  },
+  "competitive": {
+    "count": 20,
+    "width": [
+      800
+    ],
+    "height": [
+      600
+    ],
+    "fps_mean": 32.0,
+    "bitrate_kbps_mean": 1646.5402718580317,
+    "bitrate_kbps_std": 387.92713422109324,
+    "dup_frac_05_mean": 0.23078187538964276,
+    "dup_frac_01_mean": 0.13526243404839308,
+    "mean_frame_diff_mean": 9.01601576490813,
+    "mean_flow_mag_mean": 3.239313966035843,
+    "dt_std_ms_mean": 0.0
+  }
+}

@@ -1,0 +1,846 @@
+{
+  "clip_rules_audit": {
+    "sample_size_calibration_limits": {
+      "csgo_competitive": {
+        "n_val_clips": 84,
+        "n_val_windows": 2577,
+        "n_test_clips": 46,
+        "n_test_windows": 1037,
+        "expected_5pct_val_clips": 4.2,
+        "smallest_nonzero_val_clip_fpr": 0.0119,
+        "can_calibrate_5pct_clip_fpr": true
+      },
+      "valorant": {
+        "n_val_clips": 13,
+        "n_val_windows": 177,
+        "n_test_clips": 51,
+        "n_test_windows": 823,
+        "expected_5pct_val_clips": 0.65,
+        "smallest_nonzero_val_clip_fpr": 0.0769,
+        "can_calibrate_5pct_clip_fpr": false
+      },
+      "teapearce": {
+        "n_val_clips": 7,
+        "n_val_windows": 425,
+        "n_test_clips": 8,
+        "n_test_windows": 485,
+        "expected_5pct_val_clips": 0.35,
+        "smallest_nonzero_val_clip_fpr": 0.1429,
+        "can_calibrate_5pct_clip_fpr": false
+      }
+    },
+    "fraction_rule_with_clopper_pearson": {
+      "csgo_competitive": {
+        "isolation_forest": {
+          "theta_clip": 0.181,
+          "val_flagged_clips": 5,
+          "val_total_clips": 84,
+          "val_clip_fpr": 0.0595,
+          "val_clopper_pearson_ci95": [
+            0.0196,
+            0.1335
+          ],
+          "test_flagged_clips": 6,
+          "test_total_clips": 46,
+          "test_clip_fpr": 0.1304,
+          "test_clopper_pearson_ci95": [
+            0.0494,
+            0.2626
+          ],
+          "model_sha256": "bd4483206397aa15cd59692a32dc08d08ac800c31379f99aa5fe214931bdf79f"
+        },
+        "elliptic_envelope": {
+          "theta_clip": 0.1654,
+          "val_flagged_clips": 5,
+          "val_total_clips": 84,
+          "val_clip_fpr": 0.0595,
+          "val_clopper_pearson_ci95": [
+            0.0196,
+            0.1335
+          ],
+          "test_flagged_clips": 7,
+          "test_total_clips": 46,
+          "test_clip_fpr": 0.1522,
+          "test_clopper_pearson_ci95": [
+            0.0634,
+            0.2887
+          ],
+          "model_sha256": "b61038e0c56900bb9b5c5026bb0b721fdde5f496cadb42953710c21bb35eb925"
+        },
+        "one_class_svm": {
+          "theta_clip": 0.2443,
+          "val_flagged_clips": 5,
+          "val_total_clips": 84,
+          "val_clip_fpr": 0.0595,
+          "val_clopper_pearson_ci95": [
+            0.0196,
+            0.1335
+          ],
+          "test_flagged_clips": 4,
+          "test_total_clips": 46,
+          "test_clip_fpr": 0.087,
+          "test_clopper_pearson_ci95": [
+            0.0242,
+            0.2079
+          ],
+          "model_sha256": "f51e25d85cf05b17b11c5b1385b3a504df537eb75dd8f74179e9a7dca512899a"
+        },
+        "autoencoder": {
+          "theta_clip": 0.2121,
+          "val_flagged_clips": 5,
+          "val_total_clips": 84,
+          "val_clip_fpr": 0.0595,
+          "val_clopper_pearson_ci95": [
+            0.0196,
+            0.1335
+          ],
+          "test_flagged_clips": 4,
+          "test_total_clips": 46,
+          "test_clip_fpr": 0.087,
+          "test_clopper_pearson_ci95": [
+            0.0242,
+            0.2079
+          ],
+          "model_sha256": "607afe0e589216b3c93199c8b8e959777939d385e244552298acba1b8edfccb7"
+        }
+      },
+      "valorant": {
+        "isolation_forest": {
+          "theta_clip": 0.3333,
+          "val_flagged_clips": 2,
+          "val_total_clips": 13,
+          "val_clip_fpr": 0.1538,
+          "val_clopper_pearson_ci95": [
+            0.0192,
+            0.4545
+          ],
+          "test_flagged_clips": 1,
+          "test_total_clips": 51,
+          "test_clip_fpr": 0.0196,
+          "test_clopper_pearson_ci95": [
+            0.0005,
+            0.1045
+          ],
+          "model_sha256": "c8bd7d446075727edd4ea9696024acfa929182627577481f3ecec5e0b26d5e86"
+        },
+        "elliptic_envelope": {
+          "theta_clip": 0.2533,
+          "val_flagged_clips": 1,
+          "val_total_clips": 13,
+          "val_clip_fpr": 0.0769,
+          "val_clopper_pearson_ci95": [
+            0.0019,
+            0.3603
+          ],
+          "test_flagged_clips": 7,
+          "test_total_clips": 51,
+          "test_clip_fpr": 0.1373,
+          "test_clopper_pearson_ci95": [
+            0.057,
+            0.2626
+          ],
+          "model_sha256": "281923144fa26d0ae41e3992a1aee9ad413390e9be1d516f578ef0abefc8f853"
+        },
+        "one_class_svm": {
+          "theta_clip": 0.3792,
+          "val_flagged_clips": 1,
+          "val_total_clips": 13,
+          "val_clip_fpr": 0.0769,
+          "val_clopper_pearson_ci95": [
+            0.0019,
+            0.3603
+          ],
+          "test_flagged_clips": 2,
+          "test_total_clips": 51,
+          "test_clip_fpr": 0.0392,
+          "test_clopper_pearson_ci95": [
+            0.0048,
+            0.1346
+          ],
+          "model_sha256": "e69dfe860de893dfa685094eda05c2b8b893d083b215a12bf6f262c71d1a0355"
+        },
+        "autoencoder": {
+          "theta_clip": 0.2833,
+          "val_flagged_clips": 1,
+          "val_total_clips": 13,
+          "val_clip_fpr": 0.0769,
+          "val_clopper_pearson_ci95": [
+            0.0019,
+            0.3603
+          ],
+          "test_flagged_clips": 3,
+          "test_total_clips": 51,
+          "test_clip_fpr": 0.0588,
+          "test_clopper_pearson_ci95": [
+            0.0123,
+            0.1624
+          ],
+          "model_sha256": "8d68c3bfaec5df7a428a3007fa78d3c074ee569bb5b95d0d2c4e806e482730d9"
+        }
+      },
+      "teapearce": {
+        "isolation_forest": {
+          "theta_clip": 0.078,
+          "val_flagged_clips": 1,
+          "val_total_clips": 7,
+          "val_clip_fpr": 0.1429,
+          "val_clopper_pearson_ci95": [
+            0.0036,
+            0.5787
+          ],
+          "test_flagged_clips": 2,
+          "test_total_clips": 8,
+          "test_clip_fpr": 0.25,
+          "test_clopper_pearson_ci95": [
+            0.0319,
+            0.6509
+          ],
+          "model_sha256": "e04bf8530a3d2405c1697cc17918d8b6f7197327219a72b386faa8a24129daa4"
+        },
+        "elliptic_envelope": {
+          "theta_clip": 0.1103,
+          "val_flagged_clips": 1,
+          "val_total_clips": 7,
+          "val_clip_fpr": 0.1429,
+          "val_clopper_pearson_ci95": [
+            0.0036,
+            0.5787
+          ],
+          "test_flagged_clips": 0,
+          "test_total_clips": 8,
+          "test_clip_fpr": 0.0,
+          "test_clopper_pearson_ci95": [
+            0.0,
+            0.3694
+          ],
+          "model_sha256": "8195ee07db9d7d95d69c1441fb2d4b7c471ede836bb74fb70cd0ebdfd60815f9"
+        },
+        "one_class_svm": {
+          "theta_clip": 0.1103,
+          "val_flagged_clips": 1,
+          "val_total_clips": 7,
+          "val_clip_fpr": 0.1429,
+          "val_clopper_pearson_ci95": [
+            0.0036,
+            0.5787
+          ],
+          "test_flagged_clips": 1,
+          "test_total_clips": 8,
+          "test_clip_fpr": 0.125,
+          "test_clopper_pearson_ci95": [
+            0.0032,
+            0.5265
+          ],
+          "model_sha256": "810d5e1197df544cc0f62740ac93b814d514bd1509e88bc7d3e07f28ec545196"
+        },
+        "autoencoder": {
+          "theta_clip": 0.0995,
+          "val_flagged_clips": 1,
+          "val_total_clips": 7,
+          "val_clip_fpr": 0.1429,
+          "val_clopper_pearson_ci95": [
+            0.0036,
+            0.5787
+          ],
+          "test_flagged_clips": 0,
+          "test_total_clips": 8,
+          "test_clip_fpr": 0.0,
+          "test_clopper_pearson_ci95": [
+            0.0,
+            0.3694
+          ],
+          "model_sha256": "a73a13e9949152980d4e81056baffb65bb563854bbe618736f8f055daaa7cdfc"
+        }
+      }
+    },
+    "proposed_min_count_rule_at_1pct_thr": {
+      "csgo_competitive": {
+        "isolation_forest": {
+          "rule": "count(score > T_1pct) >= 3",
+          "m_min_tuned_on_val": 3,
+          "val_flagged_clips": 1,
+          "val_total_clips": 84,
+          "val_clip_fpr": 0.0119,
+          "val_clopper_pearson_ci95": [
+            0.0003,
+            0.0646
+          ],
+          "test_flagged_clips": 4,
+          "test_total_clips": 46,
+          "test_clip_fpr": 0.087,
+          "test_clopper_pearson_ci95": [
+            0.0242,
+            0.2079
+          ],
+          "model_sha256": "bd4483206397aa15cd59692a32dc08d08ac800c31379f99aa5fe214931bdf79f"
+        },
+        "elliptic_envelope": {
+          "rule": "count(score > T_1pct) >= 3",
+          "m_min_tuned_on_val": 3,
+          "val_flagged_clips": 2,
+          "val_total_clips": 84,
+          "val_clip_fpr": 0.0238,
+          "val_clopper_pearson_ci95": [
+            0.0029,
+            0.0834
+          ],
+          "test_flagged_clips": 3,
+          "test_total_clips": 46,
+          "test_clip_fpr": 0.0652,
+          "test_clopper_pearson_ci95": [
+            0.0137,
+            0.179
+          ],
+          "model_sha256": "b61038e0c56900bb9b5c5026bb0b721fdde5f496cadb42953710c21bb35eb925"
+        },
+        "one_class_svm": {
+          "rule": "count(score > T_1pct) >= 2",
+          "m_min_tuned_on_val": 2,
+          "val_flagged_clips": 4,
+          "val_total_clips": 84,
+          "val_clip_fpr": 0.0476,
+          "val_clopper_pearson_ci95": [
+            0.0131,
+            0.1175
+          ],
+          "test_flagged_clips": 11,
+          "test_total_clips": 46,
+          "test_clip_fpr": 0.2391,
+          "test_clopper_pearson_ci95": [
+            0.1259,
+            0.3877
+          ],
+          "model_sha256": "f51e25d85cf05b17b11c5b1385b3a504df537eb75dd8f74179e9a7dca512899a"
+        },
+        "autoencoder": {
+          "rule": "count(score > T_1pct) >= 3",
+          "m_min_tuned_on_val": 3,
+          "val_flagged_clips": 1,
+          "val_total_clips": 84,
+          "val_clip_fpr": 0.0119,
+          "val_clopper_pearson_ci95": [
+            0.0003,
+            0.0646
+          ],
+          "test_flagged_clips": 1,
+          "test_total_clips": 46,
+          "test_clip_fpr": 0.0217,
+          "test_clopper_pearson_ci95": [
+            0.0006,
+            0.1153
+          ],
+          "model_sha256": "607afe0e589216b3c93199c8b8e959777939d385e244552298acba1b8edfccb7"
+        }
+      },
+      "valorant": {
+        "isolation_forest": {
+          "rule": "count(score > T_1pct) >= 2",
+          "m_min_tuned_on_val": 2,
+          "val_flagged_clips": 0,
+          "val_total_clips": 13,
+          "val_clip_fpr": 0.0,
+          "val_clopper_pearson_ci95": [
+            0.0,
+            0.2471
+          ],
+          "test_flagged_clips": 4,
+          "test_total_clips": 51,
+          "test_clip_fpr": 0.0784,
+          "test_clopper_pearson_ci95": [
+            0.0218,
+            0.1888
+          ],
+          "model_sha256": "c8bd7d446075727edd4ea9696024acfa929182627577481f3ecec5e0b26d5e86"
+        },
+        "elliptic_envelope": {
+          "rule": "count(score > T_1pct) >= 2",
+          "m_min_tuned_on_val": 2,
+          "val_flagged_clips": 0,
+          "val_total_clips": 13,
+          "val_clip_fpr": 0.0,
+          "val_clopper_pearson_ci95": [
+            0.0,
+            0.2471
+          ],
+          "test_flagged_clips": 6,
+          "test_total_clips": 51,
+          "test_clip_fpr": 0.1176,
+          "test_clopper_pearson_ci95": [
+            0.0444,
+            0.2387
+          ],
+          "model_sha256": "281923144fa26d0ae41e3992a1aee9ad413390e9be1d516f578ef0abefc8f853"
+        },
+        "one_class_svm": {
+          "rule": "count(score > T_1pct) >= 3",
+          "m_min_tuned_on_val": 3,
+          "val_flagged_clips": 0,
+          "val_total_clips": 13,
+          "val_clip_fpr": 0.0,
+          "val_clopper_pearson_ci95": [
+            0.0,
+            0.2471
+          ],
+          "test_flagged_clips": 0,
+          "test_total_clips": 51,
+          "test_clip_fpr": 0.0,
+          "test_clopper_pearson_ci95": [
+            0.0,
+            0.0698
+          ],
+          "model_sha256": "e69dfe860de893dfa685094eda05c2b8b893d083b215a12bf6f262c71d1a0355"
+        },
+        "autoencoder": {
+          "rule": "count(score > T_1pct) >= 2",
+          "m_min_tuned_on_val": 2,
+          "val_flagged_clips": 0,
+          "val_total_clips": 13,
+          "val_clip_fpr": 0.0,
+          "val_clopper_pearson_ci95": [
+            0.0,
+            0.2471
+          ],
+          "test_flagged_clips": 2,
+          "test_total_clips": 51,
+          "test_clip_fpr": 0.0392,
+          "test_clopper_pearson_ci95": [
+            0.0048,
+            0.1346
+          ],
+          "model_sha256": "8d68c3bfaec5df7a428a3007fa78d3c074ee569bb5b95d0d2c4e806e482730d9"
+        }
+      },
+      "teapearce": {
+        "isolation_forest": {
+          "rule": "count(score > T_1pct) >= 3",
+          "m_min_tuned_on_val": 3,
+          "val_flagged_clips": 0,
+          "val_total_clips": 7,
+          "val_clip_fpr": 0.0,
+          "val_clopper_pearson_ci95": [
+            0.0,
+            0.4096
+          ],
+          "test_flagged_clips": 0,
+          "test_total_clips": 8,
+          "test_clip_fpr": 0.0,
+          "test_clopper_pearson_ci95": [
+            0.0,
+            0.3694
+          ],
+          "model_sha256": "e04bf8530a3d2405c1697cc17918d8b6f7197327219a72b386faa8a24129daa4"
+        },
+        "elliptic_envelope": {
+          "rule": "count(score > T_1pct) >= 4",
+          "m_min_tuned_on_val": 4,
+          "val_flagged_clips": 0,
+          "val_total_clips": 7,
+          "val_clip_fpr": 0.0,
+          "val_clopper_pearson_ci95": [
+            0.0,
+            0.4096
+          ],
+          "test_flagged_clips": 0,
+          "test_total_clips": 8,
+          "test_clip_fpr": 0.0,
+          "test_clopper_pearson_ci95": [
+            0.0,
+            0.3694
+          ],
+          "model_sha256": "8195ee07db9d7d95d69c1441fb2d4b7c471ede836bb74fb70cd0ebdfd60815f9"
+        },
+        "one_class_svm": {
+          "rule": "count(score > T_1pct) >= 3",
+          "m_min_tuned_on_val": 3,
+          "val_flagged_clips": 0,
+          "val_total_clips": 7,
+          "val_clip_fpr": 0.0,
+          "val_clopper_pearson_ci95": [
+            0.0,
+            0.4096
+          ],
+          "test_flagged_clips": 1,
+          "test_total_clips": 8,
+          "test_clip_fpr": 0.125,
+          "test_clopper_pearson_ci95": [
+            0.0032,
+            0.5265
+          ],
+          "model_sha256": "810d5e1197df544cc0f62740ac93b814d514bd1509e88bc7d3e07f28ec545196"
+        },
+        "autoencoder": {
+          "rule": "count(score > T_1pct) >= 3",
+          "m_min_tuned_on_val": 3,
+          "val_flagged_clips": 0,
+          "val_total_clips": 7,
+          "val_clip_fpr": 0.0,
+          "val_clopper_pearson_ci95": [
+            0.0,
+            0.4096
+          ],
+          "test_flagged_clips": 1,
+          "test_total_clips": 8,
+          "test_clip_fpr": 0.125,
+          "test_clopper_pearson_ci95": [
+            0.0032,
+            0.5265
+          ],
+          "model_sha256": "a73a13e9949152980d4e81056baffb65bb563854bbe618736f8f055daaa7cdfc"
+        }
+      }
+    },
+    "csgo_lomo_clip_rules_isolation_forest": {
+      "lomo_fold1": {
+        "n_val_clips": 84,
+        "n_test_clips": 46,
+        "fraction_rule": {
+          "theta_clip": 0.181,
+          "test_flagged": 6,
+          "test_clip_fpr": 0.1304,
+          "clopper_pearson_ci95": [
+            0.0494,
+            0.2626
+          ]
+        },
+        "min_count_rule": {
+          "m_min": 3,
+          "test_flagged": 4,
+          "test_clip_fpr": 0.087,
+          "clopper_pearson_ci95": [
+            0.0242,
+            0.2079
+          ]
+        }
+      },
+      "lomo_fold2": {
+        "n_val_clips": 156,
+        "n_test_clips": 84,
+        "fraction_rule": {
+          "theta_clip": 0.1864,
+          "test_flagged": 2,
+          "test_clip_fpr": 0.0238,
+          "clopper_pearson_ci95": [
+            0.0029,
+            0.0834
+          ]
+        },
+        "min_count_rule": {
+          "m_min": 3,
+          "test_flagged": 1,
+          "test_clip_fpr": 0.0119,
+          "clopper_pearson_ci95": [
+            0.0003,
+            0.0646
+          ]
+        }
+      },
+      "lomo_fold3": {
+        "n_val_clips": 46,
+        "n_test_clips": 156,
+        "fraction_rule": {
+          "theta_clip": 0.1429,
+          "test_flagged": 3,
+          "test_clip_fpr": 0.0192,
+          "clopper_pearson_ci95": [
+            0.004,
+            0.0552
+          ]
+        },
+        "min_count_rule": {
+          "m_min": 3,
+          "test_flagged": 1,
+          "test_clip_fpr": 0.0064,
+          "clopper_pearson_ci95": [
+            0.0002,
+            0.0352
+          ]
+        }
+      }
+    },
+    "csgo_expert_clip_rules_20feat": {
+      "isolation_forest": {
+        "n_expert_clips": 13,
+        "fraction_rule": {
+          "theta_clip": 0.181,
+          "flagged_clips": 0,
+          "clip_fpr": 0.0,
+          "clopper_pearson_ci95": [
+            0.0,
+            0.2471
+          ]
+        },
+        "min_count_rule": {
+          "m_min": 3,
+          "flagged_clips": 0,
+          "clip_fpr": 0.0,
+          "clopper_pearson_ci95": [
+            0.0,
+            0.2471
+          ]
+        },
+        "model_sha256": "bd4483206397aa15cd59692a32dc08d08ac800c31379f99aa5fe214931bdf79f"
+      },
+      "elliptic_envelope": {
+        "n_expert_clips": 13,
+        "fraction_rule": {
+          "theta_clip": 0.1654,
+          "flagged_clips": 0,
+          "clip_fpr": 0.0,
+          "clopper_pearson_ci95": [
+            0.0,
+            0.2471
+          ]
+        },
+        "min_count_rule": {
+          "m_min": 3,
+          "flagged_clips": 0,
+          "clip_fpr": 0.0,
+          "clopper_pearson_ci95": [
+            0.0,
+            0.2471
+          ]
+        },
+        "model_sha256": "b61038e0c56900bb9b5c5026bb0b721fdde5f496cadb42953710c21bb35eb925"
+      },
+      "one_class_svm": {
+        "n_expert_clips": 13,
+        "fraction_rule": {
+          "theta_clip": 0.2443,
+          "flagged_clips": 13,
+          "clip_fpr": 1.0,
+          "clopper_pearson_ci95": [
+            0.7529,
+            1.0
+          ]
+        },
+        "min_count_rule": {
+          "m_min": 2,
+          "flagged_clips": 7,
+          "clip_fpr": 0.5385,
+          "clopper_pearson_ci95": [
+            0.2513,
+            0.8078
+          ]
+        },
+        "model_sha256": "f51e25d85cf05b17b11c5b1385b3a504df537eb75dd8f74179e9a7dca512899a"
+      },
+      "autoencoder": {
+        "n_expert_clips": 13,
+        "fraction_rule": {
+          "theta_clip": 0.2121,
+          "flagged_clips": 13,
+          "clip_fpr": 1.0,
+          "clopper_pearson_ci95": [
+            0.7529,
+            1.0
+          ]
+        },
+        "min_count_rule": {
+          "m_min": 3,
+          "flagged_clips": 11,
+          "clip_fpr": 0.8462,
+          "clopper_pearson_ci95": [
+            0.5455,
+            0.9808
+          ]
+        },
+        "model_sha256": "607afe0e589216b3c93199c8b8e959777939d385e244552298acba1b8edfccb7"
+      }
+    }
+  },
+  "round_start_audit": {
+    "windows_2s_by_domain": {
+      "csgo_competitive": {
+        "is_round_segmented_domain": true,
+        "semantics_note": "Each clip is a discrete competitive round starting at round onset (freeze-time / spawn exit).",
+        "total_windows": 7296,
+        "t_lt_3s_count": 53,
+        "t_lt_3s_pct": 0.73,
+        "by_split": {
+          "test": {
+            "total_windows": 1037,
+            "t_lt_3s_count": 7,
+            "t_lt_3s_pct": 0.68
+          },
+          "train": {
+            "total_windows": 3682,
+            "t_lt_3s_count": 24,
+            "t_lt_3s_pct": 0.65
+          },
+          "val": {
+            "total_windows": 2577,
+            "t_lt_3s_count": 22,
+            "t_lt_3s_pct": 0.85
+          }
+        }
+      },
+      "csgo_expert": {
+        "is_round_segmented_domain": false,
+        "semantics_note": "Clips are continuous capture segments or multi-minute aim sessions (t < 3s is recording-file start, not round freeze-time).",
+        "total_windows": 330,
+        "t_lt_3s_count": 17,
+        "t_lt_3s_pct": 5.15,
+        "by_split": {
+          "eval_only": {
+            "total_windows": 330,
+            "t_lt_3s_count": 17,
+            "t_lt_3s_pct": 5.15
+          }
+        }
+      },
+      "valorant": {
+        "is_round_segmented_domain": false,
+        "semantics_note": "Clips are continuous capture segments or multi-minute aim sessions (t < 3s is recording-file start, not round freeze-time).",
+        "total_windows": 1680,
+        "t_lt_3s_count": 284,
+        "t_lt_3s_pct": 16.9,
+        "by_split": {
+          "test": {
+            "total_windows": 823,
+            "t_lt_3s_count": 121,
+            "t_lt_3s_pct": 14.7
+          },
+          "train": {
+            "total_windows": 680,
+            "t_lt_3s_count": 127,
+            "t_lt_3s_pct": 18.68
+          },
+          "val": {
+            "total_windows": 177,
+            "t_lt_3s_count": 36,
+            "t_lt_3s_pct": 20.34
+          }
+        }
+      },
+      "teapearce": {
+        "is_round_segmented_domain": false,
+        "semantics_note": "Clips are continuous capture segments or multi-minute aim sessions (t < 3s is recording-file start, not round freeze-time).",
+        "total_windows": 2736,
+        "t_lt_3s_count": 132,
+        "t_lt_3s_pct": 4.82,
+        "by_split": {
+          "test": {
+            "total_windows": 485,
+            "t_lt_3s_count": 24,
+            "t_lt_3s_pct": 4.95
+          },
+          "train": {
+            "total_windows": 1826,
+            "t_lt_3s_count": 88,
+            "t_lt_3s_pct": 4.82
+          },
+          "val": {
+            "total_windows": 425,
+            "t_lt_3s_count": 20,
+            "t_lt_3s_pct": 4.71
+          }
+        }
+      }
+    },
+    "windows_4s_by_domain": {
+      "csgo_competitive": {
+        "total_windows": 3540,
+        "t_lt_3s_count": 15,
+        "t_lt_3s_pct": 0.42
+      },
+      "csgo_expert": {
+        "total_windows": 88,
+        "t_lt_3s_count": 7,
+        "t_lt_3s_pct": 7.95
+      },
+      "valorant": {
+        "total_windows": 797,
+        "t_lt_3s_count": 197,
+        "t_lt_3s_pct": 24.72
+      },
+      "teapearce": {
+        "total_windows": 1349,
+        "t_lt_3s_count": 90,
+        "t_lt_3s_pct": 6.67
+      }
+    },
+    "top20_clean_test_20feat_if": {
+      "csgo_competitive": {
+        "top20_t_lt_3s_count": 2,
+        "top20_t_lt_3s_frac": 0.1,
+        "top20_t_lt_3s_pct": 10.0,
+        "test_split_base_rate_pct": 0.68,
+        "enrichment_ratio": 14.81,
+        "top20_t_lt_3s_windows": [
+          {
+            "rank": 5,
+            "source_stem": "g151-n-20220402174753329929803_de_dust2_round4_t_tick_23746_28669_player_76561198351739380",
+            "window_start_s": 0.031,
+            "score": 0.6907
+          },
+          {
+            "rank": 16,
+            "source_stem": "g151-n-20220402174753329929803_de_dust2_round11_t_tick_73011_81014_player_76561199050197969",
+            "window_start_s": 0.031,
+            "score": 0.6427
+          }
+        ]
+      },
+      "valorant": {
+        "top20_t_lt_3s_count": 5,
+        "top20_t_lt_3s_frac": 0.25,
+        "top20_t_lt_3s_pct": 25.0,
+        "test_split_base_rate_pct": 14.7,
+        "enrichment_ratio": 1.7,
+        "top20_t_lt_3s_windows": [
+          {
+            "rank": 1,
+            "source_stem": "clip_2_1768096231873",
+            "window_start_s": 2.017,
+            "score": 0.7402
+          },
+          {
+            "rank": 6,
+            "source_stem": "clip_21_1768093766568",
+            "window_start_s": 2.017,
+            "score": 0.6632
+          },
+          {
+            "rank": 8,
+            "source_stem": "clip_3_1768096276278",
+            "window_start_s": 2.017,
+            "score": 0.6532
+          },
+          {
+            "rank": 14,
+            "source_stem": "clip_4_1768096341043",
+            "window_start_s": 2.017,
+            "score": 0.6265
+          },
+          {
+            "rank": 15,
+            "source_stem": "clip_38_1768094976774",
+            "window_start_s": 1.017,
+            "score": 0.6254
+          }
+        ]
+      },
+      "teapearce": {
+        "top20_t_lt_3s_count": 2,
+        "top20_t_lt_3s_frac": 0.1,
+        "top20_t_lt_3s_pct": 10.0,
+        "test_split_base_rate_pct": 4.95,
+        "enrichment_ratio": 2.02,
+        "top20_t_lt_3s_windows": [
+          {
+            "rank": 1,
+            "source_stem": "hdf5_aim_july2021_expert_42",
+            "window_start_s": 0.062,
+            "score": 0.6124
+          },
+          {
+            "rank": 6,
+            "source_stem": "hdf5_aim_july2021_expert_45",
+            "window_start_s": 2.062,
+            "score": 0.5613
+          }
+        ]
+      }
+    }
+  }
+}

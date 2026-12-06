@@ -1,0 +1,176 @@
+{
+  "timestamp": "2026-12-02T09:00:04.871140",
+  "elapsed_seconds": 13.33,
+  "channels": [
+    "ang_vel_x_deg_s",
+    "ang_vel_y_deg_s",
+    "ang_vel_mag_deg_s",
+    "moving_mask"
+  ],
+  "forbidden_channels_excluded": [
+    "fps",
+    "dt",
+    "delta_frames",
+    "container_fps",
+    "effective_fps",
+    "cadence",
+    "clip_zscore_vel",
+    "clip_zscore_dx",
+    "clip_zscore_dy",
+    "target_presence_share",
+    "norm_target_dist",
+    "nominal_target_ang_deg",
+    "target_ang_speed_present"
+  ],
+  "dedup_rule": "Remove stored-flow active-bracketed capture duplicates at ANY fraction; keep near-static frames; rescale angular velocity by true delta_frames / fps.",
+  "redecode_used": false,
+  "redecode_justification": "Validated r_x=0.999975, r_y=0.999471 (MAE=0.030 deg/s) between stored_flow/delta_frames and direct unique-frame re-decode on expert_1654766145.",
+  "artifacts": {
+    "2s_30hz": {
+      "tag": "2s_30hz",
+      "npz_path": "C:\\AI Projects\\Nocturnum\\data\\derived\\sequences\\sequences_2s_30hz.npz",
+      "meta_path": "C:\\AI Projects\\Nocturnum\\data\\derived\\sequences\\meta_2s_30hz.parquet",
+      "shape": [
+        12042,
+        60,
+        4
+      ],
+      "target_hz": 30.0,
+      "window_duration_s": 2.0,
+      "channels": [
+        "ang_vel_x_deg_s",
+        "ang_vel_y_deg_s",
+        "ang_vel_mag_deg_s",
+        "moving_mask"
+      ],
+      "n_windows": 12042,
+      "by_domain": {
+        "csgo_competitive": 7296,
+        "teapearce": 2736,
+        "valorant": 1680,
+        "csgo_expert": 330
+      },
+      "npz_sha256": "54adb36faa3dabff21ce507031f07a35b0325879639b694c19826adca0baee05"
+    },
+    "4s_30hz": {
+      "tag": "4s_30hz",
+      "npz_path": "C:\\AI Projects\\Nocturnum\\data\\derived\\sequences\\sequences_4s_30hz.npz",
+      "meta_path": "C:\\AI Projects\\Nocturnum\\data\\derived\\sequences\\meta_4s_30hz.parquet",
+      "shape": [
+        5774,
+        120,
+        4
+      ],
+      "target_hz": 30.0,
+      "window_duration_s": 4.0,
+      "channels": [
+        "ang_vel_x_deg_s",
+        "ang_vel_y_deg_s",
+        "ang_vel_mag_deg_s",
+        "moving_mask"
+      ],
+      "n_windows": 5774,
+      "by_domain": {
+        "csgo_competitive": 3540,
+        "teapearce": 1349,
+        "valorant": 797,
+        "csgo_expert": 88
+      },
+      "npz_sha256": "4a283cb18df37218fb86907b2111e20179836ee151b166e3f8c08d420f89ca2b"
+    },
+    "2s_16hz": {
+      "tag": "2s_16hz",
+      "npz_path": "C:\\AI Projects\\Nocturnum\\data\\derived\\sequences\\sequences_2s_16hz.npz",
+      "meta_path": "C:\\AI Projects\\Nocturnum\\data\\derived\\sequences\\meta_2s_16hz.parquet",
+      "shape": [
+        12042,
+        32,
+        4
+      ],
+      "target_hz": 16.0,
+      "window_duration_s": 2.0,
+      "channels": [
+        "ang_vel_x_deg_s",
+        "ang_vel_y_deg_s",
+        "ang_vel_mag_deg_s",
+        "moving_mask"
+      ],
+      "n_windows": 12042,
+      "by_domain": {
+        "csgo_competitive": 7296,
+        "teapearce": 2736,
+        "valorant": 1680,
+        "csgo_expert": 330
+      },
+      "npz_sha256": "88b93964dd4e92f5eca885bb099d7fe43d69e22fdcb4da238c9899c0fd2036c8"
+    },
+    "csgo_expert_dedup_windows_2s": {
+      "path": "C:\\AI Projects\\Nocturnum\\data\\derived\\sequences\\csgo_expert_dedup_windows_2s.parquet",
+      "rows": 330
+    }
+  },
+  "effective_unique_fps_by_clean_domain": {
+    "csgo_competitive": {
+      "n_clips_in_windows": 287,
+      "container_fps": 32.0,
+      "capture_dup_frac_median": 0.0333,
+      "capture_dup_frac_mean": 0.03,
+      "capture_dup_frac_max": 0.0556,
+      "effective_unique_fps_median": 30.93,
+      "effective_unique_fps_mean": 31.04,
+      "effective_unique_fps_min": 30.22,
+      "effective_unique_fps_max": 32.0
+    },
+    "csgo_expert": {
+      "n_clips_in_windows": 13,
+      "container_fps": 32.0,
+      "capture_dup_frac_median": 0.4338,
+      "capture_dup_frac_mean": 0.4378,
+      "capture_dup_frac_max": 0.4826,
+      "effective_unique_fps_median": 18.12,
+      "effective_unique_fps_mean": 17.99,
+      "effective_unique_fps_min": 16.56,
+      "effective_unique_fps_max": 19.57
+    },
+    "teapearce": {
+      "n_clips_in_windows": 45,
+      "container_fps": 16.0,
+      "capture_dup_frac_median": 0.017,
+      "capture_dup_frac_mean": 0.018,
+      "capture_dup_frac_max": 0.039,
+      "effective_unique_fps_median": 15.73,
+      "effective_unique_fps_mean": 15.71,
+      "effective_unique_fps_min": 15.38,
+      "effective_unique_fps_max": 15.89
+    },
+    "valorant": {
+      "n_clips_in_windows": 123,
+      "container_fps": 60.0,
+      "capture_dup_frac_median": 0.0051,
+      "capture_dup_frac_mean": 0.0163,
+      "capture_dup_frac_max": 0.4,
+      "effective_unique_fps_median": 59.69,
+      "effective_unique_fps_mean": 59.02,
+      "effective_unique_fps_min": 36.0,
+      "effective_unique_fps_max": 60.0
+    }
+  },
+  "frozen_file_hash_check": {
+    "configs/week6_frozen.yaml": {
+      "sha256": "bc9f87e6bccafcd47cff72cf99849a9e0fbb226fdb2e4f2a3b0f29aa4d65dcf8",
+      "unchanged": true
+    },
+    "data/derived/models/week6/models_manifest.json": {
+      "sha256": "4b3993e52e978abfe00514490280c1e8d973432d9b088c03f09b0ba8a0b0b65f",
+      "unchanged": true
+    },
+    "data/derived/windows/windows_2s.parquet": {
+      "sha256": "ff56c5006d469a7dbc2d960ec7c89526c2df6b1ef471e6f5c5f8e654dde3be96",
+      "unchanged": true
+    },
+    "data/derived/windows/windows_4s.parquet": {
+      "sha256": "899dd93288bb0afe83bb94c27638b21108ae196d1b294c84752c61e992795586",
+      "unchanged": true
+    }
+  }
+}

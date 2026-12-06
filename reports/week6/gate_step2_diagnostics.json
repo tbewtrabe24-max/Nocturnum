@@ -1,0 +1,1279 @@
+{
+  "timestamp": "2026-12-01T11:22:48.842814",
+  "cheat_csv_sha256_verified_untouched": "4c50b55fb1aab07720031b4bff339ada6a3ff97f73ab46f165803905b2f74ef5",
+  "backup_csv_created": "C:\\AI Projects\\Nocturnum\\data\\cheat_clips\\cheat_clip_provenance.backup_20261201_111955.csv",
+  "clean_provenance_csv": "C:\\AI Projects\\Nocturnum\\data\\clean_clips\\clean_clip_provenance.csv",
+  "derived_source_groups_csv": "C:\\AI Projects\\Nocturnum\\data\\derived\\windows_clean_controls\\cheat_source_groups_derived.csv",
+  "validator_results": {
+    "cheat_clip_provenance": {
+      "status": "PASS",
+      "schema_type": "standard",
+      "csv_path": "C:\\AI Projects\\Nocturnum\\data\\cheat_clips\\cheat_clip_provenance.csv",
+      "total_rows": 21,
+      "rows_count": 21,
+      "games_breakdown": {
+        "csgo": 11,
+        "valorant": 10
+      },
+      "by_game": {
+        "csgo": 11,
+        "valorant": 10
+      },
+      "labels_breakdown": {
+        "cheat": 21
+      },
+      "by_label": {
+        "cheat": 21
+      },
+      "errors": [],
+      "warnings": [
+        "Columns awaiting user annotation (100% empty): ['upload_date', 'cheat_strength', 'label_evidence', 'menu_or_overlay_visible', 'esp_visible', 'map_or_mode', 'permission_or_terms_note', 'notes']",
+        "Columns partially filled: ['claimed_cheat_type']",
+        "Gate status is NOT MET (Condition a: NOT MET, Condition b: NOT MET)."
+      ],
+      "human_fill_stats": {
+        "source_platform": "21/21",
+        "source_url": "21/21",
+        "creator_channel": "21/21",
+        "upload_date": "0/21",
+        "claimed_cheat_type": "20/21",
+        "cheat_strength": "0/21",
+        "label_evidence": "0/21",
+        "menu_or_overlay_visible": "0/21",
+        "esp_visible": "0/21",
+        "map_or_mode": "0/21",
+        "permission_or_terms_note": "0/21",
+        "notes": "0/21"
+      },
+      "empty_human_columns": [
+        "upload_date",
+        "cheat_strength",
+        "label_evidence",
+        "menu_or_overlay_visible",
+        "esp_visible",
+        "map_or_mode",
+        "permission_or_terms_note",
+        "notes"
+      ],
+      "gate_condition_a": "NOT MET",
+      "gate_condition_b": "NOT MET",
+      "gate_status": "NOT MET",
+      "condition_a_reasons": [
+        "csgo: found 0 independent clean_same_source creator group(s), require >= 2 (clean_external does not satisfy gate).",
+        "csgo: cheat creator(s) missing clean_same_source clips: ['Gaming Flavorz', 'SanjiVins0', 'Varizio']",
+        "valorant: found 0 independent clean_same_source creator group(s), require >= 2 (clean_external does not satisfy gate).",
+        "valorant: cheat creator(s) missing clean_same_source clips: ['Díganme mi LIC 💎', 'Nurat', 'SysInfo Software', 'VOIDWIN', 'afuwin', 'duiorawcheese', 'frozenwatermelon', '摄影师骥彬在京都']"
+      ],
+      "condition_b_reasons": [
+        "cheat_csgo_01: creator_channel 'cs2tracker' repeats generic source_platform 'cs2tracker'; use actual creator or explicit 'unknown_cs2tracker'",
+        "cheat_csgo_02: creator_channel 'cs2tracker' repeats generic source_platform 'cs2tracker'; use actual creator or explicit 'unknown_cs2tracker'"
+      ]
+    },
+    "clean_clip_provenance": {
+      "status": "PASS",
+      "schema_type": "clean_external",
+      "csv_path": "C:\\AI Projects\\Nocturnum\\data\\clean_clips\\clean_clip_provenance.csv",
+      "total_rows": 20,
+      "rows_count": 20,
+      "games_breakdown": {
+        "csgo": 10,
+        "valorant": 10
+      },
+      "by_game": {
+        "csgo": 10,
+        "valorant": 10
+      },
+      "labels_breakdown": {
+        "clean_external": 20
+      },
+      "by_label": {
+        "clean_external": 20
+      },
+      "errors": [],
+      "warnings": [
+        "Columns awaiting user annotation (100% empty): ['source_url', 'creator_channel']",
+        "Gate status is NOT MET (Condition a: NOT MET, Condition b: NOT MET)."
+      ],
+      "human_fill_stats": {
+        "source_url": "0/20",
+        "creator_channel": "0/20",
+        "notes": "20/20"
+      },
+      "empty_human_columns": [
+        "source_url",
+        "creator_channel"
+      ],
+      "gate_condition_a": "NOT MET",
+      "gate_condition_b": "NOT MET",
+      "gate_status": "NOT MET",
+      "condition_a_reasons": [
+        "No 'cheat' rows present to evaluate same-source pairing."
+      ],
+      "condition_b_reasons": [
+        "clean_ext_csgo_01: empty creator_channel",
+        "clean_ext_csgo_02: empty creator_channel",
+        "clean_ext_csgo_03: empty creator_channel",
+        "clean_ext_csgo_04: empty creator_channel",
+        "clean_ext_csgo_05: empty creator_channel",
+        "clean_ext_csgo_06: empty creator_channel",
+        "clean_ext_csgo_07: empty creator_channel",
+        "clean_ext_csgo_08: empty creator_channel",
+        "clean_ext_csgo_09: empty creator_channel",
+        "clean_ext_csgo_10: empty creator_channel",
+        "clean_ext_valorant_01: empty creator_channel",
+        "clean_ext_valorant_02: empty creator_channel",
+        "clean_ext_valorant_03: empty creator_channel",
+        "clean_ext_valorant_04: empty creator_channel",
+        "clean_ext_valorant_05: empty creator_channel",
+        "clean_ext_valorant_06: empty creator_channel",
+        "clean_ext_valorant_07: empty creator_channel",
+        "clean_ext_valorant_08: empty creator_channel",
+        "clean_ext_valorant_09: empty creator_channel",
+        "clean_ext_valorant_10: empty creator_channel"
+      ]
+    }
+  },
+  "source_group_summary": {
+    "flush_shared_source_group": "Gaming Flavorz",
+    "csgo_excl_cs2_groups": [
+      "Gaming Flavorz",
+      "Varizio",
+      "cs2tracker"
+    ],
+    "cs2_exploratory_groups": [
+      "SanjiVins0"
+    ],
+    "valorant_groups": [
+      "Díganme mi LIC 💎",
+      "Nurat",
+      "SysInfo Software",
+      "VOIDWIN",
+      "afuwin",
+      "duiorawcheese",
+      "frozenwatermelon",
+      "摄影师骥彬在京都"
+    ],
+    "group_basis_counts": {
+      "creator": 21,
+      "url_proxy": 0,
+      "clip": 0
+    },
+    "rows": [
+      {
+        "clip_id": "cheat_csgo_01",
+        "game": "csgo",
+        "effective_domain": "csgo",
+        "label": "cheat",
+        "creator_channel": "cs2tracker",
+        "source_url": "https://cs2tracker.gg/overwatch",
+        "source_group": "cs2tracker",
+        "group_basis": "creator",
+        "local_filename": "plt-cl-ev-27f899cddaa8_720.mp4",
+        "caveat": "creator_channel equals generic platform 'cs2tracker' (not an individual creator or unknown_*)"
+      },
+      {
+        "clip_id": "cheat_csgo_02",
+        "game": "csgo",
+        "effective_domain": "csgo",
+        "label": "cheat",
+        "creator_channel": "cs2tracker",
+        "source_url": "https://cs2tracker.gg/overwatch",
+        "source_group": "cs2tracker",
+        "group_basis": "creator",
+        "local_filename": "plt-cl-ev-bfefd19a8b5a_720.mp4",
+        "caveat": "creator_channel equals generic platform 'cs2tracker' (not an individual creator or unknown_*)"
+      },
+      {
+        "clip_id": "cheat_csgo_03",
+        "game": "csgo",
+        "effective_domain": "csgo",
+        "label": "cheat",
+        "creator_channel": "Varizio",
+        "source_url": "https://www.youtube.com/watch?v=ynXU4KaAYPs",
+        "source_group": "Varizio",
+        "group_basis": "creator",
+        "local_filename": "Probably-The-Worst-SnapYT.App.mp4",
+        "caveat": ""
+      },
+      {
+        "clip_id": "cheat_csgo_04",
+        "game": "csgo",
+        "effective_domain": "cs2_exploratory",
+        "label": "cheat",
+        "creator_channel": "SanjiVins0",
+        "source_url": "https://www.reddit.com/r/VACsucks/comments/1rf7jo2/im_really_fed_up_with_this_situation_now_the_only/",
+        "source_group": "SanjiVins0",
+        "group_basis": "creator",
+        "local_filename": "redvid_io_i_m_really_fed_up_with_this_situation_now_the_only_reason_i_m_sharing_this_is_because_things_need_to.mp4",
+        "caveat": ""
+      },
+      {
+        "clip_id": "cheat_valorant_01",
+        "game": "valorant",
+        "effective_domain": "valorant",
+        "label": "cheat",
+        "creator_channel": "frozenwatermelon",
+        "source_url": "https://www.youtube.com/watch?v=Usxlq9JZ0pc",
+        "source_group": "frozenwatermelon",
+        "group_basis": "creator",
+        "local_filename": "Best-free-valorant-SnapYT.App.mp4",
+        "caveat": ""
+      },
+      {
+        "clip_id": "cheat_valorant_02",
+        "game": "valorant",
+        "effective_domain": "valorant",
+        "label": "cheat",
+        "creator_channel": "duiorawcheese",
+        "source_url": "https://www.youtube.com/watch?v=mY2CfaGeUxU",
+        "source_group": "duiorawcheese",
+        "group_basis": "creator",
+        "local_filename": "Free-Valorant-Undetected-SnapYT.App.mp4",
+        "caveat": ""
+      },
+      {
+        "clip_id": "cheat_valorant_03",
+        "game": "valorant",
+        "effective_domain": "valorant",
+        "label": "cheat",
+        "creator_channel": "frozenwatermelon",
+        "source_url": "https://www.youtube.com/watch?v=aHDlq3wjCX8",
+        "source_group": "frozenwatermelon",
+        "group_basis": "creator",
+        "local_filename": "POV-You-use-SnapYT.App.mp4",
+        "caveat": ""
+      },
+      {
+        "clip_id": "cheat_valorant_04",
+        "game": "valorant",
+        "effective_domain": "valorant",
+        "label": "cheat",
+        "creator_channel": "VOIDWIN",
+        "source_url": "https://www.youtube.com/watch?v=uq-0dfIaYnE",
+        "source_group": "VOIDWIN",
+        "group_basis": "creator",
+        "local_filename": "RAGE-CHEATING-in-SnapYT.App.mp4",
+        "caveat": ""
+      },
+      {
+        "clip_id": "cheat_valorant_05",
+        "game": "valorant",
+        "effective_domain": "valorant",
+        "label": "cheat",
+        "creator_channel": "SysInfo Software",
+        "source_url": "https://www.youtube.com/watch?v=SKWdSQhVSxE",
+        "source_group": "SysInfo Software",
+        "group_basis": "creator",
+        "local_filename": "SysInfo-Private-SnapYT.App.mp4",
+        "caveat": ""
+      },
+      {
+        "clip_id": "cheat_valorant_06",
+        "game": "valorant",
+        "effective_domain": "valorant",
+        "label": "cheat",
+        "creator_channel": "afuwin",
+        "source_url": "https://www.youtube.com/watch?v=SGJanGxxF8w",
+        "source_group": "afuwin",
+        "group_basis": "creator",
+        "local_filename": "TERRORIZING-VALORANT-LOBBYS-SnapYT.App.mp4",
+        "caveat": ""
+      },
+      {
+        "clip_id": "cheat_valorant_07",
+        "game": "valorant",
+        "effective_domain": "valorant",
+        "label": "cheat",
+        "creator_channel": "摄影师骥彬在京都",
+        "source_url": "https://www.youtube.com/watch?v=L5yAWYM3Jf0",
+        "source_group": "摄影师骥彬在京都",
+        "group_basis": "creator",
+        "local_filename": "Valorant-Cheat-SnapYT.App.mp4",
+        "caveat": ""
+      },
+      {
+        "clip_id": "cheat_valorant_08",
+        "game": "valorant",
+        "effective_domain": "valorant",
+        "label": "cheat",
+        "creator_channel": "Díganme mi LIC 💎",
+        "source_url": "https://www.youtube.com/watch?v=x2rRr7v9Dzc",
+        "source_group": "Díganme mi LIC 💎",
+        "group_basis": "creator",
+        "local_filename": "VALORANT-Cheats-Showcase-SnapYT.App.mp4",
+        "caveat": ""
+      },
+      {
+        "clip_id": "cheat_valorant_09",
+        "game": "valorant",
+        "effective_domain": "valorant",
+        "label": "cheat",
+        "creator_channel": "Nurat",
+        "source_url": "https://www.youtube.com/watch?v=vPXifqgQqn0",
+        "source_group": "Nurat",
+        "group_basis": "creator",
+        "local_filename": "Valorant-Cheats-SnapYT.App.mp4",
+        "caveat": ""
+      },
+      {
+        "clip_id": "cheat_valorant_10",
+        "game": "valorant",
+        "effective_domain": "valorant",
+        "label": "cheat",
+        "creator_channel": "duiorawcheese",
+        "source_url": "https://www.youtube.com/watch?v=LQaC5TjN9KQ",
+        "source_group": "duiorawcheese",
+        "group_basis": "creator",
+        "local_filename": "Valorant-Rage-Cheat-SnapYT.App.mp4",
+        "caveat": ""
+      },
+      {
+        "clip_id": "cheat_csgo_05",
+        "game": "csgo",
+        "effective_domain": "csgo",
+        "label": "cheat",
+        "creator_channel": "Gaming Flavorz",
+        "source_url": "https://www.youtube.com/watch?v=3ivg948oXGw",
+        "source_group": "Gaming Flavorz",
+        "group_basis": "creator",
+        "local_filename": "flush1.mp4",
+        "caveat": ""
+      },
+      {
+        "clip_id": "cheat_csgo_06",
+        "game": "csgo",
+        "effective_domain": "csgo",
+        "label": "cheat",
+        "creator_channel": "Gaming Flavorz",
+        "source_url": "https://www.youtube.com/watch?v=3ivg948oXGw",
+        "source_group": "Gaming Flavorz",
+        "group_basis": "creator",
+        "local_filename": "flush2.mp4",
+        "caveat": ""
+      },
+      {
+        "clip_id": "cheat_csgo_07",
+        "game": "csgo",
+        "effective_domain": "csgo",
+        "label": "cheat",
+        "creator_channel": "Gaming Flavorz",
+        "source_url": "https://www.youtube.com/watch?v=3ivg948oXGw",
+        "source_group": "Gaming Flavorz",
+        "group_basis": "creator",
+        "local_filename": "flush3.mp4",
+        "caveat": ""
+      },
+      {
+        "clip_id": "cheat_csgo_08",
+        "game": "csgo",
+        "effective_domain": "csgo",
+        "label": "cheat",
+        "creator_channel": "Gaming Flavorz",
+        "source_url": "https://www.youtube.com/watch?v=3ivg948oXGw",
+        "source_group": "Gaming Flavorz",
+        "group_basis": "creator",
+        "local_filename": "flush4.mp4",
+        "caveat": ""
+      },
+      {
+        "clip_id": "cheat_csgo_09",
+        "game": "csgo",
+        "effective_domain": "csgo",
+        "label": "cheat",
+        "creator_channel": "Gaming Flavorz",
+        "source_url": "https://www.youtube.com/watch?v=3ivg948oXGw",
+        "source_group": "Gaming Flavorz",
+        "group_basis": "creator",
+        "local_filename": "flush5.mp4",
+        "caveat": ""
+      },
+      {
+        "clip_id": "cheat_csgo_10",
+        "game": "csgo",
+        "effective_domain": "csgo",
+        "label": "cheat",
+        "creator_channel": "Gaming Flavorz",
+        "source_url": "https://www.youtube.com/watch?v=3ivg948oXGw",
+        "source_group": "Gaming Flavorz",
+        "group_basis": "creator",
+        "local_filename": "flush6.mp4",
+        "caveat": ""
+      },
+      {
+        "clip_id": "cheat_csgo_11",
+        "game": "csgo",
+        "effective_domain": "csgo",
+        "label": "cheat",
+        "creator_channel": "Gaming Flavorz",
+        "source_url": "https://www.youtube.com/watch?v=3ivg948oXGw",
+        "source_group": "Gaming Flavorz",
+        "group_basis": "creator",
+        "local_filename": "flush7.mp4",
+        "caveat": ""
+      }
+    ]
+  },
+  "candidate_clean_full_clip_dup_audit": {
+    "clean_ext_csgo_01": {
+      "resolution": "1280x720",
+      "width": 1280,
+      "height": 720,
+      "fps": 59.94,
+      "frame_count": 1259,
+      "duration_s": 21.004,
+      "bitrate_kbps": 7538.7,
+      "full_clip_dup_frac_lt_0_5": 0.0429,
+      "needs_collapse_over_10pct": false
+    },
+    "clean_ext_csgo_02": {
+      "resolution": "1280x720",
+      "width": 1280,
+      "height": 720,
+      "fps": 59.94,
+      "frame_count": 1498,
+      "duration_s": 24.992,
+      "bitrate_kbps": 5486.2,
+      "full_clip_dup_frac_lt_0_5": 0.0354,
+      "needs_collapse_over_10pct": false
+    },
+    "clean_ext_csgo_03": {
+      "resolution": "1280x720",
+      "width": 1280,
+      "height": 720,
+      "fps": 59.94,
+      "frame_count": 1679,
+      "duration_s": 28.011,
+      "bitrate_kbps": 7713.1,
+      "full_clip_dup_frac_lt_0_5": 0.0268,
+      "needs_collapse_over_10pct": false
+    },
+    "clean_ext_csgo_04": {
+      "resolution": "1280x720",
+      "width": 1280,
+      "height": 720,
+      "fps": 59.94,
+      "frame_count": 2037,
+      "duration_s": 33.984,
+      "bitrate_kbps": 6437.0,
+      "full_clip_dup_frac_lt_0_5": 0.0285,
+      "needs_collapse_over_10pct": false
+    },
+    "clean_ext_csgo_05": {
+      "resolution": "1280x720",
+      "width": 1280,
+      "height": 720,
+      "fps": 59.94,
+      "frame_count": 1258,
+      "duration_s": 20.988,
+      "bitrate_kbps": 9322.4,
+      "full_clip_dup_frac_lt_0_5": 0.0,
+      "needs_collapse_over_10pct": false
+    },
+    "clean_ext_csgo_06": {
+      "resolution": "1280x720",
+      "width": 1280,
+      "height": 720,
+      "fps": 59.94,
+      "frame_count": 1919,
+      "duration_s": 32.015,
+      "bitrate_kbps": 8392.4,
+      "full_clip_dup_frac_lt_0_5": 0.0,
+      "needs_collapse_over_10pct": false
+    },
+    "clean_ext_csgo_07": {
+      "resolution": "1280x720",
+      "width": 1280,
+      "height": 720,
+      "fps": 59.94,
+      "frame_count": 1259,
+      "duration_s": 21.004,
+      "bitrate_kbps": 9167.7,
+      "full_clip_dup_frac_lt_0_5": 0.0,
+      "needs_collapse_over_10pct": false
+    },
+    "clean_ext_csgo_08": {
+      "resolution": "1280x720",
+      "width": 1280,
+      "height": 720,
+      "fps": 59.94,
+      "frame_count": 1918,
+      "duration_s": 31.999,
+      "bitrate_kbps": 7839.2,
+      "full_clip_dup_frac_lt_0_5": 0.0,
+      "needs_collapse_over_10pct": false
+    },
+    "clean_ext_csgo_09": {
+      "resolution": "1280x720",
+      "width": 1280,
+      "height": 720,
+      "fps": 59.94,
+      "frame_count": 2037,
+      "duration_s": 33.984,
+      "bitrate_kbps": 7654.7,
+      "full_clip_dup_frac_lt_0_5": 0.0437,
+      "needs_collapse_over_10pct": false
+    },
+    "clean_ext_csgo_10": {
+      "resolution": "1280x720",
+      "width": 1280,
+      "height": 720,
+      "fps": 59.94,
+      "frame_count": 1498,
+      "duration_s": 24.992,
+      "bitrate_kbps": 7700.2,
+      "full_clip_dup_frac_lt_0_5": 0.002,
+      "needs_collapse_over_10pct": false
+    },
+    "clean_ext_valorant_01": {
+      "resolution": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frame_count": 1020,
+      "duration_s": 17.0,
+      "bitrate_kbps": 9336.8,
+      "full_clip_dup_frac_lt_0_5": 0.0383,
+      "needs_collapse_over_10pct": false
+    },
+    "clean_ext_valorant_02": {
+      "resolution": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frame_count": 1620,
+      "duration_s": 27.0,
+      "bitrate_kbps": 11188.4,
+      "full_clip_dup_frac_lt_0_5": 0.0198,
+      "needs_collapse_over_10pct": false
+    },
+    "clean_ext_valorant_03": {
+      "resolution": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frame_count": 1140,
+      "duration_s": 19.0,
+      "bitrate_kbps": 10929.9,
+      "full_clip_dup_frac_lt_0_5": 0.0,
+      "needs_collapse_over_10pct": false
+    },
+    "clean_ext_valorant_04": {
+      "resolution": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frame_count": 1020,
+      "duration_s": 17.0,
+      "bitrate_kbps": 10856.8,
+      "full_clip_dup_frac_lt_0_5": 0.001,
+      "needs_collapse_over_10pct": false
+    },
+    "clean_ext_valorant_05": {
+      "resolution": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frame_count": 720,
+      "duration_s": 12.0,
+      "bitrate_kbps": 9741.2,
+      "full_clip_dup_frac_lt_0_5": 0.0709,
+      "needs_collapse_over_10pct": false
+    },
+    "clean_ext_valorant_06": {
+      "resolution": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frame_count": 840,
+      "duration_s": 14.0,
+      "bitrate_kbps": 11136.1,
+      "full_clip_dup_frac_lt_0_5": 0.0,
+      "needs_collapse_over_10pct": false
+    },
+    "clean_ext_valorant_07": {
+      "resolution": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frame_count": 540,
+      "duration_s": 9.0,
+      "bitrate_kbps": 7581.7,
+      "full_clip_dup_frac_lt_0_5": 0.141,
+      "needs_collapse_over_10pct": true
+    },
+    "clean_ext_valorant_08": {
+      "resolution": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frame_count": 1320,
+      "duration_s": 22.0,
+      "bitrate_kbps": 7302.8,
+      "full_clip_dup_frac_lt_0_5": 0.0781,
+      "needs_collapse_over_10pct": false
+    },
+    "clean_ext_valorant_09": {
+      "resolution": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frame_count": 600,
+      "duration_s": 10.0,
+      "bitrate_kbps": 9572.5,
+      "full_clip_dup_frac_lt_0_5": 0.0167,
+      "needs_collapse_over_10pct": false
+    },
+    "clean_ext_valorant_10": {
+      "resolution": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "frame_count": 600,
+      "duration_s": 10.0,
+      "bitrate_kbps": 8579.2,
+      "full_clip_dup_frac_lt_0_5": 0.0785,
+      "needs_collapse_over_10pct": false
+    }
+  },
+  "nuisance_separability_diagnostic": {
+    "methodology_disclaimer": "CONFOUND SIZE DIAGNOSTIC ONLY: Uses container/encoding nuisance features exclusively (bitrate, resolution, duplicate-frame fraction, static optical-flow noise floor, container fps). Zero ML models trained; zero cheat-vs-clean detection metrics (no AUROC, FPR, or accuracy). With only 1 clean source group per game, group-aware CV is impossible on the clean side.",
+    "csgo_excl_cs2": {
+      "n_clean_clips": 10,
+      "n_clean_independent_groups": 1,
+      "clean_group_ids": [
+        "csgo_overpass_snapyt"
+      ],
+      "n_cheat_clips": 10,
+      "n_cheat_independent_groups": 3,
+      "cheat_group_ids": [
+        "Gaming Flavorz",
+        "Varizio",
+        "cs2tracker"
+      ],
+      "group_aware_cv_possible_on_clean_side": false,
+      "group_aware_cv_note": "IMPOSSIBLE on clean side: N_clean_groups = 1, so holding out one clean source group leaves 0 clean clips in either the reference or held-out split.",
+      "features": [
+        {
+          "feature": "bitrate_kbps",
+          "clean_n": 10,
+          "cheat_n": 10,
+          "clean_mean": 7725.16,
+          "clean_min_max": [
+            5486.2,
+            9322.4
+          ],
+          "cheat_mean": 2794.02,
+          "cheat_min_max": [
+            1576.7,
+            5865.2
+          ],
+          "ranges_disjoint": false,
+          "cohens_d": 3.103,
+          "cliffs_delta": 0.96,
+          "abs_cliffs_delta": 0.96,
+          "mann_whitney_two_sided_p": 0.00033,
+          "single_cutpoint_separated_clips": "19/20",
+          "single_cutpoint_value": 6151.1,
+          "single_cutpoint_direction": "clean > cutpoint"
+        },
+        {
+          "feature": "resolution_width_px",
+          "clean_n": 10,
+          "cheat_n": 10,
+          "clean_mean": 1280.0,
+          "clean_min_max": [
+            1280.0,
+            1280.0
+          ],
+          "cheat_mean": 1041.6,
+          "cheat_min_max": [
+            848.0,
+            1920.0
+          ],
+          "ranges_disjoint": false,
+          "cohens_d": 0.944,
+          "cliffs_delta": 0.6,
+          "abs_cliffs_delta": 0.6,
+          "mann_whitney_two_sided_p": 0.009673,
+          "single_cutpoint_separated_clips": "17/20",
+          "single_cutpoint_value": 1064.0,
+          "single_cutpoint_direction": "clean > cutpoint"
+        },
+        {
+          "feature": "resolution_height_px",
+          "clean_n": 10,
+          "cheat_n": 10,
+          "clean_mean": 720.0,
+          "clean_min_max": [
+            720.0,
+            720.0
+          ],
+          "cheat_mean": 586.6,
+          "cheat_min_max": [
+            478.0,
+            1080.0
+          ],
+          "ranges_disjoint": false,
+          "cohens_d": 0.941,
+          "cliffs_delta": 0.6,
+          "abs_cliffs_delta": 0.6,
+          "mann_whitney_two_sided_p": 0.009673,
+          "single_cutpoint_separated_clips": "17/20",
+          "single_cutpoint_value": 599.0,
+          "single_cutpoint_direction": "clean > cutpoint"
+        },
+        {
+          "feature": "resolution_megapixels",
+          "clean_n": 10,
+          "cheat_n": 10,
+          "clean_mean": 0.9216,
+          "clean_min_max": [
+            0.9216,
+            0.9216
+          ],
+          "cheat_mean": 0.67539,
+          "cheat_min_max": [
+            0.4053,
+            2.0736
+          ],
+          "ranges_disjoint": false,
+          "cohens_d": 0.649,
+          "cliffs_delta": 0.6,
+          "abs_cliffs_delta": 0.6,
+          "mann_whitney_two_sided_p": 0.009673,
+          "single_cutpoint_separated_clips": "17/20",
+          "single_cutpoint_value": 0.66345,
+          "single_cutpoint_direction": "clean > cutpoint"
+        },
+        {
+          "feature": "dup_frac_lt_0_5",
+          "clean_n": 10,
+          "cheat_n": 10,
+          "clean_mean": 0.01042,
+          "clean_min_max": [
+            0.0,
+            0.1042
+          ],
+          "cheat_mean": 0.33365,
+          "cheat_min_max": [
+            0.004,
+            0.6994
+          ],
+          "ranges_disjoint": false,
+          "cohens_d": -1.509,
+          "cliffs_delta": -0.92,
+          "abs_cliffs_delta": 0.92,
+          "mann_whitney_two_sided_p": 0.000309,
+          "single_cutpoint_separated_clips": "19/20",
+          "single_cutpoint_value": 0.002,
+          "single_cutpoint_direction": "clean < cutpoint"
+        },
+        {
+          "feature": "static_noise_floor_median",
+          "clean_n": 10,
+          "cheat_n": 10,
+          "clean_mean": 0.000175,
+          "clean_min_max": [
+            8e-06,
+            0.000286
+          ],
+          "cheat_mean": 0.000132,
+          "cheat_min_max": [
+            0.0,
+            0.000325
+          ],
+          "ranges_disjoint": false,
+          "cohens_d": 0.381,
+          "cliffs_delta": 0.19,
+          "abs_cliffs_delta": 0.19,
+          "mann_whitney_two_sided_p": 0.495968,
+          "single_cutpoint_separated_clips": "13/20",
+          "single_cutpoint_value": 1.9e-05,
+          "single_cutpoint_direction": "clean > cutpoint"
+        },
+        {
+          "feature": "fps",
+          "clean_n": 10,
+          "cheat_n": 10,
+          "clean_mean": 59.94,
+          "clean_min_max": [
+            59.94,
+            59.94
+          ],
+          "cheat_mean": 60.0,
+          "cheat_min_max": [
+            60.0,
+            60.0
+          ],
+          "ranges_disjoint": true,
+          "cohens_d": -Infinity,
+          "cliffs_delta": -1.0,
+          "abs_cliffs_delta": 1.0,
+          "mann_whitney_two_sided_p": 1.6e-05,
+          "single_cutpoint_separated_clips": "20/20",
+          "single_cutpoint_value": 59.97,
+          "single_cutpoint_direction": "clean < cutpoint"
+        }
+      ]
+    },
+    "valorant": {
+      "n_clean_clips": 10,
+      "n_clean_independent_groups": 1,
+      "clean_group_ids": [
+        "valorant_clean_single_recording"
+      ],
+      "n_cheat_clips": 10,
+      "n_cheat_independent_groups": 8,
+      "cheat_group_ids": [
+        "Díganme mi LIC 💎",
+        "Nurat",
+        "SysInfo Software",
+        "VOIDWIN",
+        "afuwin",
+        "duiorawcheese",
+        "frozenwatermelon",
+        "摄影师骥彬在京都"
+      ],
+      "group_aware_cv_possible_on_clean_side": false,
+      "group_aware_cv_note": "IMPOSSIBLE on clean side: N_clean_groups = 1, so holding out one clean source group leaves 0 clean clips in either the reference or held-out split.",
+      "features": [
+        {
+          "feature": "bitrate_kbps",
+          "clean_n": 10,
+          "cheat_n": 10,
+          "clean_mean": 9622.54,
+          "clean_min_max": [
+            7302.8,
+            11188.4
+          ],
+          "cheat_mean": 5190.58,
+          "cheat_min_max": [
+            3124.1,
+            6250.9
+          ],
+          "ranges_disjoint": true,
+          "cohens_d": 3.705,
+          "cliffs_delta": 1.0,
+          "abs_cliffs_delta": 1.0,
+          "mann_whitney_two_sided_p": 0.000183,
+          "single_cutpoint_separated_clips": "20/20",
+          "single_cutpoint_value": 6776.85,
+          "single_cutpoint_direction": "clean > cutpoint"
+        },
+        {
+          "feature": "resolution_width_px",
+          "clean_n": 10,
+          "cheat_n": 10,
+          "clean_mean": 1920.0,
+          "clean_min_max": [
+            1920.0,
+            1920.0
+          ],
+          "cheat_mean": 1856.0,
+          "cheat_min_max": [
+            1280.0,
+            1920.0
+          ],
+          "ranges_disjoint": false,
+          "cohens_d": 0.447,
+          "cliffs_delta": 0.1,
+          "abs_cliffs_delta": 0.1,
+          "mann_whitney_two_sided_p": 0.36812,
+          "single_cutpoint_separated_clips": "11/20",
+          "single_cutpoint_value": 1600.0,
+          "single_cutpoint_direction": "clean > cutpoint"
+        },
+        {
+          "feature": "resolution_height_px",
+          "clean_n": 10,
+          "cheat_n": 10,
+          "clean_mean": 1080.0,
+          "clean_min_max": [
+            1080.0,
+            1080.0
+          ],
+          "cheat_mean": 1044.0,
+          "cheat_min_max": [
+            720.0,
+            1080.0
+          ],
+          "ranges_disjoint": false,
+          "cohens_d": 0.447,
+          "cliffs_delta": 0.1,
+          "abs_cliffs_delta": 0.1,
+          "mann_whitney_two_sided_p": 0.36812,
+          "single_cutpoint_separated_clips": "11/20",
+          "single_cutpoint_value": 900.0,
+          "single_cutpoint_direction": "clean > cutpoint"
+        },
+        {
+          "feature": "resolution_megapixels",
+          "clean_n": 10,
+          "cheat_n": 10,
+          "clean_mean": 2.0736,
+          "clean_min_max": [
+            2.0736,
+            2.0736
+          ],
+          "cheat_mean": 1.9584,
+          "cheat_min_max": [
+            0.9216,
+            2.0736
+          ],
+          "ranges_disjoint": false,
+          "cohens_d": 0.447,
+          "cliffs_delta": 0.1,
+          "abs_cliffs_delta": 0.1,
+          "mann_whitney_two_sided_p": 0.36812,
+          "single_cutpoint_separated_clips": "11/20",
+          "single_cutpoint_value": 1.4976,
+          "single_cutpoint_direction": "clean > cutpoint"
+        },
+        {
+          "feature": "dup_frac_lt_0_5",
+          "clean_n": 10,
+          "cheat_n": 10,
+          "clean_mean": 0.0523,
+          "clean_min_max": [
+            0.0,
+            0.1523
+          ],
+          "cheat_mean": 0.07835,
+          "cheat_min_max": [
+            0.0,
+            0.3246
+          ],
+          "ranges_disjoint": false,
+          "cohens_d": -0.321,
+          "cliffs_delta": -0.12,
+          "abs_cliffs_delta": 0.12,
+          "mann_whitney_two_sided_p": 0.676204,
+          "single_cutpoint_separated_clips": "13/20",
+          "single_cutpoint_value": 0.1092,
+          "single_cutpoint_direction": "clean < cutpoint"
+        },
+        {
+          "feature": "static_noise_floor_median",
+          "clean_n": 10,
+          "cheat_n": 10,
+          "clean_mean": 0.000121,
+          "clean_min_max": [
+            5e-06,
+            0.000262
+          ],
+          "cheat_mean": 9.8e-05,
+          "cheat_min_max": [
+            0.0,
+            0.000264
+          ],
+          "ranges_disjoint": false,
+          "cohens_d": 0.25,
+          "cliffs_delta": 0.16,
+          "abs_cliffs_delta": 0.16,
+          "mann_whitney_two_sided_p": 0.570025,
+          "single_cutpoint_separated_clips": "13/20",
+          "single_cutpoint_value": 3e-06,
+          "single_cutpoint_direction": "clean > cutpoint"
+        },
+        {
+          "feature": "fps",
+          "clean_n": 10,
+          "cheat_n": 10,
+          "clean_mean": 60.0,
+          "clean_min_max": [
+            60.0,
+            60.0
+          ],
+          "cheat_mean": 59.944,
+          "cheat_min_max": [
+            59.44,
+            60.0
+          ],
+          "ranges_disjoint": false,
+          "cohens_d": 0.447,
+          "cliffs_delta": 0.1,
+          "abs_cliffs_delta": 0.1,
+          "mann_whitney_two_sided_p": 0.36812,
+          "single_cutpoint_separated_clips": "11/20",
+          "single_cutpoint_value": 59.72,
+          "single_cutpoint_direction": "clean > cutpoint"
+        }
+      ]
+    }
+  },
+  "label_evidence_audit": {
+    "total_cheat_clips": 21,
+    "stated_label_evidence_count": 0,
+    "missing_label_evidence_count": 21,
+    "missing_label_evidence_clip_ids": [
+      "cheat_csgo_01",
+      "cheat_csgo_02",
+      "cheat_csgo_03",
+      "cheat_csgo_04",
+      "cheat_valorant_01",
+      "cheat_valorant_02",
+      "cheat_valorant_03",
+      "cheat_valorant_04",
+      "cheat_valorant_05",
+      "cheat_valorant_06",
+      "cheat_valorant_07",
+      "cheat_valorant_08",
+      "cheat_valorant_09",
+      "cheat_valorant_10",
+      "cheat_csgo_05",
+      "cheat_csgo_06",
+      "cheat_csgo_07",
+      "cheat_csgo_08",
+      "cheat_csgo_09",
+      "cheat_csgo_10",
+      "cheat_csgo_11"
+    ],
+    "weak_evidence_flagged_clips": [
+      {
+        "clip_id": "cheat_csgo_01",
+        "game": "csgo",
+        "source_platform": "cs2tracker",
+        "creator_channel": "cs2tracker",
+        "source_url": "https://cs2tracker.gg/overwatch",
+        "claimed_cheat_type": "AimBot",
+        "label_evidence": "",
+        "flag": "WEAK_EVIDENCE",
+        "reason": "Generic Overwatch tracker URL (https://cs2tracker.gg/overwatch) without case-specific verdict permalink, no stated label_evidence, and platform name used as creator_channel."
+      },
+      {
+        "clip_id": "cheat_csgo_02",
+        "game": "csgo",
+        "source_platform": "cs2tracker",
+        "creator_channel": "cs2tracker",
+        "source_url": "https://cs2tracker.gg/overwatch",
+        "claimed_cheat_type": "AimBot",
+        "label_evidence": "",
+        "flag": "WEAK_EVIDENCE",
+        "reason": "Generic Overwatch tracker URL (https://cs2tracker.gg/overwatch) without case-specific verdict permalink, no stated label_evidence, and platform name used as creator_channel."
+      },
+      {
+        "clip_id": "cheat_csgo_04",
+        "game": "csgo",
+        "source_platform": "Reddit",
+        "creator_channel": "SanjiVins0",
+        "source_url": "https://www.reddit.com/r/VACsucks/comments/1rf7jo2/im_really_fed_up_with_this_situation_now_the_only/",
+        "claimed_cheat_type": "",
+        "label_evidence": "",
+        "flag": "WEAK_EVIDENCE",
+        "reason": "Third-party Reddit accusation/complaint post (r/VACsucks), empty claimed_cheat_type, empty label_evidence, no visible cheat UI/admission, and confirmed CS2 (Source 2) HUD."
+      }
+    ],
+    "per_clip_audit": [
+      {
+        "clip_id": "cheat_csgo_01",
+        "game": "csgo",
+        "source_platform": "cs2tracker",
+        "creator_channel": "cs2tracker",
+        "claimed_cheat_type": "AimBot",
+        "label_evidence_filled": false,
+        "label_evidence": "",
+        "evidence_tier": "WEAK_FLAGGED"
+      },
+      {
+        "clip_id": "cheat_csgo_02",
+        "game": "csgo",
+        "source_platform": "cs2tracker",
+        "creator_channel": "cs2tracker",
+        "claimed_cheat_type": "AimBot",
+        "label_evidence_filled": false,
+        "label_evidence": "",
+        "evidence_tier": "WEAK_FLAGGED"
+      },
+      {
+        "clip_id": "cheat_csgo_03",
+        "game": "csgo",
+        "source_platform": "Youtube",
+        "creator_channel": "Varizio",
+        "claimed_cheat_type": "ESP",
+        "label_evidence_filled": false,
+        "label_evidence": "",
+        "evidence_tier": "UNSTATED_IN_CSV"
+      },
+      {
+        "clip_id": "cheat_csgo_04",
+        "game": "csgo",
+        "source_platform": "Reddit",
+        "creator_channel": "SanjiVins0",
+        "claimed_cheat_type": "",
+        "label_evidence_filled": false,
+        "label_evidence": "",
+        "evidence_tier": "WEAK_FLAGGED"
+      },
+      {
+        "clip_id": "cheat_valorant_01",
+        "game": "valorant",
+        "source_platform": "Youtube",
+        "creator_channel": "frozenwatermelon",
+        "claimed_cheat_type": "ESP",
+        "label_evidence_filled": false,
+        "label_evidence": "",
+        "evidence_tier": "UNSTATED_IN_CSV"
+      },
+      {
+        "clip_id": "cheat_valorant_02",
+        "game": "valorant",
+        "source_platform": "Youtube",
+        "creator_channel": "duiorawcheese",
+        "claimed_cheat_type": "AimBot",
+        "label_evidence_filled": false,
+        "label_evidence": "",
+        "evidence_tier": "UNSTATED_IN_CSV"
+      },
+      {
+        "clip_id": "cheat_valorant_03",
+        "game": "valorant",
+        "source_platform": "Youtube",
+        "creator_channel": "frozenwatermelon",
+        "claimed_cheat_type": "AimBot",
+        "label_evidence_filled": false,
+        "label_evidence": "",
+        "evidence_tier": "UNSTATED_IN_CSV"
+      },
+      {
+        "clip_id": "cheat_valorant_04",
+        "game": "valorant",
+        "source_platform": "Youtube",
+        "creator_channel": "VOIDWIN",
+        "claimed_cheat_type": "AimBot",
+        "label_evidence_filled": false,
+        "label_evidence": "",
+        "evidence_tier": "UNSTATED_IN_CSV"
+      },
+      {
+        "clip_id": "cheat_valorant_05",
+        "game": "valorant",
+        "source_platform": "Youtube",
+        "creator_channel": "SysInfo Software",
+        "claimed_cheat_type": "Aimbot",
+        "label_evidence_filled": false,
+        "label_evidence": "",
+        "evidence_tier": "UNSTATED_IN_CSV"
+      },
+      {
+        "clip_id": "cheat_valorant_06",
+        "game": "valorant",
+        "source_platform": "Youtube",
+        "creator_channel": "afuwin",
+        "claimed_cheat_type": "AimBot",
+        "label_evidence_filled": false,
+        "label_evidence": "",
+        "evidence_tier": "UNSTATED_IN_CSV"
+      },
+      {
+        "clip_id": "cheat_valorant_07",
+        "game": "valorant",
+        "source_platform": "Youtube",
+        "creator_channel": "摄影师骥彬在京都",
+        "claimed_cheat_type": "AimBot + ESP",
+        "label_evidence_filled": false,
+        "label_evidence": "",
+        "evidence_tier": "UNSTATED_IN_CSV"
+      },
+      {
+        "clip_id": "cheat_valorant_08",
+        "game": "valorant",
+        "source_platform": "Youtube",
+        "creator_channel": "Díganme mi LIC 💎",
+        "claimed_cheat_type": "ESP",
+        "label_evidence_filled": false,
+        "label_evidence": "",
+        "evidence_tier": "UNSTATED_IN_CSV"
+      },
+      {
+        "clip_id": "cheat_valorant_09",
+        "game": "valorant",
+        "source_platform": "Youtube",
+        "creator_channel": "Nurat",
+        "claimed_cheat_type": "Aimbot + TriggerBot",
+        "label_evidence_filled": false,
+        "label_evidence": "",
+        "evidence_tier": "UNSTATED_IN_CSV"
+      },
+      {
+        "clip_id": "cheat_valorant_10",
+        "game": "valorant",
+        "source_platform": "Youtube",
+        "creator_channel": "duiorawcheese",
+        "claimed_cheat_type": "Aimbot + ESP",
+        "label_evidence_filled": false,
+        "label_evidence": "",
+        "evidence_tier": "UNSTATED_IN_CSV"
+      },
+      {
+        "clip_id": "cheat_csgo_05",
+        "game": "csgo",
+        "source_platform": "Youtube",
+        "creator_channel": "Gaming Flavorz",
+        "claimed_cheat_type": "Aimbot",
+        "label_evidence_filled": false,
+        "label_evidence": "",
+        "evidence_tier": "UNSTATED_IN_CSV"
+      },
+      {
+        "clip_id": "cheat_csgo_06",
+        "game": "csgo",
+        "source_platform": "Youtube",
+        "creator_channel": "Gaming Flavorz",
+        "claimed_cheat_type": "Aimbot",
+        "label_evidence_filled": false,
+        "label_evidence": "",
+        "evidence_tier": "UNSTATED_IN_CSV"
+      },
+      {
+        "clip_id": "cheat_csgo_07",
+        "game": "csgo",
+        "source_platform": "Youtube",
+        "creator_channel": "Gaming Flavorz",
+        "claimed_cheat_type": "ESP",
+        "label_evidence_filled": false,
+        "label_evidence": "",
+        "evidence_tier": "UNSTATED_IN_CSV"
+      },
+      {
+        "clip_id": "cheat_csgo_08",
+        "game": "csgo",
+        "source_platform": "Youtube",
+        "creator_channel": "Gaming Flavorz",
+        "claimed_cheat_type": "Aimbot",
+        "label_evidence_filled": false,
+        "label_evidence": "",
+        "evidence_tier": "UNSTATED_IN_CSV"
+      },
+      {
+        "clip_id": "cheat_csgo_09",
+        "game": "csgo",
+        "source_platform": "Youtube",
+        "creator_channel": "Gaming Flavorz",
+        "claimed_cheat_type": "Aimbot",
+        "label_evidence_filled": false,
+        "label_evidence": "",
+        "evidence_tier": "UNSTATED_IN_CSV"
+      },
+      {
+        "clip_id": "cheat_csgo_10",
+        "game": "csgo",
+        "source_platform": "Youtube",
+        "creator_channel": "Gaming Flavorz",
+        "claimed_cheat_type": "Aimbot",
+        "label_evidence_filled": false,
+        "label_evidence": "",
+        "evidence_tier": "UNSTATED_IN_CSV"
+      },
+      {
+        "clip_id": "cheat_csgo_11",
+        "game": "csgo",
+        "source_platform": "Youtube",
+        "creator_channel": "Gaming Flavorz",
+        "claimed_cheat_type": "Aimbot",
+        "label_evidence_filled": false,
+        "label_evidence": "",
+        "evidence_tier": "UNSTATED_IN_CSV"
+      }
+    ]
+  }
+}

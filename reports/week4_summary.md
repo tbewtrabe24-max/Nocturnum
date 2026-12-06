@@ -136,10 +136,10 @@ To prevent machine learning models from learning trivial domain shortcuts (e.g.,
 > [!IMPORTANT]
 > **TeaPearce is a separate domain and must be modelled per domain.**
 >
-> 1. **Capture Physics:** TeaPearce is a 2D synthetic target clicking / benchmark aim drill recorded at 16 fps with $280 \times 150$ resolution, having no 3D game engine or view projection.
+> 1. **Capture Format:** TeaPearce (`Counter-Strike_Deathmatch`) is real CS:GO Deathmatch gameplay recorded in HDF5 format at 16 fps with $280 \times 150$ resolution, where YOLO target detection was not run.
 > 2. **Calibration Discrepancy:** Ground-truth mouse counts yield an empirical calibration of $0.032\text{--}0.035^\circ/\text{count}$ (vs. nominal $0.056^\circ/\text{count}$).
 > 3. **Single Rig / Subject:** All 45 files originate from a single human subject on one hardware setup.
-> 4. **Modeling Policy:** TeaPearce cannot be pooled naively with in-game 3D tactical FPS video (CS:GO or Valorant). Downstream models must either train per-domain or evaluate TeaPearce as an independent cross-domain transfer benchmark.
+> 4. **Modeling Policy:** TeaPearce cannot be pooled naively with full-resolution CS:GO competitive or Valorant video. Downstream models must train per-domain.
 
 ---
 
@@ -154,11 +154,13 @@ $$\text{exclude\_window} \lor (\neg \text{quality\_gate\_passed}) \lor (\text{mo
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **CS:GO Competitive** | 18,596 | **7,296** | 39.23% | 3,682 | 2,577 | 1,037 | — |
 | **CS:GO Expert** | 1,050 | **330** | 31.43% | — | — | — | 330 |
-| **Valorant** | 2,175 | **1,680** | 77.24% | 772 | 180 | 728 | — |
-| **TeaPearce** | 2,745 | **2,736** | 99.67% | 1,734 | 422 | 580 | — |
+| **Valorant** | 2,175 | **1,680** | 77.24% | 680 | 177 | 823 | — |
+| **TeaPearce** | 2,745 | **2,736** | 99.67% | 1,826 | 425 | 485 | — |
 | **Total Dataset** | **24,566** | **12,042** | **49.02%** | **6,188** | **3,179** | **2,345** | **330** |
 
-*Note on 4.0s Windows (`windows_4s.parquet`):* Total candidate windows = 11,897; Kept valid = **5,774** (Train: 2,992, Val: 1,555, Test: 1,139, Eval Only: 88).
+*Note on Valorant and TeaPearce counts:* Corrected in Week 6 Closeout 2 audit. Earlier draft figures (Valorant 772/180/728, TeaPearce 1,734/422/580) were scratch estimates whose complementary errors (+92, +3, -95 vs -92, -3, +95) summed to identical column totals. The actual parquets (`windows_2s.parquet`) and all models have strictly used the true parquet counts (Valorant 680/177/823, TeaPearce 1,826/425/485).
+
+*Note on 4.0s Windows (`windows_4s.parquet`):* Total candidate windows = 11,897; Kept valid = **5,774** (Train: 2,992, Val: 1,555, Test: 1,139, Eval Only: 88). Breakdown: CS:GO Competitive 1,770 / 1,262 / 508; Valorant 322 / 83 / 392; TeaPearce 900 / 210 / 239; CS:GO Expert eval_only 88.
 
 ---
 

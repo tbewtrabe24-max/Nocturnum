@@ -237,7 +237,7 @@ def compute_dataset_summary(df: pd.DataFrame, class_map: Optional[Dict[int, str]
         "resolutions": resolutions,
         "class_box_counts": class_box_counts,
     }
-
+    
 
 def create_grouped_valorant_splits(
     df: pd.DataFrame,

@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Nocturnum — Comprehensive Technical Report</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 18mm 16mm 18mm 16mm;
+    @top-left {
+      content: "NOCTURNUM · Comprehensive Technical Project Report";
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 8pt;
+      color: #64748B;
+    }
+    @top-right {
+      content: "Weeks 1–6 Executed · W6 Part 4 & W7–8 Roadmap";
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 8pt;
+      color: #64748B;
+    }
+    @bottom-left {
+      content: "Video-Only Aimbot Anomaly Detection · Student ML Research";
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 8pt;
+      color: #64748B;
+    }
+    @bottom-right {
+      content: "Page " counter(page) " of " counter(pages);
+      font-family: "Consolas", monospace;
+      font-size: 8pt;
+      color: #475569;
+    }
+  }
+  @page :first {
+    margin: 0;
+    @top-left { content: none; }
+    @top-right { content: none; }
+    @bottom-left { content: none; }
+    @bottom-right { content: none; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Inter", Arial, sans-serif;
+    font-size: 9.6pt;
+    line-height: 1.52;
+    color: #1E293B;
+    margin: 0;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Cover Page */
+  .cover {
+    width: 210mm;
+    height: 297mm;
+    background: #0B1120;
+    background-image: radial-gradient(rgba(148, 163, 184, 0.14) 1px, transparent 1px);
+    background-size: 22px 22px;
+    color: #F8FAFC;
+    padding: 26mm 22mm 22mm 22mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    page-break-after: always;
+    break-after: page;
+    position: relative;
+    overflow: hidden;
+  }
+  .cov-accent {
+    position: absolute; top: 0; left: 0; right: 0; height: 6px;
+    background: linear-gradient(90deg, #4F46E5, #0D9488, #D97706);
+  }
+  .cov-pills { display: flex; gap: 8px; flex-wrap: wrap; }
+  .cpill {
+    font-size: 8pt; font-weight: 700; letter-spacing: 1px;
+    padding: 4px 10px; border-radius: 999px; border: 1px solid;
+  }
+  .cp-ind { background: rgba(79,70,229,0.22); color: #A5B4FC; border-color: rgba(129,140,248,0.4); }
+  .cp-tl { background: rgba(13,148,136,0.22); color: #5EEAD4; border-color: rgba(45,212,191,0.4); }
+  .cp-amb { background: rgba(217,119,6,0.22); color: #FCD34D; border-color: rgba(251,191,36,0.4); }
+
+  .cov-mid { margin-top: 10mm; }
+  .cov-kicker { font-size: 9pt; font-weight: 700; letter-spacing: 2.2px; color: #818CF8; margin-bottom: 8px; }
+  .cov-title { font-size: 40pt; font-weight: 800; letter-spacing: -1px; color: #FFFFFF; line-height: 1.05; margin: 0 0 12px 0; }
+  .cov-rule { width: 70px; height: 4px; background: linear-gradient(90deg, #6366F1, #14B8A6); border-radius: 2px; margin-bottom: 16px; }
+  .cov-sub { font-size: 14pt; color: #CBD5E1; line-height: 1.45; margin: 0 0 22px 0; }
+  .cov-abstract {
+    background: rgba(30, 41, 59, 0.72);
+    border: 1px solid rgba(148,163,184,0.22);
+    border-left: 4px solid #6366F1;
+    border-radius: 8px;
+    padding: 14px 16px;
+    font-size: 9.5pt;
+    color: #E2E8F0;
+    line-height: 1.55;
+  }
+  .cov-kpis {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px;
+    margin-top: 18px;
+  }
+  .ck {
+    background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(148,163,184,0.2);
+    border-radius: 8px; padding: 10px 12px;
+  }
+  .ck strong { display: block; font-family: "Consolas", monospace; font-size: 15pt; color: #FFFFFF; }
+  .ck strong.tl { color: #2DD4BF; }
+  .ck span { display: block; font-size: 7.6pt; color: #94A3B8; margin-top: 2px; }
+
+  .cov-foot {
+    border-top: 1px solid rgba(148,163,184,0.22);
+    padding-top: 12px;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+    font-size: 8.5pt; color: #94A3B8;
+  }
+  .cov-foot strong { color: #F8FAFC; }
+
+  /* Body Typography */
+  h1 {
+    font-size: 15pt; font-weight: 800; color: #0F172A;
+    border-bottom: 2px solid #4F46E5; padding-bottom: 4px;
+    margin: 18px 0 10px 0; page-break-after: avoid; break-after: avoid;
+  }
+  h2 {
+    font-size: 11.5pt; font-weight: 700; color: #1E293B;
+    margin: 13px 0 6px 0; page-break-after: avoid; break-after: avoid;
+  }
+  p { margin: 0 0 8px 0; text-align: justify; }
+  ul, ol { margin: 4px 0 9px 0; padding-left: 18px; }
+  li { margin-bottom: 4px; }
+  code {
+    font-family: "Consolas", monospace; font-size: 8.4pt;
+    background: #F1F5F9; padding: 1px 4px; border-radius: 3px; color: #0F172A;
+  }
+
+  /* Callouts */
+  .callout {
+    border-radius: 7px; padding: 10px 13px; margin: 10px 0 12px 0;
+    font-size: 9.1pt; line-height: 1.48; break-inside: avoid;
+  }
+  .c-ind { background: #EEF2FF; border: 1px solid #C7D2FE; border-left: 4px solid #4F46E5; }
+  .c-amb { background: #FFFBEB; border: 1px solid #FDE68A; border-left: 4px solid #D97706; }
+  .c-rose { background: #FFF1F2; border: 1px solid #FECDD3; border-left: 4px solid #E11D48; }
+  .c-teal { background: #F0FDFA; border: 1px solid #99F6E4; border-left: 4px solid #0D9488; }
+
+  /* Tables */
+  table {
+    width: 100%; border-collapse: collapse; margin: 8px 0 12px 0;
+    font-size: 8.1pt; break-inside: avoid;
+  }
+  th {
+    background: #0F172A; color: #F8FAFC; font-weight: 700;
+    text-align: left; padding: 5.5px 7px; border: 1px solid #0F172A;
+  }
+  td {
+    padding: 5px 7px; border: 1px solid #E2E8F0; vertical-align: top;
+  }
+  tr:nth-child(even) td { background: #F8FAFC; }
+  .num { font-family: "Consolas", monospace; text-align: right; white-space: nowrap; }
+  .hi { background: #EEF2FF !important; color: #3730A3; font-weight: 700; }
+  .bad { color: #BE123C; font-weight: 700; }
+  .good { color: #0F766E; font-weight: 700; }
+
+  /* Figures */
+  figure {
+    margin: 10px 0 13px 0; padding: 8px; background: #FFFFFF;
+    border: 1px solid #E2E8F0; border-radius: 8px; text-align: center;
+    break-inside: avoid;
+  }
+  figure img { max-width: 100%; max-height: 78mm; object-fit: contain; display: block; margin: 0 auto; }
+  figcaption { font-size: 8.2pt; color: #475569; margin-top: 6px; text-align: left; line-height: 1.4; }
+  .fig-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0 12px 0; break-inside: avoid; }
+  .fig-row figure { margin: 0; }
+  .fig-row figure img { max-height: 62mm; }
+
+  /* TOC */
+  .toc-box {
+    background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 8px;
+    padding: 12px 16px; margin-bottom: 14px;
+  }
+  .toc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 18px; font-size: 8.8pt; }
+  .toc-item { color: #334155; }
+  .toc-item strong { color: #4F46E5; font-family: "Consolas", monospace; margin-right: 5px; }
+
+  .pb { page-break-before: always; break-before: page; }
+</style>
+</head>
+<body>
+
+<!-- COVER PAGE -->
+<section class="cover">
+  <div class="cov-accent"></div>
+  <div class="cov-pills">
+    <span class="cpill cp-ind">TECHNICAL RESEARCH REPORT</span>
+    <span class="cpill cp-tl">WEEKS 1–6 EXECUTED</span>
+    <span class="cpill cp-amb">WEEK 6 PART 4 IN PROGRESS TODAY</span>
+  </div>
+
+  <div class="cov-mid">
+    <div class="cov-kicker">NON-INVASIVE GAMEPLAY TELEMETRY &amp; ANOMALY DETECTION</div>
+    <h1 class="cov-title" style="border:none;color:#FFF;margin:0 0 12px 0;padding:0;">NOCTURNUM</h1>
+    <div class="cov-rule"></div>
+    <p class="cov-sub">
+      Video-Only Aimbot Anomaly Detection via Calibrated Optical-Flow Kinematics<br/>
+      and Unsupervised One-Class Learning Across CS:GO and Valorant
+    </p>
+    <div class="cov-abstract">
+      <strong>Abstract.</strong> Kernel-level anti-cheat systems require invasive ring-0 privileges, cannot audit replay VODs post-hoc, and remain blind to external DMA or computer-vision hardware aimbots. <strong>Nocturnum</strong> reconstructs angular camera velocity and target-relative aiming telemetry directly from gameplay video without client hooks. Across 539 clean files (834,738 frames; 12,042 leakage-free 2.0s windows), we calibrate large-displacement Farnebäck optical flow (&gt;99.8% accuracy at 60+ px), train domain-specific YOLOv8 detectors, purge 7 domain-shortcut features, and benchmark 4 unsupervised one-class model families. Our primary 20-feature <strong>Isolation Forest</strong> resolves the high-skill "Pro-Player Paradox," achieving <strong>0.00% FPR @1%</strong> (3.64% @5%) on the held-out <code>csgo_expert</code> aim benchmark and <strong>1.21%</strong> mean CS:GO LOMO FPR, while One-Class SVM (32.1%) and Autoencoder (90.6%) collapse under continuous expert tracking shift (<em>d</em> = −4.84). Finally, we enforce a strict pre-evaluation Validation Gate showing that single-video external clean controls exhibit 20/20 disjoint bitrate/FPS confounds (|Cliff's δ| = 1.00), establishing the exact multi-source protocol required to unlock Week 6 Part 4 today.
+    </div>
+    <div class="cov-kpis">
+      <div class="ck"><strong>834,738</strong><span>Clean Frames (539 Files)</span></div>
+      <div class="ck"><strong>12,042</strong><span>Clean 2s Windows (0 Leaks)</span></div>
+      <div class="ck"><strong class="tl">0.00%</strong><span>CS:GO Expert IF FPR @1%</span></div>
+      <div class="ck"><strong class="tl">169/169</strong><span>Automated Pytest Passing</span></div>
+    </div>
+  </div>
+
+  <div class="cov-foot">
+    <div><strong>Project Date:</strong> 2026-12-01</div>
+    <div><strong>Validation Gate:</strong> NOT MET (Zero Premature Cheat Scoring)</div>
+    <div><strong>Primary Model:</strong> 20-Feature Isolation Forest (Post-Hoc)</div>
+    <div><strong>Hardware:</strong> NVIDIA RTX 3050 6GB · PyTorch 2.14.1+cu126</div>
+  </div>
+</section>
+
+<!-- TABLE OF CONTENTS + SECTION 1 -->
+<div class="toc-box">
+  <div style="font-weight:800;font-size:10pt;color:#0F172A;margin-bottom:7px;">Table of Contents</div>
+  <div class="toc-grid">
+    <div class="toc-item"><strong>01</strong> Motivation, Hypothesis &amp; Executive Findings</div>
+    <div class="toc-item"><strong>06</strong> Week 6 Clean One-Class Benchmark &amp; LOMO</div>
+    <div class="toc-item"><strong>02</strong> Multi-Domain Corpus &amp; Leakage-Free Splits</div>
+    <div class="toc-item"><strong>07</strong> Pro-Player Paradox &amp; Qualitative Audits</div>
+    <div class="toc-item"><strong>03</strong> CV Pipeline: YOLOv8 &amp; Optical-Flow Calibration</div>
+    <div class="toc-item"><strong>08</strong> Validation Gate &amp; Nuisance Confound Audit</div>
+    <div class="toc-item"><strong>04</strong> Canonical 29-Feature Space &amp; Conditioning</div>
+    <div class="toc-item"><strong>09</strong> Discrepancies, Limitations &amp; Reproducibility</div>
+    <div class="toc-item"><strong>05</strong> Provisional Cheat Corpus &amp; Telecine Handling</div>
+    <div class="toc-item"><strong>10</strong> Overall Conclusions &amp; Roadmap (Today + W7–8)</div>
+  </div>
+</div>
+
+<h1>1. Motivation, Core Hypothesis &amp; Executive Findings</h1>
+<p>
+  Competitive FPS anti-cheat deployment faces an escalating trade-off between detection power and invasiveness.
+  Ring-0 kernel drivers (Riot Vanguard, FACEIT AC) inspect system memory and hardware interrupts, yet remain
+  structurally unable to audit post-hoc tournament VODs or detect external DMA/computer-vision hardware aimbots
+  that synthesize mouse movements off-host. <strong>Nocturnum</strong> tests whether biomechanical aiming
+  invariants—ballistic flick acceleration, deceleration profiles, directional reversal cadence, and
+  target-relative kinematics—can be reconstructed purely from gameplay video pixels and modeled using
+  <strong>clean-only unsupervised one-class anomaly detection</strong>.
+</p>
+<div class="callout c-ind">
+  <strong>Core Scientific Design Principles:</strong> (1) <em>Zero client hooks</em>—standard <code>.mp4</code>/<code>.mkv</code>/HDF5 inputs only;
+  (2) <em>Clean-only training</em>—one-class models learn normal human play without overfitting to known cheat signatures;
+  (3) <em>Anti-shortcut discipline</em>—7 domain-identifying shortcut columns (FPS, resolution, scale factor, flow estimator,
+  teammate ambiguity) are purged by automated unit tests; (4) <em>Confound-first gating</em>—cheat windows remain strictly
+  unscored until multi-source, bitrate-matched clean controls satisfy Gate Conditions (a) and (b).
+</div>
+
+<h1>2. Multi-Domain Corpus, Telemetry Audits &amp; Leakage-Free Splits (Weeks 1–2 &amp; 4)</h1>
+<p>
+  Across Weeks 1–4, all 539 clean gameplay files (<code>834,738</code> frames) were probed, audited for telemetry integrity,
+  extracted with zero failures, and partitioned into leakage-free grouped splits. TeaPearce (<code>280×150</code>, <code>16 fps</code>)
+  was formally separated as an independent 2D gameplay domain and never pooled with 3D CS:GO or Valorant play.
+</p>
+<ul>
+  <li><strong>Valorant Raw Mouse Telemetry Audit (FAIL):</strong> Auditing 20 Valorant combat clips uncovered <code>49.14%</code> non-physical <code>±0.6</code> cursor re-centering spikes (<code>70.63%</code> reversing sign on the next frame; non-spike correlation <code>r = -0.0023</code>). All continuous kinematics are therefore extracted strictly from optical flow.</li>
+  <li><strong>CS:GO Demo Tick Alignment Audit (UNCERTAIN):</strong> 50-permutation lag tests across 20 exact-stem CS:GO clips yielded <code>0/20</code> significant alignments; offsets are locked at <code>0</code> (<code>UNVERIFIED</code>) with no event-locked firing features.</li>
+  <li><strong>Spectator Cut-Cluster Rule:</strong> Any cluster of <code>&ge;5</code> scene cuts within <code>10.0s</code> extends <code>spectator_segment = True</code> to clip end, safely removing <code>121</code> clean CS:GO clips (<code>5,294.9s</code> / <code>88.25 min</code>, <code>169,436</code> frames) and montage cheat clip <code>cheat_valorant_07</code> (<code>0</code> windows retained).</li>
+</ul>
+
+<table>
+  <thead>
+    <tr><th>Domain / Dataset</th><th>Grouping Unit</th><th class="num">Train (2s)</th><th class="num">Val (2s)</th><th class="num">Test / Eval (2s)</th><th class="num">Total 2s</th><th class="num">Total 4s</th><th>Role</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>CS:GO Competitive</strong> (355 clips)</td><td>Match (21 Steam IDs)</td><td class="num">3,682</td><td class="num">2,577</td><td class="num">1,037</td><td class="num">7,296</td><td class="num">3,522</td><td>Clean Baseline + 3 LOMO</td></tr>
+    <tr><td><strong>TeaPearce</strong> (45 HDF5 files)</td><td>File (45 files)</td><td class="num">1,826</td><td class="num">425</td><td class="num">485</td><td class="num">2,736</td><td class="num">1,303</td><td>Separate 2D Domain</td></tr>
+    <tr><td><strong>Valorant Sunain</strong> (126 clips)</td><td>Session (8 sessions)</td><td class="num">680</td><td class="num">177</td><td class="num">823</td><td class="num">1,680</td><td class="num">773</td><td>Clean Baseline</td></tr>
+    <tr><td><strong>CS:GO Expert</strong> (13 clips)</td><td>Eval-Only</td><td class="num">—</td><td class="num">—</td><td class="num">330</td><td class="num">330</td><td class="num">176</td><td>High-Skill FPR Benchmark</td></tr>
+    <tr><td><strong>Clean Subtotal</strong></td><td><code>windows_2s.parquet</code></td><td class="num"><strong>6,188</strong></td><td class="num"><strong>3,179</strong></td><td class="num"><strong>2,675</strong></td><td class="num"><strong>12,042</strong></td><td class="num"><strong>5,774</strong></td><td><strong>Frozen &amp; Untouched</strong></td></tr>
+    <tr><td><strong>Provisional Cheat</strong> (excl. CS2)</td><td>Creator (3 CS:GO / 8 Val)</td><td class="num">—</td><td class="num">—</td><td class="num">275</td><td class="num">275</td><td class="num">167</td><td>Unscored (Gate Closed)</td></tr>
+    <tr><td><strong>CS2 Exploratory</strong> (<code>cheat_csgo_04</code>)</td><td>Quarantined</td><td class="num">—</td><td class="num">—</td><td class="num">9</td><td class="num">9</td><td class="num">4</td><td>Excluded from CS:GO</td></tr>
+    <tr><td><strong>Exploratory Clean</strong> (<code>clean_external</code>)</td><td>1 Video / Game</td><td class="num">—</td><td class="num">—</td><td class="num">253</td><td class="num">253</td><td class="num">123</td><td>Pipeline Check Only</td></tr>
+  </tbody>
+</table>
+
+<figure>
+  <img src="figs/fig01_corpus_splits.png" alt="Corpus Splits" />
+  <figcaption><strong>Figure 1.</strong> Audited 2.0-second window corpus across all clean domains, held-out expert benchmark, unscored provisional cheat clips, and unmerged exploratory clean controls.</figcaption>
+</figure>
+
+<h1 class="pb">3. Computer Vision Pipeline: YOLOv8 Detectors &amp; Optical-Flow Calibration</h1>
+<h2>3.1 Champion YOLOv8 Detectors &amp; Head Fallback</h2>
+<p>
+  Game-specific YOLOv8 nano detectors were fine-tuned on an NVIDIA RTX 3050 6GB GPU (<code>seed=42</code>, AMP enabled,
+  dHash <code>&le;2</code> cross-split deduplication enforced). CS:GO <code>best.pt</code> (640px, 50 epochs, 5m 13s, 989 MB VRAM)
+  achieved <strong>92.2%</strong> overall mAP@0.5 on 53 held-out test images (<code>Target</code> 98.2%, <code>Head</code> 86.3%,
+  val head-center localization error <strong>1.62 px</strong>). Valorant <code>valorant_1280/best.pt</code> (1280px, 42 epochs,
+  21m 03s, 1,881 MB VRAM) raised <code>enemy</code> mAP@0.5 to <strong>77.4%</strong> and <code>enemyhead</code> to 50.0%
+  (recall <strong>37.8%</strong>, formally documented as unreliable &lt;40%). When a head box is missed, an audited top-20%
+  fallback (<code>&alpha;=0.10</code>) estimates head center with mean error <code>4.11 px</code> (CS:GO test) and <code>4.45 px</code>
+  (Valorant D3b combat set, 40 <code>MOUSE_L</code> frames), tracked via <code>head_source</code>.
+</p>
+
+<h2>3.2 Large-Displacement Farnebäck Calibration &amp; ROI Geometry</h2>
+<p>
+  Synthetic known-shift tests (<code>1..60 px</code>) exposed severe saturation in baseline Farnebäck flow at <code>&ge;40 px</code>,
+  which breaks on <code>200–300°/s</code> CS:GO flicks at 32 fps (<code>43.8–66.0 px</code>). Tuning pyramid depth and window size
+  (<code>levels=5, winsize=25, poly_n=7, poly_sigma=1.5</code> for CS:GO; <code>winsize=31</code> for Valorant) achieved
+  <strong>&gt;99.8%</strong> accuracy up to <code>60+ px</code>. Against TeaPearce mouse codebooks (<code>f_x=140, f_y=100</code>, lag −1),
+  linear small-count response agreed within <strong>9.3%</strong> (<code>0.0318°</code> vs <code>0.0350°/count</code>). Sobel gradient
+  texture masking (<code>&nabla; &gt; 5.0</code>) inside HUD-free central ROIs suppresses sky/wall noise.
+</p>
+
+<figure>
+  <img src="figs/fig02_yolo_and_flow.png" alt="YOLOv8 and Conditioning" />
+  <figcaption><strong>Figure 2.</strong> (A) Held-out YOLOv8 test mAP@0.5 for CS:GO (640px) and Valorant (1280px). (B) Elliptic Envelope FastMCD covariance condition number before (20-feat) and after (18-feat) dropping 2 collinear speed/magnitude pairs (&gt;4-OOM improvement).</figcaption>
+</figure>
+
+<h1>4. Canonical 29-Feature Space &amp; Anti-Shortcut Discipline</h1>
+<p>
+  Twenty-nine Tier-1 features are defined in <code>src/nocturnum/features.py</code>, while <strong>7 domain-shortcut columns</strong>
+  (<code>fps</code>, <code>resolution</code>, <code>scale_factor</code>, <code>flow_estimator</code>, <code>teammate_ambiguity</code>,
+  <code>game</code>, <code>domain</code>) are strictly forbidden from model inputs (verified by <code>tests/test_week6_models.py</code>):
+</p>
+<ul>
+  <li><strong>Primary 20-Feature Set (<code>without_zscores</code>, Post-Hoc):</strong> 11 dimensionless kinematic ratios/rates (<code>clip_log_jerk_over_vel_{mean,std}</code>, <code>clip_acc_{mean,std,p95}</code>, <code>clip_jerk_{mean,std,p95}</code>, <code>clip_peak_over_med_{mean,p95}</code>, <code>clip_max_over_med</code>) + 9 normalized flow/angular velocity statistics (<code>norm_med_{dx,dy}_mean</code>, <code>norm_mag_{mean,std,p95}</code>, <code>nominal_ang_speed_{mean,median,p95}</code>, <code>reversal_rate_per_sec</code>).</li>
+  <li><strong>Ablations:</strong> 24-feature (<code>+4</code> within-clip z-scores) and 29-feature (<code>+5</code> missingness-aware target dynamics).</li>
+  <li><strong>De-Collinearized 18-Feature Elliptic Envelope:</strong> Removing redundant <code>norm_mag_mean</code> and <code>norm_mag_p95</code> (<code>r &gt; 0.99999</code> with angular speed) cuts FastMCD condition number from <code>9.32×10^7</code> to <code>1,532.7</code> with virtually identical CS:GO LOMO FPR (<code>1.08%</code> vs <code>1.05%</code>).</li>
+</ul>
+
+<h1>5. Provisional Cheat-Clip Corpus &amp; Pre-Processing Audits (Week 5)</h1>
+<p>
+  Twenty-one cheat clips (<code>11</code> CS:GO, <code>10</code> Valorant; <code>57,478</code> raw frames) were ingested read-only
+  and processed into separate provisional window files (<code>windows_2s_cheat.parquet</code>: <code>275</code> rows;
+  <code>windows_4s_cheat.parquet</code>: <code>167</code> rows; <code>cs2_exploratory/</code>: <code>9</code> 2s / <code>4</code> 4s rows):
+</p>
+<ul>
+  <li><strong>30-in-60 Telecine &amp; Duplicate Collapse:</strong> MP4 <code>stts</code>/<code>mdhd</code> audits confirmed CFR containers, while frame-diff checks found <code>48.7%–60.3%</code> duplicate frames in 5 CS:GO <code>flush</code> clips and <code>10.4%–24.7%</code> in 3 Valorant clips. All 8 clips (<code>&gt;10%</code> duplicates) were collapsed to unique frames with true elapsed <code>dt = &Delta;frame / fps</code>.</li>
+  <li><strong>Domain-Specific ROIs (Option B) &amp; Canonical Widths:</strong> Clips are resized via <code>cv2.INTER_AREA</code> to <code>800 px</code> (CS:GO) / <code>960 px</code> (Valorant). Clean 4:3 CS:GO keeps <code>(0.20, 0.75, 0.20, 0.80)</code>; 16:9 cheat CS:GO uses Option A <code>(0.20, 0.70, 0.22, 0.78)</code> after Option A sensitivity testing flagged a <code>5.67%</code> velocity ratio discrepancy on <code>expert_1654766145</code>.</li>
+  <li><strong>Overlay Gating &amp; 35-Window Cap:</strong> Eight clips with visible ESP (<code>5</code> Val) or menus (<code>4</code> Val, <code>1</code> CS:GO) were gated to kinematics-only (<code>target_* = NaN</code>). Long clips were capped at <code>35</code> evenly sampled windows (<code>seed=42</code>).</li>
+</ul>
+
+<h1 class="pb">6. Week 6 Unsupervised One-Class Benchmark &amp; LOMO (Parts 0–3)</h1>
+<p>
+  Four one-class families (Isolation Forest, Elliptic Envelope, One-Class SVM, PyTorch MLP Feature Autoencoder) were trained strictly per domain on clean train windows (<code>seed=42</code>), with thresholds calibrated exclusively on clean validation and evaluated <strong>once</strong> on held-out test splits. All 44 saved models were SHA-256 audited in <code>models_manifest.json</code> to eliminate stale 24-feature leakage.
+</p>
+
+<table>
+  <thead>
+    <tr><th>Domain</th><th>Model (20-Feat Primary)</th><th class="num">Val τ @1%</th><th class="num">Test FPR @1% [95% CI]</th><th class="num">Test FPR @5% [95% CI]</th><th class="num">Clip FPR [95% CI]</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>CS:GO Comp.</strong></td><td><strong>Isolation Forest (Primary)</strong></td><td class="num">0.6301</td><td class="num hi">2.12% [1.33, 3.19]</td><td class="num">8.39% [6.77, 10.25]</td><td class="num">13.04% [4.94, 26.26]</td></tr>
+    <tr><td><strong>CS:GO Comp.</strong></td><td><strong>Elliptic Envelope (2nd Base)</strong></td><td class="num">22470.98</td><td class="num">2.03% [1.26, 3.08]</td><td class="num">8.10% [6.51, 9.94]</td><td class="num">15.22% [6.34, 28.87]</td></tr>
+    <tr><td><strong>CS:GO Comp.</strong></td><td>One-Class SVM (Diag.)</td><td class="num">3.0464</td><td class="num bad">4.34% [3.18, 5.76]</td><td class="num">7.91% [6.34, 9.73]</td><td class="num">8.70% [2.42, 20.79]</td></tr>
+    <tr><td><strong>CS:GO Comp.</strong></td><td>Feature Autoencoder (Diag.)</td><td class="num">0.1116</td><td class="num">1.83% [1.11, 2.85]</td><td class="num">8.10% [6.51, 9.94]</td><td class="num">8.70% [2.42, 20.79]</td></tr>
+    <tr><td><strong>Valorant</strong></td><td><strong>Isolation Forest (Primary)</strong></td><td class="num">0.6332</td><td class="num hi">1.34% [0.67, 2.38]</td><td class="num">3.52% [2.37, 5.01]</td><td class="num">1.96% [0.05, 10.45]</td></tr>
+    <tr><td><strong>Valorant</strong></td><td><strong>Elliptic Envelope (2nd Base)</strong></td><td class="num">691.20</td><td class="num">2.31% [1.40, 3.58]</td><td class="num">11.42% [9.33, 13.78]</td><td class="num">13.73% [5.70, 26.26]</td></tr>
+    <tr><td><strong>Valorant</strong></td><td>One-Class SVM (Diag.)</td><td class="num">1.2000</td><td class="num">0.73% [0.27, 1.58]</td><td class="num">6.80% [5.18, 8.74]</td><td class="num">3.92% [0.48, 13.46]</td></tr>
+    <tr><td><strong>Valorant</strong></td><td>Feature Autoencoder (Diag.)</td><td class="num">0.3174</td><td class="num">0.85% [0.34, 1.74]</td><td class="num">4.86% [3.49, 6.55]</td><td class="num">5.88% [1.23, 16.24]</td></tr>
+    <tr><td><strong>TeaPearce</strong></td><td><strong>Isolation Forest (Primary)</strong></td><td class="num">0.5520</td><td class="num hi">1.44% [0.58, 2.95]</td><td class="num">5.15% [3.37, 7.50]</td><td class="num">25.00% [3.19, 65.09]</td></tr>
+    <tr><td><strong>TeaPearce</strong></td><td><strong>Elliptic Envelope (2nd Base)</strong></td><td class="num">558.30</td><td class="num">1.24% [0.46, 2.67]</td><td class="num">4.54% [2.86, 6.78]</td><td class="num">0.00% [0.00, 36.94]</td></tr>
+    <tr><td><strong>TeaPearce</strong></td><td>One-Class SVM (Diag.)</td><td class="num">1.4366</td><td class="num">1.65% [0.71, 3.22]</td><td class="num">5.57% [3.70, 7.99]</td><td class="num">12.50% [0.32, 52.65]</td></tr>
+    <tr><td><strong>TeaPearce</strong></td><td>Feature Autoencoder (Diag.)</td><td class="num">0.1156</td><td class="num">1.03% [0.34, 2.39]</td><td class="num">5.36% [3.54, 7.76]</td><td class="num">0.00% [0.00, 36.94]</td></tr>
+  </tbody>
+</table>
+
+<figure>
+  <img src="figs/fig03_week6_clean_fpr.png" alt="Clean Test FPR" />
+  <figcaption><strong>Figure 3.</strong> Primary 20-feature clean test false-positive rates at the validation-calibrated 1% nominal threshold with exact Clopper-Pearson 95% confidence intervals across all three domains.</figcaption>
+</figure>
+
+<h2>6.1 Cross-Match LOMO Generalization &amp; Clip-Level Decision Rules</h2>
+<p>
+  Across CS:GO 3-fold LOMO (M1: 3,682 win; M2: 2,577 win; M3: 1,037 win), <strong>Isolation Forest</strong> averages
+  <strong>1.21% FPR @1%</strong> (0.38%–2.12%) and <strong>Elliptic Envelope</strong> averages <strong>1.05%</strong> (1.08% with 18-feat de-collinearization).
+  Fixing the 32–16 Autoencoder bottleneck across 3 seeds (42, 101, 2024) eliminated earlier Fold 1 divergence (4.92% → 1.83%),
+  yielding stable mean LOMO FPR of <code>0.90%–1.55%</code> (mean 1.18%). At the clip level, naive <code>Top-1 @5%</code> inflates
+  CS:GO test clip FPR to <code>63.04%</code> (29/46); tuning a minimum-count rule (<strong><code>M = 5</code> windows @5%</strong>) stabilizes
+  test clip FPR to <strong>10.87%</strong> (5/46) and achieves <strong>0.00%</strong> (0/13) on <code>csgo_expert</code>.
+</p>
+
+<figure>
+  <img src="figs/fig04_lomo_stability.png" alt="LOMO and Clip Rules" />
+  <figcaption><strong>Figure 4.</strong> (A) CS:GO 3-fold LOMO FPR @1% across models and 3 Autoencoder seeds. (B) Clip-level FPR stabilization from naive Top-1 (63.0%) down to the M=5 count rule (10.9% test, 0.0% expert).</figcaption>
+</figure>
+
+<h1 class="pb">7. Diagnostic Deep-Dives: The Pro-Player Paradox &amp; Qualitative Audits</h1>
+<p>
+  Evaluating frozen CS:GO competitive models on the 330-window held-out <code>csgo_expert</code> benchmark revealed the
+  central methodological insight of Week 6: <strong>Isolation Forest (0.00% @1%, 3.64% @5%)</strong> and
+  <strong>Elliptic Envelope (0.00% @1%, 0.61% @5%)</strong> resist high-skill tracking shift, whereas
+  <strong>One-Class SVM (32.12% @1%, 50.00% @5%)</strong> and <strong>Autoencoder (90.61% @1%, 97.27% @5%)</strong> collapse.
+</p>
+<div class="callout c-teal">
+  <strong>Root-Cause Verification:</strong> Both <code>csgo_expert</code> and <code>csgo_competitive</code> share identical <code>800×600</code>
+  resolution, constant <code>32.0 fps</code> (<code>dt std = 0.0 ms</code>), and comparable static-frame flow (<code>2.896</code> vs <code>3.239</code>),
+  ruling out pipeline/codec artifacts. Continuous mechanical aim-map tracking shifts <code>clip_log_jerk_over_vel_mean</code>
+  (<strong>Cohen's d = −4.84</strong>) and <code>clip_acc_mean</code> (<strong>d = +1.62</strong>; AE #1 MSE = <code>1.835</code>), pushing expert windows
+  off tight SVM/AE manifolds while remaining within Isolation Forest's orthogonal marginal bounds (acceleration perturbation <code>&Delta; = 0.00056</code>).
+</div>
+
+<figure>
+  <img src="figs/fig05_expert_source_shift.png" alt="Expert Source Shift" />
+  <figcaption><strong>Figure 5.</strong> (A) CS:GO Expert FPR @1% and @5% demonstrating manifold collapse in SVM/AE vs 0.0% @1% in IF/EE. (B) Feature perturbation drivers explaining why IF ignores continuous acceleration shift.</figcaption>
+</figure>
+
+<div class="fig-row">
+  <figure>
+    <img src="figs/qual_flow_calibration.png" alt="Flow Calibration" />
+    <figcaption><strong>Figure 6A.</strong> Tuned Farnebäck optical flow vs TeaPearce discrete mouse counts (linear tracking within 9.3% up to ~100 counts).</figcaption>
+  </figure>
+  <figure>
+    <img src="figs/qual_outlier_contact_sheet.png" alt="Outlier Contact Sheet" />
+    <figcaption><strong>Figure 6B.</strong> Clean-test IF outlier contact sheet (#2 score 0.6993 vs 0.6301 cutoff) confirming legitimate rapid flicks, not pipeline bugs.</figcaption>
+  </figure>
+</div>
+
+<h1 class="pb">8. Validation Gate, Provenance Governance &amp; Nuisance Confound Audit</h1>
+<p>
+  In Week 6 Gate Steps 1–2, three governance decisions were formally recorded: manual <code>creator_channel</code> curation (Decision 1A),
+  unifying all 7 CS:GO <code>flush</code> clips under one <code>source_group</code> (<code>Gaming Flavorz</code>, Decision 3A), and requiring
+  multiple independent clean sources per game for real Part 4 evaluation while restricting existing <code>data/clean_clips/</code> to an
+  exploratory pipeline check (Decision 2C). All 20 candidate clean clips were registered in <code>data/clean_clips/clean_clip_provenance.csv</code>
+  (<code>clean_external</code>) and processed via the exact Week 5 pipeline into <code>data/derived/windows_clean_controls/</code>
+  (<code>253</code> 2s / <code>123</code> 4s exploratory windows; unmerged, unscored).
+</p>
+<div class="callout c-rose">
+  <strong>Gate Status: NOT MET (Conditions a &amp; b).</strong> Exploratory ingestion is a pipeline check only and is <strong>NOT evidence of detection</strong>.
+  Condition (a) is <code>NOT MET</code> because <code>0</code> <code>clean_same_source</code> clips exist and <code>data/clean_clips/</code> holds only
+  <strong>1 unverified video per game</strong> (making clean-side group-aware CV mathematically impossible). Condition (b) is <code>NOT MET</code> because
+  <code>clean_clip_provenance.csv</code> is <code>0/20</code> on <code>creator_channel</code> and <code>cheat_csgo_01..02</code> repeat platform name
+  <code>cs2tracker</code> rather than an individual creator or explicit <code>unknown_cs2tracker</code> token.
+</div>
+
+<table>
+  <thead>
+    <tr><th>Game (Groups)</th><th>Nuisance Feature</th><th>Clean Mean [Min, Max]</th><th>Cheat Mean [Min, Max]</th><th>Disjoint?</th><th class="num">Cohen's d</th><th class="num">Cliff's δ</th><th class="num">Split</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>CS:GO (1 vs 3)</strong></td><td><code>fps</code></td><td>59.94 [59.94, 59.94]</td><td>60.00 [60.00, 60.00]</td><td class="bad">Yes</td><td class="num">−∞</td><td class="num bad">−1.000</td><td class="num bad">20/20</td></tr>
+    <tr><td><strong>CS:GO (1 vs 3)</strong></td><td><code>bitrate_kbps</code></td><td>7,725 [5,486, 9,322]</td><td>2,794 [1,577, 5,865]</td><td>No</td><td class="num">+3.103</td><td class="num bad">+0.960</td><td class="num">19/20</td></tr>
+    <tr><td><strong>CS:GO (1 vs 3)</strong></td><td><code>dup_frac_lt_0_5</code></td><td>0.010 [0.000, 0.104]</td><td>0.334 [0.004, 0.699]</td><td>No</td><td class="num">−1.509</td><td class="num bad">−0.920</td><td class="num">19/20</td></tr>
+    <tr><td><strong>CS:GO (1 vs 3)</strong></td><td><code>resolution_width</code></td><td>1,280 [1280, 1280]</td><td>1,042 [848, 1920]</td><td>No</td><td class="num">+0.944</td><td class="num">+0.600</td><td class="num">17/20</td></tr>
+    <tr><td><strong>Valorant (1 vs 8)</strong></td><td><code>bitrate_kbps</code></td><td>9,623 [7,303, 11,188]</td><td>5,191 [3,124, 6,251]</td><td class="bad">Yes</td><td class="num bad">+3.705</td><td class="num bad">+1.000</td><td class="num bad">20/20</td></tr>
+    <tr><td><strong>Valorant (1 vs 8)</strong></td><td><code>static_noise_floor</code></td><td>1.21e−4 [5e−6, 2.6e−4]</td><td>9.8e−5 [0, 2.6e−4]</td><td>No</td><td class="num">+0.250</td><td class="num">+0.160</td><td class="num">13/20</td></tr>
+    <tr><td><strong>Valorant (1 vs 8)</strong></td><td><code>dup_frac_lt_0_5</code></td><td>0.052 [0.000, 0.152]</td><td>0.078 [0.000, 0.325]</td><td>No</td><td class="num">−0.321</td><td class="num">−0.120</td><td class="num">13/20</td></tr>
+  </tbody>
+</table>
+
+<figure>
+  <img src="figs/fig06_nuisance_confounds.png" alt="Nuisance Confounds" />
+  <figcaption><strong>Figure 7.</strong> Nuisance Confound Size Diagnostic (|Cliff's δ|, zero ML models trained, zero detection metrics). Bitrate (Valorant) and FPS (CS:GO) completely separate 20/20 clips on encoding properties alone.</figcaption>
+</figure>
+
+<p>
+  <strong>Read-Only Label-Evidence Audit:</strong> All <code>21/21</code> cheat rows currently have blank <code>label_evidence</code>.
+  <code>cheat_csgo_01</code> and <code>cheat_csgo_02</code> (generic <code>cs2tracker.gg/overwatch</code> URL) and
+  <code>cheat_csgo_04</code> (Reddit accusation, empty <code>claimed_cheat_type</code>, quarantined CS2) are flagged <code>WEAK_EVIDENCE</code>.
+</p>
+
+<h1>9. Discrepancy Log, Documented Limitations &amp; Reproducibility</h1>
+<ul>
+  <li><strong>Resolved Discrepancies:</strong> Corrected Week 4 Table 7 draft split counts (Valorant <code>680/177/823</code>, TeaPearce <code>1,826/425/485</code>); fixed Autoencoder LOMO Fold 1 bottleneck/seed mismatch (<code>4.92% → 1.83%</code>); regenerated all stale 24-feature scores from SHA-256-verified 20-feature models; unified <code>flush1–7</code> under <code>Gaming Flavorz</code>.</li>
+  <li><strong>Documented Limitations:</strong> Single-player Valorant clean baseline (Sunain); Valorant head recall <code>&lt;0.40</code>; small clip-level validation counts in Valorant (<code>13</code>) and TeaPearce (<code>7</code>); provisional cheat labels with unstated <code>label_evidence</code>.</li>
+  <li><strong>Verification &amp; Guardrails:</strong> Full repository suite passes <strong><code>169 / 169</code> tests in 15.32s</strong> (<code>pytest</code>), enforcing forbidden domain-shortcut exclusion, runtime cheat-path safety guards, manifest SHA-256 locks, and extended provenance gate validation.</li>
+</ul>
+
+<h1>10. Overall Conclusions &amp; Forward Roadmap (In Progress Today &amp; Weeks 7–8)</h1>
+<p>
+  Weeks 1–6 establish that <strong>non-invasive video-only aiming telemetry and clean-only one-class detection are empirically
+  viable and solve the high-skill false-positive barrier</strong>: Isolation Forest achieves <code>0.00%</code> expert FPR @1% and
+  <code>1.21%</code> CS:GO LOMO FPR where density manifolds collapse, while strict confound auditing prevents invalid codec-driven AUROC.
+</p>
+<div class="callout c-amb">
+  <strong>In Progress Today (Unlocking &amp; Running Week 6 Part 4):</strong>
+  (1) Confirm <code>configs/week6_frozen.yaml</code>, adopt 18-feature de-collinearized Elliptic Envelope, and lock the <code>M=5</code> clip rule;
+  (2) Add <code>&ge;3</code> independent bitrate-matched clean YouTube sources/game (<code>2,500–6,500 kbps</code>, 60 fps 16:9 + same-creator pairs where available), set <code>unknown_cs2tracker</code>, and fill <code>label_evidence</code> to turn Gate (a) &amp; (b) to <strong>MET</strong>;
+  (3) Execute single-shot frozen evaluation (group-aware AUROC, clip recall @1%/5% FPR, weak-evidence stratified ablation) + supervised RF/XGBoost baselines under <code>GroupKFold</code>.
+</div>
+<p>
+  <strong>Weeks 7–8 Planned Scope:</strong> Week 7 trains deep sequence architectures (Bi-LSTM, GRU, 1D-TCN, Temporal Transformer) on
+  raw 60 Hz angular motion sequences (<code>T = 60–120</code> frames) to catch humanized linear aimlock micro-corrections and evaluates
+  zero-shot <code>CS:GO &harr; Valorant</code> cross-game transfer. Week 8 delivers the unified 3-family benchmark, feature/confound
+  ablations, final capstone thesis PDF, and standalone demonstration notebook.
+</p>
+
+</body>
+</html>

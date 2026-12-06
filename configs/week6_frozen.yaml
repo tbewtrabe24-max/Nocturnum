@@ -1,56 +1,114 @@
 # configs/week6_frozen.yaml
-# Frozen configuration for Week 6 primary feature set, detector, thresholds, and clip rules.
-# Both feature set and detector were chosen POST-HOC after reviewing clean test and expert aim FPRs.
+# PROPOSED CANDIDATE CONFIGURATION (NOT YET CONFIRMED / NOT FROZEN).
+# Generated programmatically from models_manifest.json after Week 6 Closeout 2 Tasks 1-8.
 
 configuration_metadata:
-  phase: "week6_closeout"
-  frozen_date: "2026-12-01"
-  post_hoc_selection_note: "Both primary feature set (without_zscores) and primary detector (Isolation Forest) were chosen post-hoc after inspecting clean test and expert false-positive rates. They were not pre-registered."
+  phase: week6_closeout_2
+  status: PROPOSED_CANDIDATE_AWAITING_USER_CONFIRMATION
+  generated_date: '2026-12-01'
+  post_hoc_selection_note: Both primary feature set (without_zscores, 20 features)
+    and primary detector (Isolation Forest, with Elliptic Envelope as second baseline)
+    were selected POST-HOC after inspecting clean test and csgo_expert false-positive
+    rates.
   random_seed: 42
   canonical_window_duration_s: 2.0
   canonical_hop_s: 1.0
-
 primary_feature_set:
-  name: "without_zscores"
+  config_key: 2s_without_zscores
+  feature_config: without_zscores
   feature_count: 20
   features:
-    - "clip_log_jerk_over_vel_mean"
-    - "clip_log_jerk_over_vel_std"
-    - "clip_acc_mean"
-    - "clip_acc_std"
-    - "clip_acc_p95"
-    - "clip_jerk_mean"
-    - "clip_jerk_std"
-    - "clip_jerk_p95"
-    - "clip_peak_over_med_mean"
-    - "clip_peak_over_med_p95"
-    - "clip_max_over_med"
-    - "norm_med_dx_mean"
-    - "norm_med_dy_mean"
-    - "norm_mag_mean"
-    - "norm_mag_std"
-    - "norm_mag_p95"
-    - "nominal_ang_speed_mean"
-    - "nominal_ang_speed_median"
-    - "nominal_ang_speed_p95"
-    - "reversal_rate_per_sec"
-
-reported_ablations:
-  kinematics_only_24: "Full 24 kinematic features including 4 per-clip z-score standardized features"
-  kinematics_plus_target_29: "24 kinematic features + 5 missingness-aware target dynamics features"
-  windows_4s_comparison: "4.0s windows with 2.0s hop duration"
-
+  - clip_log_jerk_over_vel_mean
+  - clip_log_jerk_over_vel_std
+  - clip_acc_mean
+  - clip_acc_std
+  - clip_acc_p95
+  - clip_jerk_mean
+  - clip_jerk_std
+  - clip_jerk_p95
+  - clip_peak_over_med_mean
+  - clip_peak_over_med_p95
+  - clip_max_over_med
+  - norm_med_dx_mean
+  - norm_med_dy_mean
+  - norm_mag_mean
+  - norm_mag_std
+  - norm_mag_p95
+  - nominal_ang_speed_mean
+  - nominal_ang_speed_median
+  - nominal_ang_speed_p95
+  - reversal_rate_per_sec
+ablation_feature_sets:
+  kinematics_only:
+    feature_count: 24
+    features:
+    - clip_log_jerk_over_vel_mean
+    - clip_log_jerk_over_vel_std
+    - clip_acc_mean
+    - clip_acc_std
+    - clip_acc_p95
+    - clip_jerk_mean
+    - clip_jerk_std
+    - clip_jerk_p95
+    - clip_peak_over_med_mean
+    - clip_peak_over_med_p95
+    - clip_max_over_med
+    - clip_zscore_vel_mean
+    - clip_zscore_vel_std
+    - clip_zscore_dx_mean
+    - clip_zscore_dy_mean
+    - norm_med_dx_mean
+    - norm_med_dy_mean
+    - norm_mag_mean
+    - norm_mag_std
+    - norm_mag_p95
+    - nominal_ang_speed_mean
+    - nominal_ang_speed_median
+    - nominal_ang_speed_p95
+    - reversal_rate_per_sec
+  kinematics_plus_target:
+    feature_count: 29
+    features:
+    - clip_log_jerk_over_vel_mean
+    - clip_log_jerk_over_vel_std
+    - clip_acc_mean
+    - clip_acc_std
+    - clip_acc_p95
+    - clip_jerk_mean
+    - clip_jerk_std
+    - clip_jerk_p95
+    - clip_peak_over_med_mean
+    - clip_peak_over_med_p95
+    - clip_max_over_med
+    - clip_zscore_vel_mean
+    - clip_zscore_vel_std
+    - clip_zscore_dx_mean
+    - clip_zscore_dy_mean
+    - norm_med_dx_mean
+    - norm_med_dy_mean
+    - norm_mag_mean
+    - norm_mag_std
+    - norm_mag_p95
+    - nominal_ang_speed_mean
+    - nominal_ang_speed_median
+    - nominal_ang_speed_p95
+    - reversal_rate_per_sec
+    - target_presence_share
+    - target_dist_mean_present
+    - target_dist_p95_present
+    - target_ang_speed_present
+    - nominal_target_ang_deg_mean
 model_hierarchy:
-  primary_detector: "isolation_forest"
-  secondary_baseline: "elliptic_envelope"
+  primary_detector: isolation_forest
+  secondary_baseline: elliptic_envelope
   reported_baselines_and_diagnostics:
-    - "one_class_svm"
-    - "autoencoder"
-
+  - one_class_svm
+  - autoencoder
+  ensemble_used: false
 hyperparameters:
   isolation_forest:
     n_estimators: 200
-    contamination: "auto"
+    contamination: auto
     random_state: 42
     n_jobs: -1
   elliptic_envelope:
@@ -58,37 +116,86 @@ hyperparameters:
     random_state: 42
     support_fraction: null
   one_class_svm:
-    kernel: "rbf"
-    gamma: "scale"
+    kernel: rbf
+    gamma: scale
     nu: 0.05
   autoencoder:
     input_dim: 20
-    architecture:
-      hidden_dim: 32
-      latent_dim: 16
-    optimizer: "Adam"
+    architecture_selection_rule: Select min validation MSE between (16, 8) and (32,
+      16) per fold/domain
+    chosen_plan_a_architectures:
+      csgo_competitive:
+        hidden_dim: 32
+        latent_dim: 16
+      valorant:
+        hidden_dim: 32
+        latent_dim: 16
+      teapearce:
+        hidden_dim: 32
+        latent_dim: 16
+    optimizer: Adam
     learning_rate: 0.001
-    weight_decay: 0.00001
+    weight_decay: 1.0e-05
     batch_size: 64
     early_stopping_patience: 8
-
-calibrated_thresholds:
+calibrated_thresholds_primary_isolation_forest:
   csgo_competitive:
-    threshold_1pct: 0.6301
-    threshold_5pct: 0.5552
+    threshold_1pct: 0.630085
+    threshold_5pct: 0.55483
   valorant:
-    threshold_1pct: 0.6332
-    threshold_5pct: 0.5784
+    threshold_1pct: 0.633187
+    threshold_5pct: 0.578151
   teapearce:
-    threshold_1pct: 0.5520
-    threshold_5pct: 0.5143
-
-clip_level_decision_rule:
-  basis: "Fraction of windows exceeding threshold_5pct >= theta_clip"
-  theta_clip:
-    csgo_competitive: 0.1810
-    valorant: 0.3333
-    teapearce: 0.0780
-  target_val_clip_fpr: 0.05
-
-sha256_hash: "1c162c9f3e5ba601bd5120a56e88cd7a837d9c4817dfcce1899277b0df5adb5e"
+    threshold_1pct: 0.552017
+    threshold_5pct: 0.513905
+calibrated_thresholds_second_baseline_elliptic_envelope:
+  csgo_competitive:
+    threshold_1pct: 22470.979732
+    threshold_5pct: 5315.877595
+  valorant:
+    threshold_1pct: 691.195254
+    threshold_5pct: 297.70174
+  teapearce:
+    threshold_1pct: 558.301338
+    threshold_5pct: 292.431087
+model_artifacts:
+  csgo_competitive:
+    preprocessor_file: preprocessor_2s_without_zscores.joblib
+    preprocessor_sha256: 0783e357f1705e2f7efe33e5009bd69d1d6f4d4c3939fba2974ffbaaeee6057e
+    isolation_forest_file: iso_forest_2s_without_zscores.joblib
+    isolation_forest_sha256: bd4483206397aa15cd59692a32dc08d08ac800c31379f99aa5fe214931bdf79f
+    elliptic_envelope_file: elliptic_env_2s_without_zscores.joblib
+    elliptic_envelope_sha256: b61038e0c56900bb9b5c5026bb0b721fdde5f496cadb42953710c21bb35eb925
+  valorant:
+    preprocessor_file: preprocessor_2s_without_zscores.joblib
+    preprocessor_sha256: 556fbd9492fc7d60ffcb96afd077d62c7b7ee8f97e58ebf201a9a78cba6a4d47
+    isolation_forest_file: iso_forest_2s_without_zscores.joblib
+    isolation_forest_sha256: c8bd7d446075727edd4ea9696024acfa929182627577481f3ecec5e0b26d5e86
+    elliptic_envelope_file: elliptic_env_2s_without_zscores.joblib
+    elliptic_envelope_sha256: 281923144fa26d0ae41e3992a1aee9ad413390e9be1d516f578ef0abefc8f853
+  teapearce:
+    preprocessor_file: preprocessor_2s_without_zscores.joblib
+    preprocessor_sha256: 84afe3834d0d395f8a1e148e11e9421451533de0d6581ca1894441a2ad10f4a7
+    isolation_forest_file: iso_forest_2s_without_zscores.joblib
+    isolation_forest_sha256: e04bf8530a3d2405c1697cc17918d8b6f7197327219a72b386faa8a24129daa4
+    elliptic_envelope_file: elliptic_env_2s_without_zscores.joblib
+    elliptic_envelope_sha256: 8195ee07db9d7d95d69c1441fb2d4b7c471ede836bb74fb70cd0ebdfd60815f9
+clip_level_decision_rules:
+  calibration_sample_size_note: Valorant (13 val clips) and TeaPearce (7 val clips)
+    have < 20 validation clips and cannot calibrate a 5% clip-level FPR (minimum 1/N
+    steps are 7.69% and 14.29%).
+  proposed_primary_rule_min_window_count:
+    basis: Flag clip iff count(window_score > threshold_1pct) >= m_min (smallest integer
+      >= 1 achieving <= 5% val clip FPR)
+    m_min_by_domain:
+      csgo_competitive: 3
+      valorant: 2
+      teapearce: 3
+  legacy_fraction_rule_comparison:
+    basis: Flag clip iff fraction(window_score > threshold_5pct) >= theta_clip (95th
+      percentile on val)
+    theta_clip_by_domain:
+      csgo_competitive: 0.181
+      valorant: 0.3333
+      teapearce: 0.078
+sha256_hash: "ed667098afdc1164acb338c68555514173e2cec28b662165585251bf82b1a12d"

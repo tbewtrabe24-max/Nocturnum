@@ -1,0 +1,154 @@
+{
+  "week4_match_reconciliation": {
+    "total_clips": 355,
+    "total_frames": 612690
+  },
+  "week4_table7_actual_2s": {
+    "eval_only": {
+      "csgo_competitive": 0,
+      "csgo_expert": 330,
+      "teapearce": 0,
+      "valorant": 0
+    },
+    "test": {
+      "csgo_competitive": 1037,
+      "csgo_expert": 0,
+      "teapearce": 485,
+      "valorant": 823
+    },
+    "train": {
+      "csgo_competitive": 3682,
+      "csgo_expert": 0,
+      "teapearce": 1826,
+      "valorant": 680
+    },
+    "val": {
+      "csgo_competitive": 2577,
+      "csgo_expert": 0,
+      "teapearce": 425,
+      "valorant": 177
+    }
+  },
+  "week4_table7_actual_4s": {
+    "eval_only": {
+      "csgo_competitive": 0,
+      "csgo_expert": 88,
+      "teapearce": 0,
+      "valorant": 0
+    },
+    "test": {
+      "csgo_competitive": 508,
+      "csgo_expert": 0,
+      "teapearce": 239,
+      "valorant": 392
+    },
+    "train": {
+      "csgo_competitive": 1770,
+      "csgo_expert": 0,
+      "teapearce": 900,
+      "valorant": 322
+    },
+    "val": {
+      "csgo_competitive": 1262,
+      "csgo_expert": 0,
+      "teapearce": 210,
+      "valorant": 83
+    }
+  },
+  "table7_mismatches": [
+    {
+      "domain": "valorant",
+      "split": "train",
+      "draft_value": 772,
+      "actual_parquet": 680,
+      "delta": -92
+    },
+    {
+      "domain": "valorant",
+      "split": "val",
+      "draft_value": 180,
+      "actual_parquet": 177,
+      "delta": -3
+    },
+    {
+      "domain": "valorant",
+      "split": "test",
+      "draft_value": 728,
+      "actual_parquet": 823,
+      "delta": 95
+    },
+    {
+      "domain": "teapearce",
+      "split": "train",
+      "draft_value": 1734,
+      "actual_parquet": 1826,
+      "delta": 92
+    },
+    {
+      "domain": "teapearce",
+      "split": "val",
+      "draft_value": 422,
+      "actual_parquet": 425,
+      "delta": 3
+    },
+    {
+      "domain": "teapearce",
+      "split": "test",
+      "draft_value": 580,
+      "actual_parquet": 485,
+      "delta": -95
+    }
+  ],
+  "model_check": {
+    "csgo_competitive": {
+      "2s_kinematics_only": {
+        "model_file": "iso_forest_2s_kinematics_only.joblib",
+        "feature_cols_len": 24
+      },
+      "2s_without_zscores": {
+        "model_file": "iso_forest_2s_without_zscores.joblib",
+        "feature_cols_len": 20
+      },
+      "4s_kinematics_only": {
+        "model_file": "iso_forest_4s_kinematics_only.joblib",
+        "feature_cols_len": 24
+      },
+      "2s_kinematics_plus_target": {
+        "model_file": "iso_forest_2s_kinematics_plus_target.joblib",
+        "feature_cols_len": 29
+      }
+    },
+    "valorant": {
+      "2s_kinematics_only": {
+        "model_file": "iso_forest_2s_kinematics_only.joblib",
+        "feature_cols_len": 24
+      },
+      "2s_without_zscores": {
+        "model_file": "iso_forest_2s_without_zscores.joblib",
+        "feature_cols_len": 20
+      },
+      "4s_kinematics_only": {
+        "model_file": "iso_forest_4s_kinematics_only.joblib",
+        "feature_cols_len": 24
+      },
+      "2s_kinematics_plus_target": {
+        "model_file": "iso_forest_2s_kinematics_plus_target.joblib",
+        "feature_cols_len": 29
+      }
+    },
+    "teapearce": {
+      "2s_kinematics_only": {
+        "model_file": "iso_forest_2s_kinematics_only.joblib",
+        "feature_cols_len": 24
+      },
+      "2s_without_zscores": {
+        "model_file": "iso_forest_2s_without_zscores.joblib",
+        "feature_cols_len": 20
+      },
+      "4s_kinematics_only": {
+        "model_file": "iso_forest_4s_kinematics_only.joblib",
+        "feature_cols_len": 24
+      }
+    }
+  }
+}

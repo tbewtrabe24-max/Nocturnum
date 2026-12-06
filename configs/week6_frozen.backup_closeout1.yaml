@@ -1,0 +1,94 @@
+# configs/week6_frozen.yaml
+# Frozen configuration for Week 6 primary feature set, detector, thresholds, and clip rules.
+# Both feature set and detector were chosen POST-HOC after reviewing clean test and expert aim FPRs.
+
+configuration_metadata:
+  phase: "week6_closeout"
+  frozen_date: "2026-12-01"
+  post_hoc_selection_note: "Both primary feature set (without_zscores) and primary detector (Isolation Forest) were chosen post-hoc after inspecting clean test and expert false-positive rates. They were not pre-registered."
+  random_seed: 42
+  canonical_window_duration_s: 2.0
+  canonical_hop_s: 1.0
+
+primary_feature_set:
+  name: "without_zscores"
+  feature_count: 20
+  features:
+    - "clip_log_jerk_over_vel_mean"
+    - "clip_log_jerk_over_vel_std"
+    - "clip_acc_mean"
+    - "clip_acc_std"
+    - "clip_acc_p95"
+    - "clip_jerk_mean"
+    - "clip_jerk_std"
+    - "clip_jerk_p95"
+    - "clip_peak_over_med_mean"
+    - "clip_peak_over_med_p95"
+    - "clip_max_over_med"
+    - "norm_med_dx_mean"
+    - "norm_med_dy_mean"
+    - "norm_mag_mean"
+    - "norm_mag_std"
+    - "norm_mag_p95"
+    - "nominal_ang_speed_mean"
+    - "nominal_ang_speed_median"
+    - "nominal_ang_speed_p95"
+    - "reversal_rate_per_sec"
+
+reported_ablations:
+  kinematics_only_24: "Full 24 kinematic features including 4 per-clip z-score standardized features"
+  kinematics_plus_target_29: "24 kinematic features + 5 missingness-aware target dynamics features"
+  windows_4s_comparison: "4.0s windows with 2.0s hop duration"
+
+model_hierarchy:
+  primary_detector: "isolation_forest"
+  secondary_baseline: "elliptic_envelope"
+  reported_baselines_and_diagnostics:
+    - "one_class_svm"
+    - "autoencoder"
+
+hyperparameters:
+  isolation_forest:
+    n_estimators: 200
+    contamination: "auto"
+    random_state: 42
+    n_jobs: -1
+  elliptic_envelope:
+    contamination: 0.05
+    random_state: 42
+    support_fraction: null
+  one_class_svm:
+    kernel: "rbf"
+    gamma: "scale"
+    nu: 0.05
+  autoencoder:
+    input_dim: 20
+    architecture:
+      hidden_dim: 32
+      latent_dim: 16
+    optimizer: "Adam"
+    learning_rate: 0.001
+    weight_decay: 0.00001
+    batch_size: 64
+    early_stopping_patience: 8
+
+calibrated_thresholds:
+  csgo_competitive:
+    threshold_1pct: 0.6301
+    threshold_5pct: 0.5552
+  valorant:
+    threshold_1pct: 0.6332
+    threshold_5pct: 0.5784
+  teapearce:
+    threshold_1pct: 0.5520
+    threshold_5pct: 0.5143
+
+clip_level_decision_rule:
+  basis: "Fraction of windows exceeding threshold_5pct >= theta_clip"
+  theta_clip:
+    csgo_competitive: 0.1810
+    valorant: 0.3333
+    teapearce: 0.0780
+  target_val_clip_fpr: 0.05
+
+sha256_hash: "1c162c9f3e5ba601bd5120a56e88cd7a837d9c4817dfcce1899277b0df5adb5e"

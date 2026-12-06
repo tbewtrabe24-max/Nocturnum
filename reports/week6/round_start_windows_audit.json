@@ -1,0 +1,59 @@
+{
+  "domain_early_counts": {
+    "csgo_competitive": {
+      "total_windows": 7296,
+      "early_windows_lt_3s": 53,
+      "early_fraction": 0.007264254385964912
+    },
+    "csgo_expert": {
+      "total_windows": 330,
+      "early_windows_lt_3s": 17,
+      "early_fraction": 0.051515151515151514
+    },
+    "valorant": {
+      "total_windows": 1680,
+      "early_windows_lt_3s": 284,
+      "early_fraction": 0.16904761904761906
+    },
+    "teapearce": {
+      "total_windows": 2736,
+      "early_windows_lt_3s": 132,
+      "early_fraction": 0.04824561403508772
+    }
+  },
+  "csgo_clean_test_top20_early_fraction": {
+    "isolation_forest": {
+      "top20_early_count": 2,
+      "top20_early_fraction": 0.1,
+      "top20_window_starts": [
+        9.031,
+        42.031,
+        6.031,
+        38.031,
+        0.031
+      ]
+    },
+    "elliptic_envelope": {
+      "top20_early_count": 1,
+      "top20_early_fraction": 0.05,
+      "top20_window_starts": [
+        17.031,
+        0.031,
+        42.031,
+        6.031,
+        7.031
+      ]
+    },
+    "one_class_svm": {
+      "top20_early_count": 1,
+      "top20_early_fraction": 0.05,
+      "top20_window_starts": [
+        38.031,
+        6.031,
+        16.031,
+        0.031,
+        9.031
+      ]
+    }
+  }
+}

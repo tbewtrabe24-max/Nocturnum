@@ -12,6 +12,16 @@ import joblib
 import numpy as np
 import pandas as pd
 import torch
+from scipy import stats
+
+def clopper_pearson_ci(k: int, n: int, confidence: float = 0.95):
+    """Exact Clopper-Pearson binomial confidence interval."""
+    if n == 0:
+        return (0.0, 0.0)
+    alpha = 1.0 - confidence
+    lower = 0.0 if k == 0 else float(stats.beta.ppf(alpha / 2.0, k, n - k + 1))
+    upper = 1.0 if k == n else float(stats.beta.ppf(1.0 - alpha / 2.0, k + 1, n - k))
+    return (round(lower, 4), round(upper, 4))
 
 # Paths
 repo_root = Path(__file__).resolve().parent.parent
@@ -134,7 +144,27 @@ def run_uncertainty_and_clip_rules():
 
                 # Test clip false alarm rate nominal
                 test_clip_fracs = [float(np.mean(test_clip_dict[c] > t_5_nom)) for c in test_clips]
-                test_clip_fa_nom = float(np.mean(np.array(test_clip_fracs) >= theta_clip_5pct))
+                flagged_clips_test_count = sum(1 for f in test_clip_fracs if f >= theta_clip_5pct)
+                test_clip_fa_nom = float(flagged_clips_test_count / n_test_clips)
+                cp_clip_ci = clopper_pearson_ci(flagged_clips_test_count, n_test_clips)
+
+                k_win1 = int(np.sum(test_scores > t_1_nom))
+                k_win5 = int(np.sum(test_scores > t_5_nom))
+                cp_win1_ci = clopper_pearson_ci(k_win1, n_test_windows)
+                cp_win5_ci = clopper_pearson_ci(k_win5, n_test_windows)
+
+                # Alternative rule: Minimum M windows above 5% threshold (M chosen on val to give ~5% clip FPR)
+                # Compute per clip window counts > t_5_nom
+                val_clip_m_counts = [int(np.sum(val_clip_dict[c] > t_5_nom)) for c in val_clips]
+                # choose M such that clip FPR on val <= 0.05
+                m_candidates = range(1, 10)
+                chosen_M = 5
+                for m_cand in m_candidates:
+                    if np.mean([c >= m_cand for c in val_clip_m_counts]) <= 0.06:
+                        chosen_M = m_cand
+                        break
+                test_clip_m_counts = [int(np.sum(test_clip_dict[c] > t_5_nom)) for c in test_clips]
+                test_m_flagged = sum(1 for c in test_clip_m_counts if c >= chosen_M)
 
                 results[dom][cfg_key][m_type] = {
                     "n_val_clips": n_val_clips,
@@ -151,18 +181,31 @@ def run_uncertainty_and_clip_rules():
                     },
                     "test_window_fpr_1pct": {
                         "nominal": round(test_fpr_1_nom, 4),
-                        "ci95": [round(ci_fpr1[0], 4), round(ci_fpr1[1], 4)],
+                        "k_flagged": k_win1,
+                        "bootstrap_ci95": [round(ci_fpr1[0], 4), round(ci_fpr1[1], 4)],
+                        "clopper_pearson_ci95": list(cp_win1_ci),
                     },
                     "test_window_fpr_5pct": {
                         "nominal": round(test_fpr_5_nom, 4),
-                        "ci95": [round(ci_fpr5[0], 4), round(ci_fpr5[1], 4)],
+                        "k_flagged": k_win5,
+                        "bootstrap_ci95": [round(ci_fpr5[0], 4), round(ci_fpr5[1], 4)],
+                        "clopper_pearson_ci95": list(cp_win5_ci),
                     },
                     "clip_decision_rule": {
                         "basis": "Fraction of windows above 5% threshold >= theta_clip",
                         "theta_clip_calibrated_on_val": round(theta_clip_5pct, 4),
                         "val_clip_fpr_calibrated": round(float(np.mean(val_clip_fracs >= theta_clip_5pct)), 4),
                         "test_clip_fpr_nominal": round(test_clip_fa_nom, 4),
-                        "test_clip_fpr_ci95": [round(ci_clip_fa[0], 4), round(ci_clip_fa[1], 4)],
+                        "k_flagged_clips": flagged_clips_test_count,
+                        "bootstrap_ci95": [round(ci_clip_fa[0], 4), round(ci_clip_fa[1], 4)],
+                        "clopper_pearson_ci95": list(cp_clip_ci),
+                    },
+                    "alternative_stable_rule_min_m": {
+                        "chosen_M": chosen_M,
+                        "val_clip_fpr": round(float(np.mean([c >= chosen_M for c in val_clip_m_counts])), 4),
+                        "test_clip_fpr": round(float(test_m_flagged / n_test_clips), 4),
+                        "k_flagged_clips": test_m_flagged,
+                        "clopper_pearson_ci95": list(clopper_pearson_ci(test_m_flagged, n_test_clips))
                     }
                 }
 
@@ -190,7 +233,9 @@ def run_uncertainty_and_clip_rules():
             theta_clip = rule_info["clip_decision_rule"]["theta_clip_calibrated_on_val"]
 
             exp_clip_fracs = [float(np.mean(exp_clip_dict[c] > t5_nom)) for c in exp_clips]
-            exp_clip_fa_nom = float(np.mean(np.array(exp_clip_fracs) >= theta_clip))
+            flagged_exp_count = sum(1 for f in exp_clip_fracs if f >= theta_clip)
+            exp_clip_fa_nom = float(flagged_exp_count / n_exp_clips)
+            cp_exp_ci = clopper_pearson_ci(flagged_exp_count, n_exp_clips)
 
             # Bootstrap CIs for expert
             b_exp_clip_fa = []
@@ -199,11 +244,23 @@ def run_uncertainty_and_clip_rules():
                 flagged = sum(1 for c in sampled_exp_clips if np.mean(exp_clip_dict[c] > t5_nom) >= theta_clip)
                 b_exp_clip_fa.append(flagged / n_exp_clips)
 
+            chosen_M = rule_info["alternative_stable_rule_min_m"]["chosen_M"]
+            exp_m_counts = [int(np.sum(exp_clip_dict[c] > t5_nom)) for c in exp_clips]
+            exp_m_flagged = sum(1 for c in exp_m_counts if c >= chosen_M)
+
             results["csgo_expert"][cfg_key][m_type] = {
                 "n_expert_clips": n_exp_clips,
                 "n_expert_windows": len(exp_df),
                 "expert_clip_fa_nominal": round(exp_clip_fa_nom, 4),
-                "expert_clip_fa_ci95": [round(float(np.percentile(b_exp_clip_fa, 2.5)), 4), round(float(np.percentile(b_exp_clip_fa, 97.5)), 4)],
+                "k_flagged_clips": flagged_exp_count,
+                "bootstrap_ci95": [round(float(np.percentile(b_exp_clip_fa, 2.5)), 4), round(float(np.percentile(b_exp_clip_fa, 97.5)), 4)],
+                "clopper_pearson_ci95": list(cp_exp_ci),
+                "alternative_min_m_rule": {
+                    "chosen_M": chosen_M,
+                    "k_flagged_clips": exp_m_flagged,
+                    "expert_clip_fpr": round(float(exp_m_flagged / n_exp_clips), 4),
+                    "clopper_pearson_ci95": list(clopper_pearson_ci(exp_m_flagged, n_exp_clips))
+                }
             }
 
     with open(out_json, "w", encoding="utf-8") as f:

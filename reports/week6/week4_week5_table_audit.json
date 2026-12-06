@@ -1,0 +1,357 @@
+{
+  "week4_sec2_match_table_regenerated": {
+    "g151-c-20220408101229287323360_de_dust2": {
+      "clips": 196,
+      "decoded": 332825,
+      "flow_rows": 332629,
+      "share_pct": 54.32,
+      "players": 10
+    },
+    "g151-c-20220402212855368210429_de_dust2": {
+      "clips": 97,
+      "decoded": 199278,
+      "flow_rows": 199181,
+      "share_pct": 32.53,
+      "players": 6
+    },
+    "g151-n-20220402174753329929803_de_dust2": {
+      "clips": 60,
+      "decoded": 78634,
+      "flow_rows": 78574,
+      "share_pct": 12.83,
+      "players": 4
+    },
+    "g151-c-20220408093547288403881_de_dust2": {
+      "clips": 1,
+      "decoded": 1454,
+      "flow_rows": 1453,
+      "share_pct": 0.24,
+      "players": 1
+    },
+    "g151-c-20220403132450318523519_de_dust2": {
+      "clips": 1,
+      "decoded": 499,
+      "flow_rows": 498,
+      "share_pct": 0.08,
+      "players": 1
+    }
+  },
+  "week4_sec3_baseline_shifts": {
+    "timestamp": "2026-11-30T04:17:38.344649",
+    "policy": "Recompute clip baselines excluding static_period, low_texture, scene_cut AND exclude_window",
+    "features_full_with_detector": {
+      "clips_updated": 539,
+      "spectator_clips_affected": 128,
+      "before": {
+        "clip_peak_over_med": {
+          "mean": 2.1068,
+          "median": 1.0014,
+          "std": 3.266,
+          "p05": 0.2101,
+          "p95": 7.9459,
+          "p99": 17.1013
+        },
+        "clip_max_over_med": {
+          "mean": 16.4389,
+          "median": 15.2579,
+          "std": 8.9723,
+          "p05": 4.8355,
+          "p95": 33.0006,
+          "p99": 42.1224
+        },
+        "clip_zscore_vel": {
+          "mean": 0.006,
+          "median": -0.3602,
+          "std": 1.0095,
+          "p05": -0.7336,
+          "p95": 2.0699,
+          "p99": 4.2543
+        }
+      },
+      "after": {
+        "clip_peak_over_med": {
+          "mean": 2.0936,
+          "median": 1.0,
+          "std": 3.2502,
+          "p05": 0.2092,
+          "p95": 7.8733,
+          "p99": 16.9603
+        },
+        "clip_max_over_med": {
+          "mean": 16.3747,
+          "median": 15.1515,
+          "std": 9.005,
+          "p05": 4.8257,
+          "p95": 32.8437,
+          "p99": 42.2803
+        },
+        "clip_zscore_vel": {
+          "mean": 0.0002,
+          "median": -0.3618,
+          "std": 1.0,
+          "p05": -0.7378,
+          "p95": 2.0527,
+          "p99": 4.208
+        }
+      }
+    },
+    "features_full": {
+      "clips_updated": 539,
+      "spectator_clips_affected": 128,
+      "before": {
+        "clip_peak_over_med": {
+          "mean": 2.1068,
+          "median": 1.0014,
+          "std": 3.266,
+          "p05": 0.2101,
+          "p95": 7.9459,
+          "p99": 17.1013
+        },
+        "clip_max_over_med": {
+          "mean": 16.4389,
+          "median": 15.2579,
+          "std": 8.9723,
+          "p05": 4.8355,
+          "p95": 33.0006,
+          "p99": 42.1224
+        },
+        "clip_zscore_vel": {
+          "mean": 0.006,
+          "median": -0.3602,
+          "std": 1.0095,
+          "p05": -0.7336,
+          "p95": 2.0699,
+          "p99": 4.2543
+        }
+      },
+      "after": {
+        "clip_peak_over_med": {
+          "mean": 2.0936,
+          "median": 1.0,
+          "std": 3.2502,
+          "p05": 0.2092,
+          "p95": 7.8733,
+          "p99": 16.9603
+        },
+        "clip_max_over_med": {
+          "mean": 16.3747,
+          "median": 15.1515,
+          "std": 9.005,
+          "p05": 4.8257,
+          "p95": 32.8437,
+          "p99": 42.2803
+        },
+        "clip_zscore_vel": {
+          "mean": 0.0002,
+          "median": -0.3618,
+          "std": 1.0,
+          "p05": -0.7378,
+          "p95": 2.0527,
+          "p99": 4.208
+        }
+      }
+    }
+  },
+  "week4_sec5_expert_counts": {
+    "decoded_frames": 34281,
+    "flow_rows": 34268
+  },
+  "week4_table7_2s_regenerated": {
+    "csgo_competitive": {
+      "candidates": 18596,
+      "kept": 7296,
+      "kept_pct": 39.23,
+      "train": 3682,
+      "val": 2577,
+      "test": 1037,
+      "eval_only": 0
+    },
+    "csgo_expert": {
+      "candidates": 1050,
+      "kept": 330,
+      "kept_pct": 31.43,
+      "train": 0,
+      "val": 0,
+      "test": 0,
+      "eval_only": 330
+    },
+    "valorant": {
+      "candidates": 2175,
+      "kept": 1680,
+      "kept_pct": 77.24,
+      "train": 680,
+      "val": 177,
+      "test": 823,
+      "eval_only": 0
+    },
+    "teapearce": {
+      "candidates": 2745,
+      "kept": 2736,
+      "kept_pct": 99.67,
+      "train": 1826,
+      "val": 425,
+      "test": 485,
+      "eval_only": 0
+    }
+  },
+  "week4_table7_4s_regenerated": {
+    "csgo_competitive": {
+      "candidates": 9041,
+      "kept": 3540,
+      "kept_pct": 39.15,
+      "train": 1770,
+      "val": 1262,
+      "test": 508,
+      "eval_only": 0
+    },
+    "csgo_expert": {
+      "candidates": 515,
+      "kept": 88,
+      "kept_pct": 17.09,
+      "train": 0,
+      "val": 0,
+      "test": 0,
+      "eval_only": 88
+    },
+    "valorant": {
+      "candidates": 991,
+      "kept": 797,
+      "kept_pct": 80.42,
+      "train": 322,
+      "val": 83,
+      "test": 392,
+      "eval_only": 0
+    },
+    "teapearce": {
+      "candidates": 1350,
+      "kept": 1349,
+      "kept_pct": 99.93,
+      "train": 900,
+      "val": 210,
+      "test": 239,
+      "eval_only": 0
+    }
+  },
+  "week5_table2_1_subtotals_regenerated": {
+    "csgo_subtotal_frames_col": 32003,
+    "valorant_subtotal_frames_col": 35302,
+    "main_dataset_total_frames_col": 67305,
+    "csgo_2s_post_cap": 133,
+    "valorant_2s_post_cap": 142,
+    "main_2s_post_cap": 275,
+    "csgo_4s_post_cap": 61,
+    "valorant_4s_post_cap": 106,
+    "main_4s_post_cap": 167
+  },
+  "week5_all_21_clips_extracted_flow_rows": 68736,
+  "week5_raw_probe_frames": 0,
+  "mismatches_found": [
+    {
+      "report": "reports/week4_summary.md",
+      "section": "Section 7 (Table 7, 2s Windows)",
+      "key": "valorant",
+      "reported": {
+        "candidates": 2175,
+        "kept": 1680,
+        "kept_pct": 77.24,
+        "train": 772,
+        "val": 180,
+        "test": 728,
+        "eval_only": 0
+      },
+      "regenerated": {
+        "candidates": 2175,
+        "kept": 1680,
+        "kept_pct": 77.24,
+        "train": 680,
+        "val": 177,
+        "test": 823,
+        "eval_only": 0
+      }
+    },
+    {
+      "report": "reports/week4_summary.md",
+      "section": "Section 7 (Table 7, 2s Windows)",
+      "key": "teapearce",
+      "reported": {
+        "candidates": 2745,
+        "kept": 2736,
+        "kept_pct": 99.67,
+        "train": 1734,
+        "val": 422,
+        "test": 580,
+        "eval_only": 0
+      },
+      "regenerated": {
+        "candidates": 2745,
+        "kept": 2736,
+        "kept_pct": 99.67,
+        "train": 1826,
+        "val": 425,
+        "test": 485,
+        "eval_only": 0
+      }
+    },
+    {
+      "report": "reports/week5/part2_full_processing_summary.md",
+      "section": "Section 2.1 Window Dataset Summary Table (Subtotals)",
+      "key": "valorant_subtotal_frames_col",
+      "reported": 25302,
+      "regenerated": 35302
+    },
+    {
+      "report": "reports/week5/part2_full_processing_summary.md",
+      "section": "Section 2.1 Window Dataset Summary Table (Subtotals)",
+      "key": "main_dataset_total_frames_col",
+      "reported": 57305,
+      "regenerated": 67305
+    }
+  ],
+  "model_and_split_integrity_check": {
+    "windows_2s_valorant_splits": {
+      "candidates": 2175,
+      "kept": 1680,
+      "kept_pct": 77.24,
+      "train": 680,
+      "val": 177,
+      "test": 823,
+      "eval_only": 0
+    },
+    "windows_2s_teapearce_splits": {
+      "candidates": 2745,
+      "kept": 2736,
+      "kept_pct": 99.67,
+      "train": 1826,
+      "val": 425,
+      "test": 485,
+      "eval_only": 0
+    },
+    "windows_4s_valorant_splits": {
+      "candidates": 991,
+      "kept": 797,
+      "kept_pct": 80.42,
+      "train": 322,
+      "val": 83,
+      "test": 392,
+      "eval_only": 0
+    },
+    "windows_4s_teapearce_splits": {
+      "candidates": 1350,
+      "kept": 1349,
+      "kept_pct": 99.93,
+      "train": 900,
+      "val": 210,
+      "test": 239,
+      "eval_only": 0
+    },
+    "saved_valorant_2s_scaler_n_samples_seen": 680,
+    "expected_valorant_2s_train": 680,
+    "saved_teapearce_2s_scaler_n_samples_seen": 1826,
+    "expected_teapearce_2s_train": 1826,
+    "saved_valorant_4s_scaler_n_samples_seen": 322,
+    "expected_valorant_4s_train": 322,
+    "saved_teapearce_4s_scaler_n_samples_seen": 900,
+    "expected_teapearce_4s_train": 900,
+    "all_models_used_true_parquet_splits": true
+  }
+}

@@ -5,6 +5,7 @@ Zero cheat data is touched.
 """
 
 from __future__ import annotations
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -38,27 +39,41 @@ from scripts.train_week6_oneclass import (
 )
 
 
+def sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        while chunk := f.read(65536):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def get_model_path(domain_dir: Path, cfg_key: str, model_type: str) -> Path:
+    if model_type == "isolation_forest":
+        return domain_dir / f"iso_forest_{cfg_key}.joblib"
+    elif model_type == "one_class_svm":
+        return domain_dir / f"ocsvm_{cfg_key}.joblib"
+    elif model_type == "elliptic_envelope":
+        return domain_dir / f"elliptic_env_{cfg_key}.joblib"
+    elif model_type == "autoencoder":
+        return domain_dir / f"autoencoder_{cfg_key}.pt"
+    raise ValueError(f"Unknown model_type: {model_type}")
+
+
 def load_model_and_preprocessor(domain_dir: Path, cfg_key: str, model_type: str, input_dim: int = 24):
+    assert_no_cheat_path(domain_dir)
     preproc_path = domain_dir / f"preprocessor_{cfg_key}.joblib"
     preprocessor = joblib.load(preproc_path)
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    if model_type == "isolation_forest":
-        m_path = domain_dir / f"iso_forest_{cfg_key}.joblib"
-        model = joblib.load(m_path)
-    elif model_type == "one_class_svm":
-        m_path = domain_dir / f"ocsvm_{cfg_key}.joblib"
-        model = joblib.load(m_path)
-    elif model_type == "elliptic_envelope":
-        m_path = domain_dir / f"elliptic_env_{cfg_key}.joblib"
+    m_path = get_model_path(domain_dir, cfg_key, model_type)
+    if model_type in ["isolation_forest", "one_class_svm", "elliptic_envelope"]:
         model = joblib.load(m_path)
     elif model_type == "autoencoder":
-        m_path = domain_dir / f"autoencoder_{cfg_key}.pt"
-        # check arch from manifest if available or default 16/8 or 32/16
-        state = torch.load(m_path, map_location=device)
+        state = torch.load(m_path, map_location=device, weights_only=True)
         hidden_dim = state["encoder.0.weight"].shape[0]
         latent_dim = state["encoder.3.weight"].shape[0]
-        model = MLPAutoencoder(input_dim, hidden_dim=hidden_dim, latent_dim=latent_dim).to(device)
+        actual_in_dim = state["encoder.0.weight"].shape[1]
+        model = MLPAutoencoder(actual_in_dim, hidden_dim=hidden_dim, latent_dim=latent_dim).to(device)
         model.load_state_dict(state)
         model.eval()
     else:
@@ -133,17 +148,18 @@ def compute_clip_level_false_alarms(df_set: pd.DataFrame, scores: np.ndarray, t_
 
 
 def train_and_eval_lomo_fold(df_csgo: pd.DataFrame, fold_name: str, model_type: str):
-    """Train on fold's train, calibrate on fold's val, evaluate on fold's test."""
+    """Train on fold's train, calibrate on fold's val, evaluate on fold's test using primary 20-feature set."""
     train_df = df_csgo[df_csgo[fold_name] == "train"]
     val_df = df_csgo[df_csgo[fold_name] == "val"]
     test_df = df_csgo[df_csgo[fold_name] == "test"]
 
-    cols = MODEL_INPUT_KINEMATIC_FEATURES
+    cols = KINEMATIC_WITHOUT_ZSCORES
     scaler = StandardScaler()
     X_train = scaler.fit_transform(train_df[cols].values.astype(np.float32))
     X_val = scaler.transform(val_df[cols].values.astype(np.float32))
     X_test = scaler.transform(test_df[cols].values.astype(np.float32))
 
+    chosen_arch = None
     if model_type == "isolation_forest":
         m = IsolationForest(n_estimators=200, contamination="auto", random_state=42, n_jobs=-1)
         m.fit(X_train)
@@ -154,7 +170,13 @@ def train_and_eval_lomo_fold(df_csgo: pd.DataFrame, fold_name: str, model_type: 
         m = EllipticEnvelope(contamination=0.05, random_state=42)
         m.fit(X_train)
     elif model_type == "autoencoder":
-        m, _ = train_autoencoder(X_train, X_val, hidden_dim=16, latent_dim=8)
+        # Identical architecture selection rule across all folds as Plan A
+        ae_1, val_loss_1 = train_autoencoder(X_train, X_val, hidden_dim=16, latent_dim=8, seed=42)
+        ae_2, val_loss_2 = train_autoencoder(X_train, X_val, hidden_dim=32, latent_dim=16, seed=42)
+        if val_loss_1 <= val_loss_2:
+            m, chosen_arch = ae_1, "16/8"
+        else:
+            m, chosen_arch = ae_2, "32/16"
     else:
         raise ValueError(model_type)
 
@@ -164,6 +186,10 @@ def train_and_eval_lomo_fold(df_csgo: pd.DataFrame, fold_name: str, model_type: 
 
     test_res = evaluate_set(model_type, m, X_test, t_1, t_5)
     test_res.pop("scores")
+    test_res["feature_config"] = "without_zscores"
+    test_res["feature_count"] = len(cols)
+    if chosen_arch is not None:
+        test_res["chosen_arch"] = chosen_arch
     return test_res
 
 
@@ -270,7 +296,14 @@ def run_evaluation():
                 t_1pct = m_info["thresholds"]["1pct"]
                 t_5pct = m_info["thresholds"]["5pct"]
 
-                input_dim = m_info.get("input_dim", 24)
+                input_dim = m_info.get("input_dim", 20 if "without_zscores" in cfg_key else 24)
+                m_path = get_model_path(dom_models_dir, cfg_key, m_type)
+                p_path = dom_models_dir / f"preprocessor_{cfg_key}.joblib"
+                m_sha = sha256_file(m_path)
+                p_sha = sha256_file(p_path)
+                if "file_sha256" in m_info and m_info["file_sha256"] != m_sha:
+                    raise RuntimeError(f"Model hash mismatch for {m_path}: manifest {m_info['file_sha256']} != disk {m_sha}")
+
                 model, preproc = load_model_and_preprocessor(dom_models_dir, cfg_key, m_type, input_dim=input_dim)
                 X_test = transform_data(test_df, preproc)
 
@@ -281,16 +314,22 @@ def run_evaluation():
                 clip_fa = compute_clip_level_false_alarms(test_df, scores, t_1pct, t_5pct)
 
                 eval_results["domains"][domain][cfg_key][m_type] = {
+                    "config_key": cfg_key,
+                    "model_file": m_path.name,
+                    "model_sha256": m_sha,
+                    "preprocessor_sha256": p_sha,
+                    "feature_count": len(preproc["feature_cols"]),
+                    "feature_cols": list(preproc["feature_cols"]),
                     "window_evaluation": test_res,
                     "clip_level_false_alarms": clip_fa,
                 }
                 print(f"  {m_type:17s} -> Test FPR @1%: {test_res['fpr_1pct']*100:.2f}% ({test_res['flagged_1pct']}/{test_res['n_windows']}) | @5%: {test_res['fpr_5pct']*100:.2f}% ({test_res['flagged_5pct']}/{test_res['n_windows']}) | Clip FA top-1 @1%: {clip_fa['top_1']['clip_fpr_1pct']*100:.1f}%")
 
     # -----------------------------------------------------------------
-    # LOMO Cross-Validation for CS:GO Competitive (2s_kinematics_only)
+    # LOMO Cross-Validation for CS:GO Competitive (2s_without_zscores)
     # -----------------------------------------------------------------
     print("\n=======================================================")
-    print("Running Leave-One-Match-Out (LOMO) Cross-Validation on CS:GO")
+    print("Running Leave-One-Match-Out (LOMO) Cross-Validation on CS:GO (2s_without_zscores)")
     print("=======================================================")
     csgo_2s = df_2s[df_2s["domain"] == "csgo_competitive"].copy()
     folds = ["lomo_fold1", "lomo_fold2", "lomo_fold3"]
@@ -305,6 +344,9 @@ def run_evaluation():
         fpr1_vals = [r["fpr_1pct"] for r in fold_results]
         fpr5_vals = [r["fpr_5pct"] for r in fold_results]
         eval_results["lomo_cross_validation_csgo"][m_type] = {
+            "feature_config": "without_zscores",
+            "feature_count": len(KINEMATIC_WITHOUT_ZSCORES),
+            "feature_cols": list(KINEMATIC_WITHOUT_ZSCORES),
             "folds": {f_name: fold_results[i] for i, f_name in enumerate(folds)},
             "mean_fpr_1pct": float(np.mean(fpr1_vals)),
             "min_fpr_1pct": float(np.min(fpr1_vals)),
@@ -317,7 +359,7 @@ def run_evaluation():
         print(f"  >> {m_type:17s} LOMO Mean FPR @5%: {np.mean(fpr5_vals)*100:.2f}% (range: {np.min(fpr5_vals)*100:.2f}% - {np.max(fpr5_vals)*100:.2f}%)")
 
     # -----------------------------------------------------------------
-    # CS:GO Expert Evaluation (Plan A CS:GO Models)
+    # CS:GO Expert Evaluation (Plan A CS:GO Models: 20-feat primary & ablations)
     # -----------------------------------------------------------------
     print("\n=======================================================")
     print("Evaluating CS:GO Expert Aim Set (Clean Evaluation-Only Set)")
@@ -327,14 +369,24 @@ def run_evaluation():
     print(f"Expert 2s windows: {len(expert_df_2s)} | 4s windows: {len(expert_df_4s)}")
 
     csgo_models_dir = models_dir / "csgo_competitive"
-    for win_dur, exp_df in [("2s", expert_df_2s), ("4s", expert_df_4s)]:
-        cfg_key = f"{win_dur}_kinematics_only"
+    for cfg_key, exp_df in [
+        ("2s_without_zscores", expert_df_2s),
+        ("2s_kinematics_only", expert_df_2s),
+        ("4s_kinematics_only", expert_df_4s),
+    ]:
         eval_results["csgo_expert_evaluation"][cfg_key] = {}
         for m_type in model_types:
             m_info = training_manifest["csgo_competitive"][cfg_key][m_type]
             t_1pct = m_info["thresholds"]["1pct"]
             t_5pct = m_info["thresholds"]["5pct"]
-            input_dim = m_info.get("input_dim", 24)
+            input_dim = m_info.get("input_dim", 20 if "without_zscores" in cfg_key else 24)
+
+            m_path = get_model_path(csgo_models_dir, cfg_key, m_type)
+            p_path = csgo_models_dir / f"preprocessor_{cfg_key}.joblib"
+            m_sha = sha256_file(m_path)
+            p_sha = sha256_file(p_path)
+            if "file_sha256" in m_info and m_info["file_sha256"] != m_sha:
+                raise RuntimeError(f"Model hash mismatch for {m_path}")
 
             model, preproc = load_model_and_preprocessor(csgo_models_dir, cfg_key, m_type, input_dim=input_dim)
             X_exp = transform_data(exp_df, preproc)
@@ -343,19 +395,30 @@ def run_evaluation():
             clip_fa = compute_clip_level_false_alarms(exp_df, scores, t_1pct, t_5pct)
 
             eval_results["csgo_expert_evaluation"][cfg_key][m_type] = {
+                "config_key": cfg_key,
+                "model_file": m_path.name,
+                "model_sha256": m_sha,
+                "preprocessor_sha256": p_sha,
+                "feature_count": len(preproc["feature_cols"]),
+                "feature_cols": list(preproc["feature_cols"]),
                 "window_evaluation": exp_res,
                 "clip_level_false_alarms": clip_fa,
             }
             print(f"  [{cfg_key}] {m_type:17s} -> Expert FPR @1%: {exp_res['fpr_1pct']*100:.2f}% ({exp_res['flagged_1pct']}/{exp_res['n_windows']}) | @5%: {exp_res['fpr_5pct']*100:.2f}% ({exp_res['flagged_5pct']}/{exp_res['n_windows']}) | Clip FA top-1 @1%: {clip_fa['top_1']['clip_fpr_1pct']*100:.1f}%")
 
     # -----------------------------------------------------------------
-    # Outlier Window Inspection: Top 3 Clean Test & Top 3 Expert
+    # Outlier Window Inspection: Top 3 Clean Test & Top 3 Expert (Primary 2s_without_zscores IF)
     # -----------------------------------------------------------------
     print("\n=======================================================")
-    print("Extracting Outlier Inspection Windows & Contact Sheets")
+    print("Extracting Outlier Inspection Windows & Contact Sheets (2s_without_zscores)")
     print("=======================================================")
-    # Use Isolation Forest on 2s_kinematics_only
-    iso_model, preproc = load_model_and_preprocessor(csgo_models_dir, "2s_kinematics_only", "isolation_forest")
+    primary_cfg = "2s_without_zscores"
+    iso_m_path = get_model_path(csgo_models_dir, primary_cfg, "isolation_forest")
+    iso_p_path = csgo_models_dir / f"preprocessor_{primary_cfg}.joblib"
+    iso_sha = sha256_file(iso_m_path)
+    iso_p_sha = sha256_file(iso_p_path)
+    iso_t1 = training_manifest["csgo_competitive"][primary_cfg]["isolation_forest"]["thresholds"]["1pct"]
+    iso_model, preproc = load_model_and_preprocessor(csgo_models_dir, primary_cfg, "isolation_forest", input_dim=20)
     
     # 1. CS:GO Clean Test Outliers
     csgo_test_df = df_2s[(df_2s["domain"] == "csgo_competitive") & (df_2s["default_split"] == "test")].copy()
@@ -375,17 +438,24 @@ def run_evaluation():
     for idx, row in top_clean_test.iterrows():
         stem = row["source_stem"]
         vid_path = video_root / f"{stem}.mp4"
-        sheet_path = inspection_dir / f"clean_test_outlier_{stem[:25]}_{row['window_start_s']:.1f}s.png"
-        title = f"Clean Test Outlier: {stem[:25]} | Score={row['anomaly_score']:.4f} | Window [{row['window_start_s']:.1f}s - {row['window_end_s']:.1f}s]"
+        sheet_path = inspection_dir / f"clean_test_outlier_20feat_{stem[:25]}_{row['window_start_s']:.1f}s.png"
+        title = f"Clean Test (20-feat IF): {stem[:25]} | Score={row['anomaly_score']:.4f} | [{row['window_start_s']:.1f}s - {row['window_end_s']:.1f}s]"
         extracted = False
         if vid_path.exists():
             extracted = extract_contact_sheet(vid_path, row["window_start_s"], row["window_end_s"], sheet_path, title)
 
         eval_results["outlier_inspection"].append({
             "set": "clean_test",
+            "config_key": primary_cfg,
+            "model_file": iso_m_path.name,
+            "model_sha256": iso_sha,
+            "preprocessor_sha256": iso_p_sha,
+            "feature_cols": list(preproc["feature_cols"]),
+            "threshold_1pct": float(iso_t1),
             "source_stem": stem,
             "window_start_s": float(row["window_start_s"]),
             "window_end_s": float(row["window_end_s"]),
+            "round_start_t_lt_3s": bool(row["window_start_s"] < 3.0),
             "anomaly_score": float(row["anomaly_score"]),
             "peak_acc": float(row["clip_acc_p95"]),
             "nominal_ang_speed_p95": float(row["nominal_ang_speed_p95"]),
@@ -398,17 +468,24 @@ def run_evaluation():
     for idx, row in top_expert.iterrows():
         stem = row["source_stem"]
         vid_path = video_root / f"{stem}.mp4"
-        sheet_path = inspection_dir / f"csgo_expert_outlier_{stem}_{row['window_start_s']:.1f}s.png"
-        title = f"CS:GO Expert Outlier: {stem} | Score={row['anomaly_score']:.4f} | Window [{row['window_start_s']:.1f}s - {row['window_end_s']:.1f}s]"
+        sheet_path = inspection_dir / f"csgo_expert_outlier_20feat_{stem}_{row['window_start_s']:.1f}s.png"
+        title = f"CS:GO Expert (20-feat IF): {stem} | Score={row['anomaly_score']:.4f} | [{row['window_start_s']:.1f}s - {row['window_end_s']:.1f}s]"
         extracted = False
         if vid_path.exists():
             extracted = extract_contact_sheet(vid_path, row["window_start_s"], row["window_end_s"], sheet_path, title)
 
         eval_results["outlier_inspection"].append({
             "set": "csgo_expert",
+            "config_key": primary_cfg,
+            "model_file": iso_m_path.name,
+            "model_sha256": iso_sha,
+            "preprocessor_sha256": iso_p_sha,
+            "feature_cols": list(preproc["feature_cols"]),
+            "threshold_1pct": float(iso_t1),
             "source_stem": stem,
             "window_start_s": float(row["window_start_s"]),
             "window_end_s": float(row["window_end_s"]),
+            "round_start_t_lt_3s": bool(row["window_start_s"] < 3.0),
             "anomaly_score": float(row["anomaly_score"]),
             "peak_acc": float(row["clip_acc_p95"]),
             "nominal_ang_speed_p95": float(row["nominal_ang_speed_p95"]),

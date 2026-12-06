@@ -1,0 +1,70 @@
+{
+  "clip_counts": {
+    "eval_only": {
+      "csgo_competitive": 0,
+      "csgo_expert": 13,
+      "teapearce": 0,
+      "valorant": 0
+    },
+    "test": {
+      "csgo_competitive": 46,
+      "csgo_expert": 0,
+      "teapearce": 8,
+      "valorant": 51
+    },
+    "train": {
+      "csgo_competitive": 157,
+      "csgo_expert": 0,
+      "teapearce": 30,
+      "valorant": 59
+    },
+    "val": {
+      "csgo_competitive": 84,
+      "csgo_expert": 0,
+      "teapearce": 7,
+      "valorant": 13
+    }
+  },
+  "top1_rule": {
+    "val": {
+      "n_clips": 84,
+      "k_flagged": 53,
+      "fpr": 0.6309523809523809,
+      "ci_95": [
+        0.5186641452466931,
+        0.733719249896752
+      ]
+    },
+    "test": {
+      "n_clips": 46,
+      "k_flagged": 29,
+      "fpr": 0.6304347826086957,
+      "ci_95": [
+        0.47548451740916303,
+        0.7679342812000558
+      ]
+    },
+    "expert": {
+      "n_clips": 13,
+      "k_flagged": 7,
+      "fpr": 0.5384615384615384,
+      "ci_95": [
+        0.25134548227030357,
+        0.807767558198712
+      ]
+    }
+  },
+  "option_a_min_m": {
+    "M3": {
+      "val_fpr": 0.23809523809523808,
+      "test_fpr": 0.30434782608695654,
+      "exp_fpr": 0.07692307692307693
+    }
+  },
+  "option_b_p90": {
+    "val_calibrated_threshold": 0.5781613062716536,
+    "val_fpr": 0.05952380952380952,
+    "test_fpr": 0.13043478260869565,
+    "exp_fpr": 0.0
+  }
+}

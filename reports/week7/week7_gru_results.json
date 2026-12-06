@@ -1,0 +1,2507 @@
+{
+  "timestamp": "2026-12-02T09:11:32.454014",
+  "elapsed_seconds": 83.88,
+  "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "cuda_available": true,
+  "torch_version": "2.14.1+cu126",
+  "architecture": "SmallGRUAutoencoder (1-layer GRU enc h=16 -> z=8 -> 1-layer GRU dec h=16 + fixed sinusoidal schedule -> 3ch MSE)",
+  "models_manifest": [
+    {
+      "run_key": "csgo_competitive__2s_30hz__no_mask__default__seed42",
+      "weights_path": "data\\derived\\models\\week7_gru\\csgo_competitive__2s_30hz__no_mask__default__seed42.pt",
+      "weights_sha256": "ebfdb165439f867a2e24d9ddf04c9c804e3ea43d0cd38215e3016a4d45214d70",
+      "in_channels": 3,
+      "seq_len": 60,
+      "hidden_dim": 16,
+      "latent_dim": 8,
+      "n_params": 2971,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 30,
+      "patience": 5,
+      "epochs_ran": 30,
+      "best_epoch": 30,
+      "best_val_loss": 0.776279,
+      "n_train": 3682,
+      "n_val": 2577,
+      "quantile_rule": "np.quantile(val_scores, q, method='higher'); flag iff score > tau",
+      "val_thresh_1pct": 5.165993,
+      "val_thresh_5pct": 2.873163,
+      "achieved_val_fpr_1pct": 0.97,
+      "achieved_val_fpr_5pct": 4.97,
+      "low_resolution_threshold_flag": false,
+      "fit_seconds": 6.96,
+      "peak_gpu_mb": 43.37,
+      "scaler": {
+        "mean": [
+          -0.042047351598739624,
+          -0.6240653395652771,
+          21.62369728088379
+        ],
+        "std": [
+          40.54677963256836,
+          15.78561782836914,
+          37.76286697387695
+        ]
+      }
+    },
+    {
+      "run_key": "valorant__2s_30hz__no_mask__default__seed42",
+      "weights_path": "data\\derived\\models\\week7_gru\\valorant__2s_30hz__no_mask__default__seed42.pt",
+      "weights_sha256": "88e1e37c39bf49f625f2c232701b086f0d5e852593fda5cd6e5844a4ec6cdbff",
+      "in_channels": 3,
+      "seq_len": 60,
+      "hidden_dim": 16,
+      "latent_dim": 8,
+      "n_params": 2971,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 30,
+      "patience": 5,
+      "epochs_ran": 30,
+      "best_epoch": 30,
+      "best_val_loss": 0.640869,
+      "n_train": 680,
+      "n_val": 177,
+      "quantile_rule": "np.quantile(val_scores, q, method='higher'); flag iff score > tau",
+      "val_thresh_1pct": 3.57663,
+      "val_thresh_5pct": 1.906046,
+      "achieved_val_fpr_1pct": 0.56,
+      "achieved_val_fpr_5pct": 4.52,
+      "low_resolution_threshold_flag": true,
+      "fit_seconds": 1.24,
+      "peak_gpu_mb": 37.53,
+      "scaler": {
+        "mean": [
+          1.1293420791625977,
+          -0.5467185378074646,
+          26.428508758544922
+        ],
+        "std": [
+          47.296302795410156,
+          11.343440055847168,
+          40.84999465942383
+        ]
+      }
+    },
+    {
+      "run_key": "teapearce__2s_30hz__no_mask__default__seed42",
+      "weights_path": "data\\derived\\models\\week7_gru\\teapearce__2s_30hz__no_mask__default__seed42.pt",
+      "weights_sha256": "f5b7004b607f865ca0b654121272778d6b77da18223486eca67b2ca91a8c3c87",
+      "in_channels": 3,
+      "seq_len": 60,
+      "hidden_dim": 16,
+      "latent_dim": 8,
+      "n_params": 2971,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 30,
+      "patience": 5,
+      "epochs_ran": 30,
+      "best_epoch": 30,
+      "best_val_loss": 0.727528,
+      "n_train": 1826,
+      "n_val": 425,
+      "quantile_rule": "np.quantile(val_scores, q, method='higher'); flag iff score > tau",
+      "val_thresh_1pct": 2.815987,
+      "val_thresh_5pct": 2.178965,
+      "achieved_val_fpr_1pct": 0.94,
+      "achieved_val_fpr_5pct": 4.94,
+      "low_resolution_threshold_flag": true,
+      "fit_seconds": 3.4,
+      "peak_gpu_mb": 43.43,
+      "scaler": {
+        "mean": [
+          -2.8687286376953125,
+          -0.4220363199710846,
+          27.536970138549805
+        ],
+        "std": [
+          30.936290740966797,
+          20.092830657958984,
+          24.71636962890625
+        ]
+      }
+    },
+    {
+      "run_key": "csgo_competitive__2s_30hz__no_mask__default__seed43",
+      "weights_path": "data\\derived\\models\\week7_gru\\csgo_competitive__2s_30hz__no_mask__default__seed43.pt",
+      "weights_sha256": "3d1d7ef94728e028e767607508f1fe4c6e8419455c450d45805997888beeb1dd",
+      "in_channels": 3,
+      "seq_len": 60,
+      "hidden_dim": 16,
+      "latent_dim": 8,
+      "n_params": 2971,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 30,
+      "patience": 5,
+      "epochs_ran": 30,
+      "best_epoch": 30,
+      "best_val_loss": 0.811559,
+      "n_train": 3682,
+      "n_val": 2577,
+      "quantile_rule": "np.quantile(val_scores, q, method='higher'); flag iff score > tau",
+      "val_thresh_1pct": 5.258584,
+      "val_thresh_5pct": 2.990077,
+      "achieved_val_fpr_1pct": 0.97,
+      "achieved_val_fpr_5pct": 4.97,
+      "low_resolution_threshold_flag": false,
+      "fit_seconds": 6.62,
+      "peak_gpu_mb": 43.46,
+      "scaler": {
+        "mean": [
+          -0.042047351598739624,
+          -0.6240653395652771,
+          21.62369728088379
+        ],
+        "std": [
+          40.54677963256836,
+          15.78561782836914,
+          37.76286697387695
+        ]
+      }
+    },
+    {
+      "run_key": "csgo_competitive__2s_30hz__no_mask__default__seed44",
+      "weights_path": "data\\derived\\models\\week7_gru\\csgo_competitive__2s_30hz__no_mask__default__seed44.pt",
+      "weights_sha256": "2f234a6683532c53d8415fd6e33448fd328aa581372c93378f92c693244ea3ec",
+      "in_channels": 3,
+      "seq_len": 60,
+      "hidden_dim": 16,
+      "latent_dim": 8,
+      "n_params": 2971,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 30,
+      "patience": 5,
+      "epochs_ran": 30,
+      "best_epoch": 30,
+      "best_val_loss": 0.786005,
+      "n_train": 3682,
+      "n_val": 2577,
+      "quantile_rule": "np.quantile(val_scores, q, method='higher'); flag iff score > tau",
+      "val_thresh_1pct": 5.027999,
+      "val_thresh_5pct": 2.895041,
+      "achieved_val_fpr_1pct": 0.97,
+      "achieved_val_fpr_5pct": 4.97,
+      "low_resolution_threshold_flag": false,
+      "fit_seconds": 6.92,
+      "peak_gpu_mb": 43.49,
+      "scaler": {
+        "mean": [
+          -0.042047351598739624,
+          -0.6240653395652771,
+          21.62369728088379
+        ],
+        "std": [
+          40.54677963256836,
+          15.78561782836914,
+          37.76286697387695
+        ]
+      }
+    },
+    {
+      "run_key": "valorant__2s_30hz__no_mask__default__seed43",
+      "weights_path": "data\\derived\\models\\week7_gru\\valorant__2s_30hz__no_mask__default__seed43.pt",
+      "weights_sha256": "e12a4df44d9d3ac32d4e5b1026121aedca5ec999fe4d5e96c77aa5b098636d01",
+      "in_channels": 3,
+      "seq_len": 60,
+      "hidden_dim": 16,
+      "latent_dim": 8,
+      "n_params": 2971,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 30,
+      "patience": 5,
+      "epochs_ran": 30,
+      "best_epoch": 30,
+      "best_val_loss": 0.640492,
+      "n_train": 680,
+      "n_val": 177,
+      "quantile_rule": "np.quantile(val_scores, q, method='higher'); flag iff score > tau",
+      "val_thresh_1pct": 3.793494,
+      "val_thresh_5pct": 1.932162,
+      "achieved_val_fpr_1pct": 0.56,
+      "achieved_val_fpr_5pct": 4.52,
+      "low_resolution_threshold_flag": true,
+      "fit_seconds": 1.29,
+      "peak_gpu_mb": 37.65,
+      "scaler": {
+        "mean": [
+          1.1293420791625977,
+          -0.5467185378074646,
+          26.428508758544922
+        ],
+        "std": [
+          47.296302795410156,
+          11.343440055847168,
+          40.84999465942383
+        ]
+      }
+    },
+    {
+      "run_key": "valorant__2s_30hz__no_mask__default__seed44",
+      "weights_path": "data\\derived\\models\\week7_gru\\valorant__2s_30hz__no_mask__default__seed44.pt",
+      "weights_sha256": "511db5cd8ad4457189cd1216bf7489c6c9405c2f384d5acd0a71c7eab84a2299",
+      "in_channels": 3,
+      "seq_len": 60,
+      "hidden_dim": 16,
+      "latent_dim": 8,
+      "n_params": 2971,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 30,
+      "patience": 5,
+      "epochs_ran": 30,
+      "best_epoch": 30,
+      "best_val_loss": 0.651523,
+      "n_train": 680,
+      "n_val": 177,
+      "quantile_rule": "np.quantile(val_scores, q, method='higher'); flag iff score > tau",
+      "val_thresh_1pct": 3.661853,
+      "val_thresh_5pct": 1.895783,
+      "achieved_val_fpr_1pct": 0.56,
+      "achieved_val_fpr_5pct": 4.52,
+      "low_resolution_threshold_flag": true,
+      "fit_seconds": 1.26,
+      "peak_gpu_mb": 37.69,
+      "scaler": {
+        "mean": [
+          1.1293420791625977,
+          -0.5467185378074646,
+          26.428508758544922
+        ],
+        "std": [
+          47.296302795410156,
+          11.343440055847168,
+          40.84999465942383
+        ]
+      }
+    },
+    {
+      "run_key": "teapearce__2s_30hz__no_mask__default__seed43",
+      "weights_path": "data\\derived\\models\\week7_gru\\teapearce__2s_30hz__no_mask__default__seed43.pt",
+      "weights_sha256": "ef3176e832a851856d8285cee2c2bf9ff46b9a1f5ccf6aacbb18adc092e0fa76",
+      "in_channels": 3,
+      "seq_len": 60,
+      "hidden_dim": 16,
+      "latent_dim": 8,
+      "n_params": 2971,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 30,
+      "patience": 5,
+      "epochs_ran": 30,
+      "best_epoch": 30,
+      "best_val_loss": 0.724754,
+      "n_train": 1826,
+      "n_val": 425,
+      "quantile_rule": "np.quantile(val_scores, q, method='higher'); flag iff score > tau",
+      "val_thresh_1pct": 2.786213,
+      "val_thresh_5pct": 2.135292,
+      "achieved_val_fpr_1pct": 0.94,
+      "achieved_val_fpr_5pct": 4.94,
+      "low_resolution_threshold_flag": true,
+      "fit_seconds": 3.14,
+      "peak_gpu_mb": 43.58,
+      "scaler": {
+        "mean": [
+          -2.8687286376953125,
+          -0.4220363199710846,
+          27.536970138549805
+        ],
+        "std": [
+          30.936290740966797,
+          20.092830657958984,
+          24.71636962890625
+        ]
+      }
+    },
+    {
+      "run_key": "teapearce__2s_30hz__no_mask__default__seed44",
+      "weights_path": "data\\derived\\models\\week7_gru\\teapearce__2s_30hz__no_mask__default__seed44.pt",
+      "weights_sha256": "f55cf2bd409f60143e6dea73a1ed74e5dd7a268d930f6e8d1f983892199c0abe",
+      "in_channels": 3,
+      "seq_len": 60,
+      "hidden_dim": 16,
+      "latent_dim": 8,
+      "n_params": 2971,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 30,
+      "patience": 5,
+      "epochs_ran": 30,
+      "best_epoch": 30,
+      "best_val_loss": 0.725094,
+      "n_train": 1826,
+      "n_val": 425,
+      "quantile_rule": "np.quantile(val_scores, q, method='higher'); flag iff score > tau",
+      "val_thresh_1pct": 2.779568,
+      "val_thresh_5pct": 2.144513,
+      "achieved_val_fpr_1pct": 0.94,
+      "achieved_val_fpr_5pct": 4.94,
+      "low_resolution_threshold_flag": true,
+      "fit_seconds": 3.09,
+      "peak_gpu_mb": 43.61,
+      "scaler": {
+        "mean": [
+          -2.8687286376953125,
+          -0.4220363199710846,
+          27.536970138549805
+        ],
+        "std": [
+          30.936290740966797,
+          20.092830657958984,
+          24.71636962890625
+        ]
+      }
+    },
+    {
+      "run_key": "csgo_competitive__4s_30hz_no_mask__default__seed42",
+      "weights_path": "data\\derived\\models\\week7_gru\\csgo_competitive__4s_30hz_no_mask__default__seed42.pt",
+      "weights_sha256": "cb0e39e5949aeabddd5afb31b4c6f8537a8359e42a644d6f5a54192f55f56a3a",
+      "in_channels": 3,
+      "seq_len": 120,
+      "hidden_dim": 16,
+      "latent_dim": 8,
+      "n_params": 2971,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 30,
+      "patience": 5,
+      "epochs_ran": 30,
+      "best_epoch": 30,
+      "best_val_loss": 0.909763,
+      "n_train": 1770,
+      "n_val": 1262,
+      "quantile_rule": "np.quantile(val_scores, q, method='higher'); flag iff score > tau",
+      "val_thresh_1pct": 4.581054,
+      "val_thresh_5pct": 2.717912,
+      "achieved_val_fpr_1pct": 0.95,
+      "achieved_val_fpr_5pct": 4.99,
+      "low_resolution_threshold_flag": false,
+      "fit_seconds": 3.3,
+      "peak_gpu_mb": 62.91,
+      "scaler": {
+        "mean": [
+          -0.09388408064842224,
+          -0.5681833028793335,
+          20.748870849609375
+        ],
+        "std": [
+          39.52830123901367,
+          15.358905792236328,
+          36.98917007446289
+        ]
+      }
+    },
+    {
+      "run_key": "valorant__4s_30hz_no_mask__default__seed42",
+      "weights_path": "data\\derived\\models\\week7_gru\\valorant__4s_30hz_no_mask__default__seed42.pt",
+      "weights_sha256": "95b53ab536141e60312eae267bce6688b9abf03a7056dc7fde9858eee2b7dd9a",
+      "in_channels": 3,
+      "seq_len": 120,
+      "hidden_dim": 16,
+      "latent_dim": 8,
+      "n_params": 2971,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 30,
+      "patience": 5,
+      "epochs_ran": 13,
+      "best_epoch": 8,
+      "best_val_loss": 0.708783,
+      "n_train": 322,
+      "n_val": 83,
+      "quantile_rule": "np.quantile(val_scores, q, method='higher'); flag iff score > tau",
+      "val_thresh_1pct": 2.566186,
+      "val_thresh_5pct": 2.061859,
+      "achieved_val_fpr_1pct": 0.0,
+      "achieved_val_fpr_5pct": 4.82,
+      "low_resolution_threshold_flag": true,
+      "fit_seconds": 0.31,
+      "peak_gpu_mb": 43.28,
+      "scaler": {
+        "mean": [
+          1.287475824356079,
+          -0.5446739792823792,
+          25.489877700805664
+        ],
+        "std": [
+          46.593563079833984,
+          10.948775291442871,
+          40.534629821777344
+        ]
+      }
+    },
+    {
+      "run_key": "teapearce__4s_30hz_no_mask__default__seed42",
+      "weights_path": "data\\derived\\models\\week7_gru\\teapearce__4s_30hz_no_mask__default__seed42.pt",
+      "weights_sha256": "060ce28883d3444ad05b42fd8a5fa84945d04b63be40f76988a60a49d7b08b4c",
+      "in_channels": 3,
+      "seq_len": 120,
+      "hidden_dim": 16,
+      "latent_dim": 8,
+      "n_params": 2971,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 30,
+      "patience": 5,
+      "epochs_ran": 30,
+      "best_epoch": 30,
+      "best_val_loss": 0.782509,
+      "n_train": 900,
+      "n_val": 210,
+      "quantile_rule": "np.quantile(val_scores, q, method='higher'); flag iff score > tau",
+      "val_thresh_1pct": 2.406803,
+      "val_thresh_5pct": 2.000597,
+      "achieved_val_fpr_1pct": 0.95,
+      "achieved_val_fpr_5pct": 4.76,
+      "low_resolution_threshold_flag": true,
+      "fit_seconds": 1.74,
+      "peak_gpu_mb": 55.8,
+      "scaler": {
+        "mean": [
+          -2.898066282272339,
+          -0.3998001515865326,
+          27.503684997558594
+        ],
+        "std": [
+          30.911828994750977,
+          20.081472396850586,
+          24.716646194458008
+        ]
+      }
+    },
+    {
+      "run_key": "csgo_competitive__2s_30hz_with_mask__default__seed42",
+      "weights_path": "data\\derived\\models\\week7_gru\\csgo_competitive__2s_30hz_with_mask__default__seed42.pt",
+      "weights_sha256": "c78bf4de1d2820234d553be558e956927a7810b5f1ebd1b79a30c53102e6ae69",
+      "in_channels": 4,
+      "seq_len": 60,
+      "hidden_dim": 16,
+      "latent_dim": 8,
+      "n_params": 3019,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 30,
+      "patience": 5,
+      "epochs_ran": 30,
+      "best_epoch": 28,
+      "best_val_loss": 0.778537,
+      "n_train": 3682,
+      "n_val": 2577,
+      "quantile_rule": "np.quantile(val_scores, q, method='higher'); flag iff score > tau",
+      "val_thresh_1pct": 5.191144,
+      "val_thresh_5pct": 2.853798,
+      "achieved_val_fpr_1pct": 0.97,
+      "achieved_val_fpr_5pct": 4.97,
+      "low_resolution_threshold_flag": false,
+      "fit_seconds": 6.87,
+      "peak_gpu_mb": 43.81,
+      "scaler": {
+        "mean": [
+          -0.042047351598739624,
+          -0.6240653395652771,
+          21.62369728088379
+        ],
+        "std": [
+          40.54677963256836,
+          15.78561782836914,
+          37.76286697387695
+        ]
+      }
+    },
+    {
+      "run_key": "valorant__2s_30hz_with_mask__default__seed42",
+      "weights_path": "data\\derived\\models\\week7_gru\\valorant__2s_30hz_with_mask__default__seed42.pt",
+      "weights_sha256": "293eb1d03976f4ab2f10dbe7ccc917e0f134aaa73adaebc922fceaad9b01a35c",
+      "in_channels": 4,
+      "seq_len": 60,
+      "hidden_dim": 16,
+      "latent_dim": 8,
+      "n_params": 3019,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 30,
+      "patience": 5,
+      "epochs_ran": 30,
+      "best_epoch": 30,
+      "best_val_loss": 0.64609,
+      "n_train": 680,
+      "n_val": 177,
+      "quantile_rule": "np.quantile(val_scores, q, method='higher'); flag iff score > tau",
+      "val_thresh_1pct": 3.652269,
+      "val_thresh_5pct": 1.865584,
+      "achieved_val_fpr_1pct": 0.56,
+      "achieved_val_fpr_5pct": 4.52,
+      "low_resolution_threshold_flag": true,
+      "fit_seconds": 1.28,
+      "peak_gpu_mb": 37.96,
+      "scaler": {
+        "mean": [
+          1.1293420791625977,
+          -0.5467185378074646,
+          26.428508758544922
+        ],
+        "std": [
+          47.296302795410156,
+          11.343440055847168,
+          40.84999465942383
+        ]
+      }
+    },
+    {
+      "run_key": "teapearce__2s_30hz_with_mask__default__seed42",
+      "weights_path": "data\\derived\\models\\week7_gru\\teapearce__2s_30hz_with_mask__default__seed42.pt",
+      "weights_sha256": "d44ac7f8dd1990deb4b462b01f159d303fe88ae44c17780f8dc2fd31bded3116",
+      "in_channels": 4,
+      "seq_len": 60,
+      "hidden_dim": 16,
+      "latent_dim": 8,
+      "n_params": 3019,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 30,
+      "patience": 5,
+      "epochs_ran": 30,
+      "best_epoch": 30,
+      "best_val_loss": 0.723348,
+      "n_train": 1826,
+      "n_val": 425,
+      "quantile_rule": "np.quantile(val_scores, q, method='higher'); flag iff score > tau",
+      "val_thresh_1pct": 2.789046,
+      "val_thresh_5pct": 2.1333,
+      "achieved_val_fpr_1pct": 0.94,
+      "achieved_val_fpr_5pct": 4.94,
+      "low_resolution_threshold_flag": true,
+      "fit_seconds": 3.48,
+      "peak_gpu_mb": 43.87,
+      "scaler": {
+        "mean": [
+          -2.8687286376953125,
+          -0.4220363199710846,
+          27.536970138549805
+        ],
+        "std": [
+          30.936290740966797,
+          20.092830657958984,
+          24.71636962890625
+        ]
+      }
+    },
+    {
+      "run_key": "csgo_competitive__2s_16hz_no_mask__default__seed42",
+      "weights_path": "data\\derived\\models\\week7_gru\\csgo_competitive__2s_16hz_no_mask__default__seed42.pt",
+      "weights_sha256": "bce123652c3824eedc67230ae83f0b10fd9e109b9196fa32e807d1c8a0512e50",
+      "in_channels": 3,
+      "seq_len": 32,
+      "hidden_dim": 16,
+      "latent_dim": 8,
+      "n_params": 2971,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 30,
+      "patience": 5,
+      "epochs_ran": 30,
+      "best_epoch": 30,
+      "best_val_loss": 0.800504,
+      "n_train": 3682,
+      "n_val": 2577,
+      "quantile_rule": "np.quantile(val_scores, q, method='higher'); flag iff score > tau",
+      "val_thresh_1pct": 5.553525,
+      "val_thresh_5pct": 3.024225,
+      "achieved_val_fpr_1pct": 0.97,
+      "achieved_val_fpr_5pct": 4.97,
+      "low_resolution_threshold_flag": false,
+      "fit_seconds": 6.66,
+      "peak_gpu_mb": 34.99,
+      "scaler": {
+        "mean": [
+          -0.10926240682601929,
+          -0.5829835534095764,
+          22.097248077392578
+        ],
+        "std": [
+          42.64767074584961,
+          16.7818546295166,
+          40.15616989135742
+        ]
+      }
+    },
+    {
+      "run_key": "valorant__2s_16hz_no_mask__default__seed42",
+      "weights_path": "data\\derived\\models\\week7_gru\\valorant__2s_16hz_no_mask__default__seed42.pt",
+      "weights_sha256": "97d37a583adaf2b92ef156a6814b1ccf2ce3def7d099a3e83715408e4b0e3250",
+      "in_channels": 3,
+      "seq_len": 32,
+      "hidden_dim": 16,
+      "latent_dim": 8,
+      "n_params": 2971,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 30,
+      "patience": 5,
+      "epochs_ran": 30,
+      "best_epoch": 30,
+      "best_val_loss": 0.597584,
+      "n_train": 680,
+      "n_val": 177,
+      "quantile_rule": "np.quantile(val_scores, q, method='higher'); flag iff score > tau",
+      "val_thresh_1pct": 3.50676,
+      "val_thresh_5pct": 1.898962,
+      "achieved_val_fpr_1pct": 0.56,
+      "achieved_val_fpr_5pct": 4.52,
+      "low_resolution_threshold_flag": true,
+      "fit_seconds": 1.26,
+      "peak_gpu_mb": 31.95,
+      "scaler": {
+        "mean": [
+          1.248643398284912,
+          -0.5354304909706116,
+          26.08643913269043
+        ],
+        "std": [
+          45.544681549072266,
+          10.837640762329102,
+          38.8987922668457
+        ]
+      }
+    },
+    {
+      "run_key": "teapearce__2s_16hz_no_mask__default__seed42",
+      "weights_path": "data\\derived\\models\\week7_gru\\teapearce__2s_16hz_no_mask__default__seed42.pt",
+      "weights_sha256": "8447ee4569ba26f1a2e8770430fe8931c5362b000fa60fe393d2c1ed9b45881c",
+      "in_channels": 3,
+      "seq_len": 32,
+      "hidden_dim": 16,
+      "latent_dim": 8,
+      "n_params": 2971,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 30,
+      "patience": 5,
+      "epochs_ran": 30,
+      "best_epoch": 30,
+      "best_val_loss": 0.685575,
+      "n_train": 1826,
+      "n_val": 425,
+      "quantile_rule": "np.quantile(val_scores, q, method='higher'); flag iff score > tau",
+      "val_thresh_1pct": 2.80798,
+      "val_thresh_5pct": 2.140618,
+      "achieved_val_fpr_1pct": 0.94,
+      "achieved_val_fpr_5pct": 4.94,
+      "low_resolution_threshold_flag": true,
+      "fit_seconds": 3.22,
+      "peak_gpu_mb": 35.05,
+      "scaler": {
+        "mean": [
+          -2.8694393634796143,
+          -0.422243595123291,
+          26.647899627685547
+        ],
+        "std": [
+          29.733121871948242,
+          19.00432586669922,
+          23.313608169555664
+        ]
+      }
+    },
+    {
+      "run_key": "csgo_competitive__2s_30hz__no_mask__lomo_fold2__seed42",
+      "weights_path": "data\\derived\\models\\week7_gru\\csgo_competitive__2s_30hz__no_mask__lomo_fold2__seed42.pt",
+      "weights_sha256": "d23700e9dbb855a2e3d0f9492735bf80558a9cc58dba9ca2c6e0156aca45c6c3",
+      "in_channels": 3,
+      "seq_len": 60,
+      "hidden_dim": 16,
+      "latent_dim": 8,
+      "n_params": 2971,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 30,
+      "patience": 5,
+      "epochs_ran": 30,
+      "best_epoch": 30,
+      "best_val_loss": 0.683483,
+      "n_train": 1044,
+      "n_val": 3675,
+      "quantile_rule": "np.quantile(val_scores, q, method='higher'); flag iff score > tau",
+      "val_thresh_1pct": 4.587657,
+      "val_thresh_5pct": 2.399573,
+      "achieved_val_fpr_1pct": 0.98,
+      "achieved_val_fpr_5pct": 4.98,
+      "low_resolution_threshold_flag": false,
+      "fit_seconds": 2.58,
+      "peak_gpu_mb": 43.91,
+      "scaler": {
+        "mean": [
+          -1.2220466136932373,
+          -0.7207459211349487,
+          27.586416244506836
+        ],
+        "std": [
+          49.44351577758789,
+          16.595077514648438,
+          44.28386306762695
+        ]
+      }
+    },
+    {
+      "run_key": "csgo_competitive__2s_30hz__no_mask__lomo_fold3__seed42",
+      "weights_path": "data\\derived\\models\\week7_gru\\csgo_competitive__2s_30hz__no_mask__lomo_fold3__seed42.pt",
+      "weights_sha256": "0ee4bc5bb14d794ec82bfc53f8d67f5f8c99d13836af888a3cac42e6552ff250",
+      "in_channels": 3,
+      "seq_len": 60,
+      "hidden_dim": 16,
+      "latent_dim": 8,
+      "n_params": 2971,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 30,
+      "patience": 5,
+      "epochs_ran": 30,
+      "best_epoch": 30,
+      "best_val_loss": 1.076018,
+      "n_train": 2584,
+      "n_val": 1037,
+      "quantile_rule": "np.quantile(val_scores, q, method='higher'); flag iff score > tau",
+      "val_thresh_1pct": 6.911351,
+      "val_thresh_5pct": 3.936127,
+      "achieved_val_fpr_1pct": 0.96,
+      "achieved_val_fpr_5pct": 4.92,
+      "low_resolution_threshold_flag": false,
+      "fit_seconds": 4.76,
+      "peak_gpu_mb": 43.94,
+      "scaler": {
+        "mean": [
+          -0.18037548661231995,
+          -0.3979640007019043,
+          21.867610931396484
+        ],
+        "std": [
+          41.17599105834961,
+          15.198681831359863,
+          38.058650970458984
+        ]
+      }
+    }
+  ],
+  "cadence_probes_primary_s42": {
+    "csgo_competitive": {
+      "pulldown_present": {
+        "chance": 0.5,
+        "input": {
+          "status": "PASS",
+          "clips_per_class": {
+            "1": 233,
+            "0": 54
+          },
+          "auroc": 0.6088,
+          "balanced_accuracy": 0.5853
+        },
+        "embedding": {
+          "status": "PASS",
+          "clips_per_class": {
+            "1": 233,
+            "0": 54
+          },
+          "auroc": 0.5702,
+          "balanced_accuracy": 0.549
+        }
+      },
+      "dup_fraction_bucket": {
+        "chance": 0.5,
+        "median_split_threshold": 0.0351,
+        "input": {
+          "status": "PASS",
+          "clips_per_class": {
+            "0": 171,
+            "1": 116
+          },
+          "auroc": 0.5347,
+          "balanced_accuracy": 0.5311
+        },
+        "embedding": {
+          "status": "PASS",
+          "clips_per_class": {
+            "0": 171,
+            "1": 116
+          },
+          "auroc": 0.5181,
+          "balanced_accuracy": 0.5116
+        }
+      },
+      "source_identity": {
+        "chance": 0.3333,
+        "input": {
+          "status": "PASS",
+          "clips_per_class": {
+            "g151-c-20220408101229287323360_de_dust2": 156,
+            "g151-c-20220402212855368210429_de_dust2": 84,
+            "g151-n-20220402174753329929803_de_dust2": 46
+          },
+          "auroc": null,
+          "balanced_accuracy": 0.4088
+        },
+        "embedding": {
+          "status": "PASS",
+          "clips_per_class": {
+            "g151-c-20220408101229287323360_de_dust2": 156,
+            "g151-c-20220402212855368210429_de_dust2": 84,
+            "g151-n-20220402174753329929803_de_dust2": 46
+          },
+          "auroc": null,
+          "balanced_accuracy": 0.3687
+        }
+      }
+    },
+    "valorant": {
+      "pulldown_present": {
+        "chance": 0.5,
+        "input": {
+          "status": "FAIL",
+          "clips_per_class": {
+            "0": 106,
+            "1": 17
+          },
+          "auroc": 0.6719,
+          "balanced_accuracy": 0.6283
+        },
+        "embedding": {
+          "status": "PASS",
+          "clips_per_class": {
+            "0": 106,
+            "1": 17
+          },
+          "auroc": 0.576,
+          "balanced_accuracy": 0.5525
+        }
+      },
+      "dup_fraction_bucket": {
+        "chance": 0.5,
+        "median_split_threshold": 0.0048,
+        "input": {
+          "status": "PASS",
+          "clips_per_class": {
+            "1": 63,
+            "0": 60
+          },
+          "auroc": 0.5827,
+          "balanced_accuracy": 0.5682
+        },
+        "embedding": {
+          "status": "PASS",
+          "clips_per_class": {
+            "1": 63,
+            "0": 60
+          },
+          "auroc": 0.5385,
+          "balanced_accuracy": 0.5372
+        }
+      },
+      "source_identity": {
+        "status": "UNCERTAIN",
+        "reason": "valorant originates from a single player/capture rig (no independent known source identities)."
+      }
+    },
+    "teapearce": {
+      "pulldown_present": {
+        "chance": 0.5,
+        "input": {
+          "status": "PASS",
+          "clips_per_class": {
+            "0": 32,
+            "1": 13
+          },
+          "auroc": 0.5497,
+          "balanced_accuracy": 0.5313
+        },
+        "embedding": {
+          "status": "PASS",
+          "clips_per_class": {
+            "0": 32,
+            "1": 13
+          },
+          "auroc": 0.5608,
+          "balanced_accuracy": 0.5398
+        }
+      },
+      "dup_fraction_bucket": {
+        "chance": 0.5,
+        "median_split_threshold": 0.017,
+        "input": {
+          "status": "PASS",
+          "clips_per_class": {
+            "0": 25,
+            "1": 20
+          },
+          "auroc": 0.5787,
+          "balanced_accuracy": 0.5577
+        },
+        "embedding": {
+          "status": "PASS",
+          "clips_per_class": {
+            "0": 25,
+            "1": 20
+          },
+          "auroc": 0.557,
+          "balanced_accuracy": 0.5414
+        }
+      },
+      "source_identity": {
+        "status": "UNCERTAIN",
+        "reason": "teapearce originates from a single player/capture rig (no independent known source identities)."
+      }
+    }
+  },
+  "cadence_probes_ablations_s42": {
+    "with_mask": {
+      "csgo_competitive": {
+        "pulldown_present": {
+          "chance": 0.5,
+          "input": {
+            "status": "PASS",
+            "clips_per_class": {
+              "1": 233,
+              "0": 54
+            },
+            "auroc": 0.6086,
+            "balanced_accuracy": 0.5878
+          },
+          "embedding": {
+            "status": "PASS",
+            "clips_per_class": {
+              "1": 233,
+              "0": 54
+            },
+            "auroc": 0.5719,
+            "balanced_accuracy": 0.5429
+          }
+        },
+        "dup_fraction_bucket": {
+          "chance": 0.5,
+          "median_split_threshold": 0.0351,
+          "input": {
+            "status": "PASS",
+            "clips_per_class": {
+              "0": 171,
+              "1": 116
+            },
+            "auroc": 0.5425,
+            "balanced_accuracy": 0.5309
+          },
+          "embedding": {
+            "status": "PASS",
+            "clips_per_class": {
+              "0": 171,
+              "1": 116
+            },
+            "auroc": 0.5207,
+            "balanced_accuracy": 0.5127
+          }
+        },
+        "source_identity": {
+          "chance": 0.3333,
+          "input": {
+            "status": "PASS",
+            "clips_per_class": {
+              "g151-c-20220408101229287323360_de_dust2": 156,
+              "g151-c-20220402212855368210429_de_dust2": 84,
+              "g151-n-20220402174753329929803_de_dust2": 46
+            },
+            "auroc": null,
+            "balanced_accuracy": 0.4099
+          },
+          "embedding": {
+            "status": "PASS",
+            "clips_per_class": {
+              "g151-c-20220408101229287323360_de_dust2": 156,
+              "g151-c-20220402212855368210429_de_dust2": 84,
+              "g151-n-20220402174753329929803_de_dust2": 46
+            },
+            "auroc": null,
+            "balanced_accuracy": 0.3718
+          }
+        }
+      },
+      "valorant": {
+        "pulldown_present": {
+          "chance": 0.5,
+          "input": {
+            "status": "FAIL",
+            "clips_per_class": {
+              "0": 106,
+              "1": 17
+            },
+            "auroc": 0.6818,
+            "balanced_accuracy": 0.6349
+          },
+          "embedding": {
+            "status": "PASS",
+            "clips_per_class": {
+              "0": 106,
+              "1": 17
+            },
+            "auroc": 0.5844,
+            "balanced_accuracy": 0.5504
+          }
+        },
+        "dup_fraction_bucket": {
+          "chance": 0.5,
+          "median_split_threshold": 0.0048,
+          "input": {
+            "status": "PASS",
+            "clips_per_class": {
+              "1": 63,
+              "0": 60
+            },
+            "auroc": 0.6142,
+            "balanced_accuracy": 0.5862
+          },
+          "embedding": {
+            "status": "PASS",
+            "clips_per_class": {
+              "1": 63,
+              "0": 60
+            },
+            "auroc": 0.5441,
+            "balanced_accuracy": 0.5405
+          }
+        },
+        "source_identity": {
+          "status": "UNCERTAIN",
+          "reason": "valorant originates from a single player/capture rig (no independent known source identities)."
+        }
+      },
+      "teapearce": {
+        "pulldown_present": {
+          "chance": 0.5,
+          "input": {
+            "status": "PASS",
+            "clips_per_class": {
+              "0": 32,
+              "1": 13
+            },
+            "auroc": 0.5585,
+            "balanced_accuracy": 0.5351
+          },
+          "embedding": {
+            "status": "PASS",
+            "clips_per_class": {
+              "0": 32,
+              "1": 13
+            },
+            "auroc": 0.5473,
+            "balanced_accuracy": 0.5292
+          }
+        },
+        "dup_fraction_bucket": {
+          "chance": 0.5,
+          "median_split_threshold": 0.017,
+          "input": {
+            "status": "PASS",
+            "clips_per_class": {
+              "0": 25,
+              "1": 20
+            },
+            "auroc": 0.5797,
+            "balanced_accuracy": 0.5588
+          },
+          "embedding": {
+            "status": "PASS",
+            "clips_per_class": {
+              "0": 25,
+              "1": 20
+            },
+            "auroc": 0.551,
+            "balanced_accuracy": 0.5397
+          }
+        },
+        "source_identity": {
+          "status": "UNCERTAIN",
+          "reason": "teapearce originates from a single player/capture rig (no independent known source identities)."
+        }
+      }
+    },
+    "16hz": {
+      "csgo_competitive": {
+        "pulldown_present": {
+          "chance": 0.5,
+          "input": {
+            "status": "PASS",
+            "clips_per_class": {
+              "1": 233,
+              "0": 54
+            },
+            "auroc": 0.6002,
+            "balanced_accuracy": 0.5793
+          },
+          "embedding": {
+            "status": "PASS",
+            "clips_per_class": {
+              "1": 233,
+              "0": 54
+            },
+            "auroc": 0.5688,
+            "balanced_accuracy": 0.5477
+          }
+        },
+        "dup_fraction_bucket": {
+          "chance": 0.5,
+          "median_split_threshold": 0.0351,
+          "input": {
+            "status": "PASS",
+            "clips_per_class": {
+              "0": 171,
+              "1": 116
+            },
+            "auroc": 0.5239,
+            "balanced_accuracy": 0.5208
+          },
+          "embedding": {
+            "status": "PASS",
+            "clips_per_class": {
+              "0": 171,
+              "1": 116
+            },
+            "auroc": 0.5221,
+            "balanced_accuracy": 0.5131
+          }
+        },
+        "source_identity": {
+          "chance": 0.3333,
+          "input": {
+            "status": "PASS",
+            "clips_per_class": {
+              "g151-c-20220408101229287323360_de_dust2": 156,
+              "g151-c-20220402212855368210429_de_dust2": 84,
+              "g151-n-20220402174753329929803_de_dust2": 46
+            },
+            "auroc": null,
+            "balanced_accuracy": 0.3964
+          },
+          "embedding": {
+            "status": "PASS",
+            "clips_per_class": {
+              "g151-c-20220408101229287323360_de_dust2": 156,
+              "g151-c-20220402212855368210429_de_dust2": 84,
+              "g151-n-20220402174753329929803_de_dust2": 46
+            },
+            "auroc": null,
+            "balanced_accuracy": 0.367
+          }
+        }
+      },
+      "valorant": {
+        "pulldown_present": {
+          "chance": 0.5,
+          "input": {
+            "status": "PASS",
+            "clips_per_class": {
+              "0": 106,
+              "1": 17
+            },
+            "auroc": 0.6236,
+            "balanced_accuracy": 0.5943
+          },
+          "embedding": {
+            "status": "PASS",
+            "clips_per_class": {
+              "0": 106,
+              "1": 17
+            },
+            "auroc": 0.6018,
+            "balanced_accuracy": 0.5713
+          }
+        },
+        "dup_fraction_bucket": {
+          "chance": 0.5,
+          "median_split_threshold": 0.0048,
+          "input": {
+            "status": "PASS",
+            "clips_per_class": {
+              "1": 63,
+              "0": 60
+            },
+            "auroc": 0.5586,
+            "balanced_accuracy": 0.556
+          },
+          "embedding": {
+            "status": "PASS",
+            "clips_per_class": {
+              "1": 63,
+              "0": 60
+            },
+            "auroc": 0.5532,
+            "balanced_accuracy": 0.5428
+          }
+        },
+        "source_identity": {
+          "status": "UNCERTAIN",
+          "reason": "valorant originates from a single player/capture rig (no independent known source identities)."
+        }
+      },
+      "teapearce": {
+        "pulldown_present": {
+          "chance": 0.5,
+          "input": {
+            "status": "PASS",
+            "clips_per_class": {
+              "0": 32,
+              "1": 13
+            },
+            "auroc": 0.5283,
+            "balanced_accuracy": 0.5204
+          },
+          "embedding": {
+            "status": "PASS",
+            "clips_per_class": {
+              "0": 32,
+              "1": 13
+            },
+            "auroc": 0.5484,
+            "balanced_accuracy": 0.5269
+          }
+        },
+        "dup_fraction_bucket": {
+          "chance": 0.5,
+          "median_split_threshold": 0.017,
+          "input": {
+            "status": "PASS",
+            "clips_per_class": {
+              "0": 25,
+              "1": 20
+            },
+            "auroc": 0.5272,
+            "balanced_accuracy": 0.5246
+          },
+          "embedding": {
+            "status": "PASS",
+            "clips_per_class": {
+              "0": 25,
+              "1": 20
+            },
+            "auroc": 0.5562,
+            "balanced_accuracy": 0.5387
+          }
+        },
+        "source_identity": {
+          "status": "UNCERTAIN",
+          "reason": "teapearce originates from a single player/capture rig (no independent known source identities)."
+        }
+      }
+    }
+  },
+  "primary_clean_test_eval": {
+    "csgo_competitive": {
+      "seeds": {
+        "42": {
+          "window_1pct": {
+            "flagged": 26,
+            "total": 1037,
+            "fpr_pct": 2.51,
+            "ci95_pct": [
+              1.41,
+              3.9
+            ],
+            "ci_method": "clip_bootstrap"
+          },
+          "window_5pct": {
+            "flagged": 91,
+            "total": 1037,
+            "fpr_pct": 8.78,
+            "ci95_pct": [
+              6.0,
+              12.23
+            ],
+            "ci_method": "clip_bootstrap"
+          },
+          "clip_1pct": {
+            "val_clip_theta": 0.0429,
+            "flagged_clips": 9,
+            "total_clips": 46,
+            "clip_fpr_pct": 19.57,
+            "ci95_pct": [
+              8.7,
+              32.61
+            ],
+            "ci_method": "clip_bootstrap"
+          },
+          "clip_5pct": {
+            "val_clip_theta": 0.1667,
+            "flagged_clips": 7,
+            "total_clips": 46,
+            "clip_fpr_pct": 15.22,
+            "ci95_pct": [
+              6.52,
+              26.09
+            ],
+            "ci_method": "clip_bootstrap"
+          }
+        },
+        "43": {
+          "window_1pct": {
+            "flagged": 24,
+            "total": 1037,
+            "fpr_pct": 2.31,
+            "ci95_pct": [
+              1.16,
+              3.85
+            ],
+            "ci_method": "clip_bootstrap"
+          },
+          "window_5pct": {
+            "flagged": 86,
+            "total": 1037,
+            "fpr_pct": 8.29,
+            "ci95_pct": [
+              5.57,
+              11.89
+            ],
+            "ci_method": "clip_bootstrap"
+          },
+          "clip_1pct": {
+            "val_clip_theta": 0.0476,
+            "flagged_clips": 8,
+            "total_clips": 46,
+            "clip_fpr_pct": 17.39,
+            "ci95_pct": [
+              8.7,
+              28.26
+            ],
+            "ci_method": "clip_bootstrap"
+          },
+          "clip_5pct": {
+            "val_clip_theta": 0.1786,
+            "flagged_clips": 7,
+            "total_clips": 46,
+            "clip_fpr_pct": 15.22,
+            "ci95_pct": [
+              6.52,
+              26.09
+            ],
+            "ci_method": "clip_bootstrap"
+          }
+        },
+        "44": {
+          "window_1pct": {
+            "flagged": 26,
+            "total": 1037,
+            "fpr_pct": 2.51,
+            "ci95_pct": [
+              1.32,
+              4.09
+            ],
+            "ci_method": "clip_bootstrap"
+          },
+          "window_5pct": {
+            "flagged": 82,
+            "total": 1037,
+            "fpr_pct": 7.91,
+            "ci95_pct": [
+              5.17,
+              11.38
+            ],
+            "ci_method": "clip_bootstrap"
+          },
+          "clip_1pct": {
+            "val_clip_theta": 0.0476,
+            "flagged_clips": 9,
+            "total_clips": 46,
+            "clip_fpr_pct": 19.57,
+            "ci95_pct": [
+              8.7,
+              32.61
+            ],
+            "ci_method": "clip_bootstrap"
+          },
+          "clip_5pct": {
+            "val_clip_theta": 0.1667,
+            "flagged_clips": 7,
+            "total_clips": 46,
+            "clip_fpr_pct": 15.22,
+            "ci95_pct": [
+              6.52,
+              26.09
+            ],
+            "ci_method": "clip_bootstrap"
+          }
+        }
+      },
+      "mean_window_fpr_1pct": 2.44,
+      "range_window_fpr_1pct": [
+        2.31,
+        2.51
+      ],
+      "mean_window_fpr_5pct": 8.33,
+      "range_window_fpr_5pct": [
+        7.91,
+        8.78
+      ]
+    },
+    "valorant": {
+      "seeds": {
+        "42": {
+          "window_1pct": {
+            "flagged": 25,
+            "total": 823,
+            "fpr_pct": 3.04,
+            "ci95_pct": [
+              1.34,
+              5.15
+            ],
+            "ci_method": "clip_bootstrap"
+          },
+          "window_5pct": {
+            "flagged": 150,
+            "total": 823,
+            "fpr_pct": 18.23,
+            "ci95_pct": [
+              13.3,
+              23.37
+            ],
+            "ci_method": "clip_bootstrap"
+          },
+          "clip_1pct": {
+            "val_clip_theta": 0.1667,
+            "flagged_clips": 3,
+            "total_clips": 51,
+            "clip_fpr_pct": 5.88,
+            "ci95_pct": [
+              0.0,
+              13.73
+            ],
+            "ci_method": "clip_bootstrap"
+          },
+          "clip_5pct": {
+            "val_clip_theta": 0.3333,
+            "flagged_clips": 9,
+            "total_clips": 51,
+            "clip_fpr_pct": 17.65,
+            "ci95_pct": [
+              7.84,
+              27.45
+            ],
+            "ci_method": "clip_bootstrap"
+          }
+        },
+        "43": {
+          "window_1pct": {
+            "flagged": 18,
+            "total": 823,
+            "fpr_pct": 2.19,
+            "ci95_pct": [
+              0.86,
+              3.89
+            ],
+            "ci_method": "clip_bootstrap"
+          },
+          "window_5pct": {
+            "flagged": 149,
+            "total": 823,
+            "fpr_pct": 18.1,
+            "ci95_pct": [
+              13.28,
+              23.24
+            ],
+            "ci_method": "clip_bootstrap"
+          },
+          "clip_1pct": {
+            "val_clip_theta": 0.0833,
+            "flagged_clips": 6,
+            "total_clips": 51,
+            "clip_fpr_pct": 11.76,
+            "ci95_pct": [
+              3.92,
+              21.57
+            ],
+            "ci_method": "clip_bootstrap"
+          },
+          "clip_5pct": {
+            "val_clip_theta": 0.3333,
+            "flagged_clips": 9,
+            "total_clips": 51,
+            "clip_fpr_pct": 17.65,
+            "ci95_pct": [
+              7.84,
+              27.45
+            ],
+            "ci_method": "clip_bootstrap"
+          }
+        },
+        "44": {
+          "window_1pct": {
+            "flagged": 22,
+            "total": 823,
+            "fpr_pct": 2.67,
+            "ci95_pct": [
+              1.05,
+              4.7
+            ],
+            "ci_method": "clip_bootstrap"
+          },
+          "window_5pct": {
+            "flagged": 158,
+            "total": 823,
+            "fpr_pct": 19.2,
+            "ci95_pct": [
+              14.27,
+              24.33
+            ],
+            "ci_method": "clip_bootstrap"
+          },
+          "clip_1pct": {
+            "val_clip_theta": 0.1667,
+            "flagged_clips": 4,
+            "total_clips": 51,
+            "clip_fpr_pct": 7.84,
+            "ci95_pct": [
+              1.96,
+              15.69
+            ],
+            "ci_method": "clip_bootstrap"
+          },
+          "clip_5pct": {
+            "val_clip_theta": 0.3333,
+            "flagged_clips": 11,
+            "total_clips": 51,
+            "clip_fpr_pct": 21.57,
+            "ci95_pct": [
+              11.72,
+              33.33
+            ],
+            "ci_method": "clip_bootstrap"
+          }
+        }
+      },
+      "mean_window_fpr_1pct": 2.63,
+      "range_window_fpr_1pct": [
+        2.19,
+        3.04
+      ],
+      "mean_window_fpr_5pct": 18.51,
+      "range_window_fpr_5pct": [
+        18.1,
+        19.2
+      ]
+    },
+    "teapearce": {
+      "seeds": {
+        "42": {
+          "window_1pct": {
+            "flagged": 0,
+            "total": 485,
+            "fpr_pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              0.76
+            ],
+            "ci_method": "exact_binomial"
+          },
+          "window_5pct": {
+            "flagged": 5,
+            "total": 485,
+            "fpr_pct": 1.03,
+            "ci95_pct": [
+              0.2,
+              2.27
+            ],
+            "ci_method": "clip_bootstrap"
+          },
+          "clip_1pct": {
+            "val_clip_theta": 0.0164,
+            "flagged_clips": 0,
+            "total_clips": 8,
+            "clip_fpr_pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              36.94
+            ],
+            "ci_method": "exact_binomial"
+          },
+          "clip_5pct": {
+            "val_clip_theta": 0.082,
+            "flagged_clips": 0,
+            "total_clips": 8,
+            "clip_fpr_pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              36.94
+            ],
+            "ci_method": "exact_binomial"
+          }
+        },
+        "43": {
+          "window_1pct": {
+            "flagged": 0,
+            "total": 485,
+            "fpr_pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              0.76
+            ],
+            "ci_method": "exact_binomial"
+          },
+          "window_5pct": {
+            "flagged": 5,
+            "total": 485,
+            "fpr_pct": 1.03,
+            "ci95_pct": [
+              0.2,
+              2.07
+            ],
+            "ci_method": "clip_bootstrap"
+          },
+          "clip_1pct": {
+            "val_clip_theta": 0.0328,
+            "flagged_clips": 0,
+            "total_clips": 8,
+            "clip_fpr_pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              36.94
+            ],
+            "ci_method": "exact_binomial"
+          },
+          "clip_5pct": {
+            "val_clip_theta": 0.0984,
+            "flagged_clips": 0,
+            "total_clips": 8,
+            "clip_fpr_pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              36.94
+            ],
+            "ci_method": "exact_binomial"
+          }
+        },
+        "44": {
+          "window_1pct": {
+            "flagged": 0,
+            "total": 485,
+            "fpr_pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              0.76
+            ],
+            "ci_method": "exact_binomial"
+          },
+          "window_5pct": {
+            "flagged": 5,
+            "total": 485,
+            "fpr_pct": 1.03,
+            "ci95_pct": [
+              0.2,
+              2.27
+            ],
+            "ci_method": "clip_bootstrap"
+          },
+          "clip_1pct": {
+            "val_clip_theta": 0.0328,
+            "flagged_clips": 0,
+            "total_clips": 8,
+            "clip_fpr_pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              36.94
+            ],
+            "ci_method": "exact_binomial"
+          },
+          "clip_5pct": {
+            "val_clip_theta": 0.0833,
+            "flagged_clips": 0,
+            "total_clips": 8,
+            "clip_fpr_pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              36.94
+            ],
+            "ci_method": "exact_binomial"
+          }
+        }
+      },
+      "mean_window_fpr_1pct": 0.0,
+      "range_window_fpr_1pct": [
+        0.0,
+        0.0
+      ],
+      "mean_window_fpr_5pct": 1.03,
+      "range_window_fpr_5pct": [
+        1.03,
+        1.03
+      ]
+    }
+  },
+  "csgo_lomo_eval_s42": {
+    "folds": {
+      "lomo_fold1": {
+        "window_1pct": {
+          "flagged": 26,
+          "total": 1037,
+          "fpr_pct": 2.51,
+          "ci95_pct": [
+            1.41,
+            3.9
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "window_5pct": {
+          "flagged": 91,
+          "total": 1037,
+          "fpr_pct": 8.78,
+          "ci95_pct": [
+            6.0,
+            12.23
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "clip_1pct": {
+          "val_clip_theta": 0.0429,
+          "flagged_clips": 9,
+          "total_clips": 46,
+          "clip_fpr_pct": 19.57,
+          "ci95_pct": [
+            8.7,
+            32.61
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "clip_5pct": {
+          "val_clip_theta": 0.1667,
+          "flagged_clips": 7,
+          "total_clips": 46,
+          "clip_fpr_pct": 15.22,
+          "ci95_pct": [
+            6.52,
+            26.09
+          ],
+          "ci_method": "clip_bootstrap"
+        }
+      },
+      "lomo_fold2": {
+        "window_1pct": {
+          "flagged": 20,
+          "total": 2577,
+          "fpr_pct": 0.78,
+          "ci95_pct": [
+            0.38,
+            1.2
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "window_5pct": {
+          "flagged": 126,
+          "total": 2577,
+          "fpr_pct": 4.89,
+          "ci95_pct": [
+            3.8,
+            5.97
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "clip_1pct": {
+          "val_clip_theta": 0.0541,
+          "flagged_clips": 2,
+          "total_clips": 84,
+          "clip_fpr_pct": 2.38,
+          "ci95_pct": [
+            0.0,
+            5.95
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "clip_5pct": {
+          "val_clip_theta": 0.1842,
+          "flagged_clips": 2,
+          "total_clips": 84,
+          "clip_fpr_pct": 2.38,
+          "ci95_pct": [
+            0.0,
+            5.95
+          ],
+          "ci_method": "clip_bootstrap"
+        }
+      },
+      "lomo_fold3": {
+        "window_1pct": {
+          "flagged": 18,
+          "total": 3675,
+          "fpr_pct": 0.49,
+          "ci95_pct": [
+            0.23,
+            0.79
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "window_5pct": {
+          "flagged": 92,
+          "total": 3675,
+          "fpr_pct": 2.5,
+          "ci95_pct": [
+            1.81,
+            3.22
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "clip_1pct": {
+          "val_clip_theta": 0.0714,
+          "flagged_clips": 4,
+          "total_clips": 156,
+          "clip_fpr_pct": 2.56,
+          "ci95_pct": [
+            0.64,
+            5.13
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "clip_5pct": {
+          "val_clip_theta": 0.2857,
+          "flagged_clips": 1,
+          "total_clips": 156,
+          "clip_fpr_pct": 0.64,
+          "ci95_pct": [
+            0.0,
+            1.92
+          ],
+          "ci_method": "clip_bootstrap"
+        }
+      }
+    },
+    "mean_window_fpr_1pct": 1.26,
+    "range_window_fpr_1pct": [
+      0.49,
+      2.51
+    ],
+    "mean_window_fpr_5pct": 5.39,
+    "range_window_fpr_5pct": [
+      2.5,
+      8.78
+    ]
+  },
+  "one_factor_comparisons_s42": {
+    "4s_30hz_no_mask": {
+      "csgo_competitive": {
+        "window_1pct": {
+          "flagged": 17,
+          "total": 508,
+          "fpr_pct": 3.35,
+          "ci95_pct": [
+            1.21,
+            5.96
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "window_5pct": {
+          "flagged": 46,
+          "total": 508,
+          "fpr_pct": 9.06,
+          "ci95_pct": [
+            5.83,
+            13.22
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "clip_1pct": {
+          "val_clip_theta": 0.0513,
+          "flagged_clips": 8,
+          "total_clips": 46,
+          "clip_fpr_pct": 17.39,
+          "ci95_pct": [
+            6.52,
+            30.43
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "clip_5pct": {
+          "val_clip_theta": 0.1818,
+          "flagged_clips": 8,
+          "total_clips": 46,
+          "clip_fpr_pct": 17.39,
+          "ci95_pct": [
+            6.52,
+            28.26
+          ],
+          "ci_method": "clip_bootstrap"
+        }
+      },
+      "valorant": {
+        "window_1pct": {
+          "flagged": 27,
+          "total": 392,
+          "fpr_pct": 6.89,
+          "ci95_pct": [
+            2.95,
+            11.53
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "window_5pct": {
+          "flagged": 62,
+          "total": 392,
+          "fpr_pct": 15.82,
+          "ci95_pct": [
+            9.74,
+            22.25
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "clip_1pct": {
+          "val_clip_theta": 0.1429,
+          "flagged_clips": 8,
+          "total_clips": 51,
+          "clip_fpr_pct": 15.69,
+          "ci95_pct": [
+            7.84,
+            25.49
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "clip_5pct": {
+          "val_clip_theta": 1.0,
+          "flagged_clips": 0,
+          "total_clips": 51,
+          "clip_fpr_pct": 0.0,
+          "ci95_pct": [
+            0.0,
+            6.98
+          ],
+          "ci_method": "exact_binomial"
+        }
+      },
+      "teapearce": {
+        "window_1pct": {
+          "flagged": 0,
+          "total": 239,
+          "fpr_pct": 0.0,
+          "ci95_pct": [
+            0.0,
+            1.53
+          ],
+          "ci_method": "exact_binomial"
+        },
+        "window_5pct": {
+          "flagged": 0,
+          "total": 239,
+          "fpr_pct": 0.0,
+          "ci95_pct": [
+            0.0,
+            1.53
+          ],
+          "ci_method": "exact_binomial"
+        },
+        "clip_1pct": {
+          "val_clip_theta": 0.0333,
+          "flagged_clips": 0,
+          "total_clips": 8,
+          "clip_fpr_pct": 0.0,
+          "ci95_pct": [
+            0.0,
+            36.94
+          ],
+          "ci_method": "exact_binomial"
+        },
+        "clip_5pct": {
+          "val_clip_theta": 0.1,
+          "flagged_clips": 0,
+          "total_clips": 8,
+          "clip_fpr_pct": 0.0,
+          "ci95_pct": [
+            0.0,
+            36.94
+          ],
+          "ci_method": "exact_binomial"
+        }
+      }
+    },
+    "2s_30hz_with_mask": {
+      "csgo_competitive": {
+        "window_1pct": {
+          "flagged": 24,
+          "total": 1037,
+          "fpr_pct": 2.31,
+          "ci95_pct": [
+            1.26,
+            3.65
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "window_5pct": {
+          "flagged": 88,
+          "total": 1037,
+          "fpr_pct": 8.49,
+          "ci95_pct": [
+            5.65,
+            12.11
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "clip_1pct": {
+          "val_clip_theta": 0.0488,
+          "flagged_clips": 10,
+          "total_clips": 46,
+          "clip_fpr_pct": 21.74,
+          "ci95_pct": [
+            10.87,
+            34.78
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "clip_5pct": {
+          "val_clip_theta": 0.1463,
+          "flagged_clips": 8,
+          "total_clips": 46,
+          "clip_fpr_pct": 17.39,
+          "ci95_pct": [
+            6.52,
+            28.26
+          ],
+          "ci_method": "clip_bootstrap"
+        }
+      },
+      "valorant": {
+        "window_1pct": {
+          "flagged": 20,
+          "total": 823,
+          "fpr_pct": 2.43,
+          "ci95_pct": [
+            0.91,
+            4.35
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "window_5pct": {
+          "flagged": 160,
+          "total": 823,
+          "fpr_pct": 19.44,
+          "ci95_pct": [
+            14.42,
+            24.71
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "clip_1pct": {
+          "val_clip_theta": 0.0833,
+          "flagged_clips": 6,
+          "total_clips": 51,
+          "clip_fpr_pct": 11.76,
+          "ci95_pct": [
+            3.92,
+            21.57
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "clip_5pct": {
+          "val_clip_theta": 0.3333,
+          "flagged_clips": 11,
+          "total_clips": 51,
+          "clip_fpr_pct": 21.57,
+          "ci95_pct": [
+            11.76,
+            33.33
+          ],
+          "ci_method": "clip_bootstrap"
+        }
+      },
+      "teapearce": {
+        "window_1pct": {
+          "flagged": 0,
+          "total": 485,
+          "fpr_pct": 0.0,
+          "ci95_pct": [
+            0.0,
+            0.76
+          ],
+          "ci_method": "exact_binomial"
+        },
+        "window_5pct": {
+          "flagged": 6,
+          "total": 485,
+          "fpr_pct": 1.24,
+          "ci95_pct": [
+            0.21,
+            2.46
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "clip_1pct": {
+          "val_clip_theta": 0.0328,
+          "flagged_clips": 0,
+          "total_clips": 8,
+          "clip_fpr_pct": 0.0,
+          "ci95_pct": [
+            0.0,
+            36.94
+          ],
+          "ci_method": "exact_binomial"
+        },
+        "clip_5pct": {
+          "val_clip_theta": 0.082,
+          "flagged_clips": 0,
+          "total_clips": 8,
+          "clip_fpr_pct": 0.0,
+          "ci95_pct": [
+            0.0,
+            36.94
+          ],
+          "ci_method": "exact_binomial"
+        }
+      }
+    },
+    "2s_16hz_no_mask": {
+      "csgo_competitive": {
+        "window_1pct": {
+          "flagged": 20,
+          "total": 1037,
+          "fpr_pct": 1.93,
+          "ci95_pct": [
+            0.94,
+            3.18
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "window_5pct": {
+          "flagged": 86,
+          "total": 1037,
+          "fpr_pct": 8.29,
+          "ci95_pct": [
+            5.49,
+            11.79
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "clip_1pct": {
+          "val_clip_theta": 0.0476,
+          "flagged_clips": 8,
+          "total_clips": 46,
+          "clip_fpr_pct": 17.39,
+          "ci95_pct": [
+            6.52,
+            28.26
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "clip_5pct": {
+          "val_clip_theta": 0.1667,
+          "flagged_clips": 8,
+          "total_clips": 46,
+          "clip_fpr_pct": 17.39,
+          "ci95_pct": [
+            6.52,
+            30.43
+          ],
+          "ci_method": "clip_bootstrap"
+        }
+      },
+      "valorant": {
+        "window_1pct": {
+          "flagged": 37,
+          "total": 823,
+          "fpr_pct": 4.5,
+          "ci95_pct": [
+            2.35,
+            6.94
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "window_5pct": {
+          "flagged": 162,
+          "total": 823,
+          "fpr_pct": 19.68,
+          "ci95_pct": [
+            14.14,
+            25.42
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "clip_1pct": {
+          "val_clip_theta": 0.1667,
+          "flagged_clips": 6,
+          "total_clips": 51,
+          "clip_fpr_pct": 11.76,
+          "ci95_pct": [
+            3.92,
+            21.57
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "clip_5pct": {
+          "val_clip_theta": 0.3333,
+          "flagged_clips": 14,
+          "total_clips": 51,
+          "clip_fpr_pct": 27.45,
+          "ci95_pct": [
+            15.69,
+            39.22
+          ],
+          "ci_method": "clip_bootstrap"
+        }
+      },
+      "teapearce": {
+        "window_1pct": {
+          "flagged": 0,
+          "total": 485,
+          "fpr_pct": 0.0,
+          "ci95_pct": [
+            0.0,
+            0.76
+          ],
+          "ci_method": "exact_binomial"
+        },
+        "window_5pct": {
+          "flagged": 5,
+          "total": 485,
+          "fpr_pct": 1.03,
+          "ci95_pct": [
+            0.21,
+            1.86
+          ],
+          "ci_method": "clip_bootstrap"
+        },
+        "clip_1pct": {
+          "val_clip_theta": 0.0328,
+          "flagged_clips": 0,
+          "total_clips": 8,
+          "clip_fpr_pct": 0.0,
+          "ci95_pct": [
+            0.0,
+            36.94
+          ],
+          "ci_method": "exact_binomial"
+        },
+        "clip_5pct": {
+          "val_clip_theta": 0.0833,
+          "flagged_clips": 0,
+          "total_clips": 8,
+          "clip_fpr_pct": 0.0,
+          "ci95_pct": [
+            0.0,
+            36.94
+          ],
+          "ci_method": "exact_binomial"
+        }
+      }
+    }
+  },
+  "corrected_input_csgo_expert_diagnostic": {
+    "effective_unique_fps_median": 18.12,
+    "effective_unique_fps_range": [
+      16.56,
+      18.12
+    ],
+    "gru_30hz_no_mask_s42": {
+      "window_1pct": {
+        "flagged": 0,
+        "total": 330,
+        "fpr_pct": 0.0,
+        "ci95_pct": [
+          0.0,
+          1.11
+        ],
+        "ci_method": "exact_binomial"
+      },
+      "window_5pct": {
+        "flagged": 0,
+        "total": 330,
+        "fpr_pct": 0.0,
+        "ci95_pct": [
+          0.0,
+          1.11
+        ],
+        "ci_method": "exact_binomial"
+      },
+      "clip_1pct": {
+        "val_clip_theta": 0.0429,
+        "flagged_clips": 0,
+        "total_clips": 13,
+        "clip_fpr_pct": 0.0,
+        "ci95_pct": [
+          0.0,
+          24.71
+        ],
+        "ci_method": "exact_binomial"
+      },
+      "clip_5pct": {
+        "val_clip_theta": 0.1667,
+        "flagged_clips": 0,
+        "total_clips": 13,
+        "clip_fpr_pct": 0.0,
+        "ci95_pct": [
+          0.0,
+          24.71
+        ],
+        "ci_method": "exact_binomial"
+      }
+    },
+    "gru_16hz_no_mask_s42": {
+      "window_1pct": {
+        "flagged": 0,
+        "total": 330,
+        "fpr_pct": 0.0,
+        "ci95_pct": [
+          0.0,
+          1.11
+        ],
+        "ci_method": "exact_binomial"
+      },
+      "window_5pct": {
+        "flagged": 0,
+        "total": 330,
+        "fpr_pct": 0.0,
+        "ci95_pct": [
+          0.0,
+          1.11
+        ],
+        "ci_method": "exact_binomial"
+      },
+      "clip_1pct": {
+        "val_clip_theta": 0.0476,
+        "flagged_clips": 0,
+        "total_clips": 13,
+        "clip_fpr_pct": 0.0,
+        "ci95_pct": [
+          0.0,
+          24.71
+        ],
+        "ci_method": "exact_binomial"
+      },
+      "clip_5pct": {
+        "val_clip_theta": 0.1667,
+        "flagged_clips": 0,
+        "total_clips": 13,
+        "clip_fpr_pct": 0.0,
+        "ci95_pct": [
+          0.0,
+          24.71
+        ],
+        "ci_method": "exact_binomial"
+      }
+    },
+    "week6_non_pickle_blocker": "Frozen Week 6 Isolation Forest, Elliptic Envelope, One-Class SVM, and preprocessor scalers are stored as `.joblib` (pickle-backed) files under `data/derived/models/week6/`; per the strict no-pickle-loading guardrail, they were NOT loaded for new inference on `csgo_expert_dedup_windows_2s.parquet`. Clean test and LOMO comparisons against Week 6 IF/EE use the pre-computed JSON results in `reports/week6/part00_03_report.md` and `reports/week6/closeout2_lomo_and_ee_audit.json`."
+  },
+  "top_clean_test_outliers": {
+    "csgo_competitive": {
+      "png_path": "C:\\AI Projects\\Nocturnum\\reports\\week7\\inspection\\top3_clean_test_csgo_competitive_small_gru_seed42.png",
+      "windows": [
+        {
+          "rank": 1,
+          "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round4_t_tick_23746_26341_player_76561199050197969",
+          "source_stem": "g151-n-20220402174753329929803_de_dust2_round4_t_tick_23746_26341_player_76561199050197969",
+          "window_start_s": 15.031,
+          "mse_score": 12.6961,
+          "val_thresh_1pct": 5.16599,
+          "peak_ang_speed_deg_s": 261.48,
+          "mean_ang_speed_deg_s": 79.77,
+          "moving_mask_frac": 0.983,
+          "capture_dup_frac": 0.0046
+        },
+        {
+          "rank": 2,
+          "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round16_ct_tick_114981_121140_player_76561199123135463",
+          "source_stem": "g151-n-20220402174753329929803_de_dust2_round16_ct_tick_114981_121140_player_76561199123135463",
+          "window_start_s": 38.031,
+          "mse_score": 12.39762,
+          "val_thresh_1pct": 5.16599,
+          "peak_ang_speed_deg_s": 361.72,
+          "mean_ang_speed_deg_s": 130.99,
+          "moving_mask_frac": 1.0,
+          "capture_dup_frac": 0.0013
+        },
+        {
+          "rank": 3,
+          "clip_id": "csgo_comp_g151-n-20220402174753329929803_de_dust2_round16_ct_tick_114981_121140_player_76561199123135463",
+          "source_stem": "g151-n-20220402174753329929803_de_dust2_round16_ct_tick_114981_121140_player_76561199123135463",
+          "window_start_s": 37.031,
+          "mse_score": 11.24584,
+          "val_thresh_1pct": 5.16599,
+          "peak_ang_speed_deg_s": 361.72,
+          "mean_ang_speed_deg_s": 115.65,
+          "moving_mask_frac": 1.0,
+          "capture_dup_frac": 0.0013
+        }
+      ]
+    },
+    "valorant": {
+      "png_path": "C:\\AI Projects\\Nocturnum\\reports\\week7\\inspection\\top3_clean_test_valorant_small_gru_seed42.png",
+      "windows": [
+        {
+          "rank": 1,
+          "clip_id": "val_clip_2_1768096231873",
+          "source_stem": "clip_2_1768096231873",
+          "window_start_s": 2.017,
+          "mse_score": 9.35911,
+          "val_thresh_1pct": 3.57663,
+          "peak_ang_speed_deg_s": 474.21,
+          "mean_ang_speed_deg_s": 134.75,
+          "moving_mask_frac": 1.0,
+          "capture_dup_frac": 0.0012
+        },
+        {
+          "rank": 2,
+          "clip_id": "val_clip_2_1768096231873",
+          "source_stem": "clip_2_1768096231873",
+          "window_start_s": 3.017,
+          "mse_score": 8.81639,
+          "val_thresh_1pct": 3.57663,
+          "peak_ang_speed_deg_s": 474.21,
+          "mean_ang_speed_deg_s": 111.14,
+          "moving_mask_frac": 1.0,
+          "capture_dup_frac": 0.0012
+        },
+        {
+          "rank": 3,
+          "clip_id": "val_clip_2_1768096231873",
+          "source_stem": "clip_2_1768096231873",
+          "window_start_s": 11.017,
+          "mse_score": 7.06234,
+          "val_thresh_1pct": 3.57663,
+          "peak_ang_speed_deg_s": 442.55,
+          "mean_ang_speed_deg_s": 68.09,
+          "moving_mask_frac": 0.867,
+          "capture_dup_frac": 0.0012
+        }
+      ]
+    },
+    "teapearce": {
+      "png_path": "C:\\AI Projects\\Nocturnum\\reports\\week7\\inspection\\top3_clean_test_teapearce_small_gru_seed42.png",
+      "windows": [
+        {
+          "rank": 1,
+          "clip_id": "teapearce_hdf5_aim_july2021_expert_43",
+          "source_stem": "hdf5_aim_july2021_expert_43",
+          "window_start_s": 49.062,
+          "mse_score": 2.47166,
+          "val_thresh_1pct": 2.81599,
+          "peak_ang_speed_deg_s": 120.16,
+          "mean_ang_speed_deg_s": 42.32,
+          "moving_mask_frac": 1.0,
+          "capture_dup_frac": 0.013
+        },
+        {
+          "rank": 2,
+          "clip_id": "teapearce_hdf5_aim_july2021_expert_43",
+          "source_stem": "hdf5_aim_july2021_expert_43",
+          "window_start_s": 48.062,
+          "mse_score": 2.43035,
+          "val_thresh_1pct": 2.81599,
+          "peak_ang_speed_deg_s": 120.16,
+          "mean_ang_speed_deg_s": 36.13,
+          "moving_mask_frac": 1.0,
+          "capture_dup_frac": 0.013
+        },
+        {
+          "rank": 3,
+          "clip_id": "teapearce_hdf5_aim_july2021_expert_45",
+          "source_stem": "hdf5_aim_july2021_expert_45",
+          "window_start_s": 2.062,
+          "mse_score": 2.35412,
+          "val_thresh_1pct": 2.81599,
+          "peak_ang_speed_deg_s": 139.26,
+          "mean_ang_speed_deg_s": 49.96,
+          "moving_mask_frac": 0.933,
+          "capture_dup_frac": 0.01
+        }
+      ]
+    }
+  }
+}
